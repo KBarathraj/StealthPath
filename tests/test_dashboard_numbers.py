@@ -150,15 +150,17 @@ def test_graph_level_coverage(base):
     None of them is walkable, so no route can reach one.
     """
     cov = C.coverage(base)
-    assert (cov["weights_sourced"], cov["weights_total"]) == (22, 35)
+    assert (cov["weights_sourced"], cov["weights_total"]) == (23, 35)
     assert cov["all_edges"]["total"] == 5825
     assert cov["all_edges"]["unpriced"] == 76
     # sourced 4200 -> 4922 (provisional 791 -> 69) when Owns (722 walkable edges)
     # was sourced on 2026-10-13. unpriced is unchanged: the four unpriced types
     # still have no RiskWeight at all, which is a different state from provisional.
+    # SyncLAPSPassword (2 walkable edges) was sourced on 2026-10-13, moving
+    # sourced 4922 -> 4924, provisional 69 -> 67.
     assert cov["walkable_edges"] == {
-        "total": 4991, "sourced": 4922, "provisional": 69, "unpriced": 0,
-        "sourced_share": 4922 / 4991,
+        "total": 4991, "sourced": 4924, "provisional": 67, "unpriced": 0,
+        "sourced_share": 4924 / 4991,
     }
     unpriced = sorted(t for t, v in cov["by_edge_type"].items()
                       if v["status"] == "unpriced")
@@ -189,7 +191,7 @@ def test_every_reported_route_is_fully_sourced_though_the_graph_is_not(base):
                 f"{[h for h in route['per_hop'] if h['status'] != 'sourced']}")
             assert route["provisional"] == 0 and route["unpriced"] == 0
 
-    assert round(cov["walkable_edges"]["sourced_share"] * 100, 1) == 98.6
+    assert round(cov["walkable_edges"]["sourced_share"] * 100, 1) == 98.7
     assert [cov["routes"][e]["exact_history"]["hops"] for e in C.ENTRY_POINTS] == [2, 4, 9]
 
 
@@ -376,7 +378,7 @@ def test_the_gpo_expansion_view_is_not_optional(base):
 # --------------------------------------------------------------------------
 
 def test_qlearning_numbers_match_findings(stored):
-    """+0.00% on two entries, +53.45% on TYWIN; convergence 11k-37k.
+    """+0.00% on two entries, +53.45% on TYWIN; convergence 11k-38k.
 
     findings.md's H5 result. `gaps_vs_optimum` for the perturbed graph is the
     degradation figure quoted as +53.45%.
@@ -392,7 +394,7 @@ def test_qlearning_numbers_match_findings(stored):
 
     conv = [c for e in C.ENTRY_POINTS
             for c in C.qlearning_result("base", e)["converged_at_episode"]]
-    assert (min(conv), max(conv)) == (11_000, 37_000)
+    assert (min(conv), max(conv)) == (11_000, 38_000)
     assert len(conv) == 15
 
 
@@ -444,7 +446,7 @@ def test_pricing_verdict_is_poor_on_the_reference_collection(base):
     """
     v = C.pricing_verdict(base)
     assert v["verdict"] == "POOR"
-    assert round(v["walkable_sourced_share"] * 100, 1) == 98.6
+    assert round(v["walkable_sourced_share"] * 100, 1) == 98.7
     assert v["dropped_types"] == 19
 
 

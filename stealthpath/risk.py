@@ -562,17 +562,33 @@ PROVISIONAL_WEIGHTS: dict[str, RiskWeight] = {
     "ReadLAPSPassword": _w(2.5, "A directory attribute read. Quiet unless LAPS "
                                 "read auditing is deliberately configured, "
                                 "which it often isn't."),
-    # PENDING INVERSION - the invariant skip below is deliberate, not an oversight.
-    # This is the second composite in COMPOSITE_RIGHTS (GetChanges +
-    # GetChangesInFilteredSet), and both components are sourced at 6.5 while this
-    # sits at an unsourced 2.5 - i.e. the halves are already louder than the
-    # whole. test_no_composite_is_quieter_than_a_component_it_subsumes does not
-    # fire, because it only checks *sourced* composites: comparing a derived
-    # number against a guess is the anchoring trap the method forbids.
-    # Consequence to expect: sourcing this below 6.5 will fail that test, and
-    # should. The same 4662 rule fires on GetChangesInFilteredSet's GUID, so the
-    # honest answer is very likely 6.5.
-    "SyncLAPSPassword": _w(2.5, "Same read, replication path."),
+    # SOURCED 2026-10-13 (this fix). Composite of GetChanges + GetChangesInFilteredSet.
+        # The same 4662 rule fires on GetChangesInFilteredSet's GUID (89e95b76-444d-4c62-991a-0facbeda640c),
+        # so the composite cannot be quieter than its components. Both components are sourced at 6.5;
+        # the composite must be equally loud.
+        "SyncLAPSPassword": RiskWeight(
+            weight=6.5,
+            technique="T1003.006",
+            channels=(NATIVE_SACL, ENDPOINT_NONE_FOUND),
+            tier_conditional_not_applicable=(
+                "Replication rights apply only to a naming context, so the target "
+                "is always a domain object and always tier-zero."
+            ),
+            rationale=(
+                "Composite of GetChanges + GetChangesInFilteredSet — the LAPS password "
+                "read via replication. One action (DsGetNCChanges with both extended "
+                "rights), same 4662 event as its components and DCSync.\\n"
+                "  IMPACT-VS-LOUDNESS: the unsourced 2.5 priced only the attribute read, "
+                "ignoring that the *replication request itself* is what generates 4662. "
+                "The channel is identical to DCSync: SACL-dependent native auditing, "
+                "no endpoint rule. Equal to its components by derivation."
+            ),
+            source=(
+                "Same rule and selection as DCSync above; the 4662 Properties|contains "
+                "matches GetChangesInFilteredSet's GUID 89e95b76-444d-4c62-991a-0facbeda640c "
+                "as an independent selection term. ATT&CK T1003.006 from the rule's tags."
+            ),
+        ),
     "ReadGMSAPassword": _w(2.5, "Same shape as the LAPS read."),
     "DumpSMSAPassword": _w(4.0, "Requires host access first, so it rides on "
                                 "whatever noise got you there."),

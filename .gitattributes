@@ -36,3 +36,17 @@ docs/*.md text=auto eol=lf
 # Vendored collector exports. Binary, and the sha256 of each is recorded in
 # data/collection_provenance.json: line-ending translation would break them.
 data/**/*.zip binary
+
+# Added 2026-12-05 for the conference census and the Option 2 benchmark. Every
+# file below is cited by sha256 (tools/robustness/frame.py FROZEN, benchmark
+# manifests' code_sha256, RESULTS_SHA256SUMS.txt). Their line endings are mixed
+# (some CRLF, some LF) and the digests are of those exact bytes, so git must
+# store and emit them unchanged on every platform and autocrlf setting.
+stealthpath/risk.py -text
+stealthpath/planners/exact_history.py -text
+stealthpath/planners/q_learning.py -text
+tools/benchmark/** -text
+tools/robustness/** -text
+tests/test_benchmark_astar.py -text
+docs/conference_2026/** -text
+results/conference_2026/** -text

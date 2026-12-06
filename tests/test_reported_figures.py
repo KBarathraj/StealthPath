@@ -69,8 +69,8 @@ def test_deferred_weight_count_is_derived_from_the_risk_table():
     missing = unsourced()
     sourced = total - len(missing)
     assert total == 35
-    assert sourced == 22
-    assert len(missing) == 13
+    assert sourced == 23
+    assert len(missing) == 12
 
 
 def test_the_two_counts_are_different_quantities():
@@ -211,7 +211,7 @@ def test_k_is_the_declared_value():
 
 
 def test_h5_h6_figures_come_from_the_artifact():
-    """45,056 / 1,467 / 14, +53.45% and +0.00%, convergence 11k-37k."""
+    """45,056 / 1,467 / 14, +53.45% and +0.00%, convergence 11k-38k."""
     if not RESULTS.exists():
         import pytest
         pytest.skip("results/h5_h6.json not generated")
@@ -232,7 +232,7 @@ def test_h5_h6_figures_come_from_the_artifact():
     assert gaps["TYWIN.LANNISTER"] == [0.53448276]
 
     conv = [s["converged_at_episode"] for v in rl.values() for s in v["seeds"]]
-    assert (min(conv), max(conv)) == (11_000, 37_000)
+    assert (min(conv), max(conv)) == (11_000, 38_000)
     assert all(s["base_gap_vs_optimum"] == 0.0
                for v in rl.values() for s in v["seeds"])
 

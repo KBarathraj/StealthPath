@@ -155,8 +155,8 @@ def test_artifact_records_the_provenance_needed_to_reproduce(artifact):
     assert artifact["rl_config"]["episodes"] == 50_000
     assert artifact["rl_config"]["retrained_after_perturbation"] is False
     assert artifact["risk_model"]["repeat_multiplier_k"] == 1.2
-    assert artifact["risk_model"]["weights_sourced_count"] == 21
-    assert artifact["risk_model"]["weights_unsourced_count"] == 14
+    assert artifact["risk_model"]["weights_sourced_count"] == 23
+    assert artifact["risk_model"]["weights_unsourced_count"] == 12
     assert artifact["planner_config"]["max_hops"] == 20
 
 

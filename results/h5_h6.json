@@ -80,7 +80,7 @@
     "tie_breaking": "lowest edge index, deterministic",
     "traversal_view": "with_gpo_expansion()"
   },
-  "python": "3.12.10",
+  "python": "3.13.11",
   "results": {
     "h5_rl_no_retraining": {
       "SAMWELL.TARLY@NORTH": {
@@ -285,11 +285,11 @@
             "base_gap_vs_optimum": 0.0,
             "base_policy_cost": 15.1,
             "converged": true,
-            "converged_at_episode": 36000,
+            "converged_at_episode": 37000,
             "evaluated_on": "perturbed",
-            "goal_reached_episodes": 20105,
+            "goal_reached_episodes": 20083,
             "perturbed_gap_vs_new_optimum": 0.0,
-            "q_table_entries": 1076,
+            "q_table_entries": 1080,
             "replayed_cost": 15.1,
             "replayed_hops": 4,
             "replayed_route": [
@@ -307,11 +307,11 @@
             "base_gap_vs_optimum": 0.0,
             "base_policy_cost": 15.1,
             "converged": true,
-            "converged_at_episode": 37000,
+            "converged_at_episode": 38000,
             "evaluated_on": "perturbed",
-            "goal_reached_episodes": 20078,
+            "goal_reached_episodes": 20109,
             "perturbed_gap_vs_new_optimum": 0.0,
-            "q_table_entries": 1092,
+            "q_table_entries": 1090,
             "replayed_cost": 15.1,
             "replayed_hops": 4,
             "replayed_route": [
@@ -329,9 +329,9 @@
             "base_gap_vs_optimum": 0.0,
             "base_policy_cost": 15.1,
             "converged": true,
-            "converged_at_episode": 36000,
+            "converged_at_episode": 37000,
             "evaluated_on": "perturbed",
-            "goal_reached_episodes": 20190,
+            "goal_reached_episodes": 20208,
             "perturbed_gap_vs_new_optimum": 0.0,
             "q_table_entries": 1104,
             "replayed_cost": 15.1,
@@ -351,11 +351,11 @@
             "base_gap_vs_optimum": 0.0,
             "base_policy_cost": 15.1,
             "converged": true,
-            "converged_at_episode": 36000,
+            "converged_at_episode": 37000,
             "evaluated_on": "perturbed",
-            "goal_reached_episodes": 20138,
+            "goal_reached_episodes": 20167,
             "perturbed_gap_vs_new_optimum": 0.0,
-            "q_table_entries": 1100,
+            "q_table_entries": 1086,
             "replayed_cost": 15.1,
             "replayed_hops": 4,
             "replayed_route": [
@@ -375,9 +375,9 @@
             "converged": true,
             "converged_at_episode": 36000,
             "evaluated_on": "perturbed",
-            "goal_reached_episodes": 20162,
+            "goal_reached_episodes": 20181,
             "perturbed_gap_vs_new_optimum": 0.0,
-            "q_table_entries": 1074,
+            "q_table_entries": 1081,
             "replayed_cost": 15.1,
             "replayed_hops": 4,
             "replayed_route": [
@@ -1202,12 +1202,14 @@
       "GetChangesInFilteredSet",
       "HasSession",
       "MemberOf",
+      "Owns",
       "SQLAdmin",
       "SpoofSIDHistory",
+      "SyncLAPSPassword",
       "WriteDacl",
       "WriteOwner"
     ],
-    "weights_sourced_count": 21,
+    "weights_sourced_count": 23,
     "weights_total": 35,
     "weights_unsourced": [
       "AddKeyCredentialLink",
@@ -1216,16 +1218,14 @@
       "DumpSMSAPassword",
       "ExecuteDCOM",
       "HasSIDHistory",
-      "Owns",
       "ReadGMSAPassword",
       "ReadLAPSPassword",
-      "SyncLAPSPassword",
       "TrustedBy",
       "WriteAccountRestrictions",
       "WriteGPLink",
       "WriteSPN"
     ],
-    "weights_unsourced_count": 14
+    "weights_unsourced_count": 12
   },
   "rl_config": {
     "action_space": "walkable out-edges of the current node",

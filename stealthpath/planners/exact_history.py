@@ -89,9 +89,24 @@ def exact_history_search(graph: AttackGraph,
                          max_hops: int = 20) -> Path | None:
     """Least-risk route under a history-dependent cost model, exactly.
 
-    Uniform-cost search: states are popped in nondecreasing cost order, so the
-    first goal state popped is optimal. Ties break on an insertion counter, which
-    makes the result deterministic without depending on node indices.
+    Uniform-cost search over the augmented state `(node, category_set)`: states
+    are popped in nondecreasing cost order, so the first goal state popped is
+    optimal. Ties break on an insertion counter, which makes the result
+    deterministic without depending on node indices.
+
+    **Dominance is Pareto on `(cost, hops)`, not cost-only.** A new arrival at an
+    augmented state is kept unless an existing arrival there is *both* no more
+    expensive *and* no longer (in hops). Keeping only the cheapest arrival per
+    `(node, category_set)` is unsound when `max_hops` binds: a cheaper-but-longer
+    arrival can evict a costlier-but-shorter one whose remaining hop budget was
+    the only way to complete a feasible route (see
+    docs/audit_2026-11/14_EXACT_SEARCH_DOMINANCE_AUDIT.md for the counterexample).
+    The suffix cost from an augmented state depends only on its `category_set`
+    (the model re-derives "seen" from it, `synth` below), so two arrivals that
+    share `category_set` price every identical suffix identically — which is why a
+    one-dimensional `(cost, hops)` Pareto front per state is exact for the
+    hop-capped problem. When the cap never binds this reduces to the uncapped
+    optimum, so documented routes (well under the cap) are unchanged.
     """
     allowed = set(DEFAULT_TRAVERSAL_SET if allowed_rel_types is None
                   else allowed_rel_types)
@@ -105,29 +120,43 @@ def exact_history_search(graph: AttackGraph,
         # Sorted so the synthesised history is itself deterministic.
         return tuple(reps[c] for c in sorted(cats) if c in reps)
 
+    State = tuple[int, frozenset[str]]
+    Label = tuple[float, int]                       # (cost, hops)
+
     counter = 0
-    heap: list[tuple[float, int, int, frozenset[str]]] = []
-    best: dict[tuple[int, frozenset[str]], float] = {}
-    prev: dict[tuple[int, frozenset[str]], tuple[tuple[int, frozenset[str]], int]] = {}
-    hops: dict[tuple[int, frozenset[str]], int] = {}
+    heap: list[tuple[float, int, int, frozenset[str], int]] = []
+    # Non-dominated `(cost, hops)` labels per augmented state.
+    front: dict[State, list[Label]] = {}
+    # Reconstruction keys include hops: a state can be on the front at several
+    # hop counts, and each is its own back-pointer.
+    prev: dict[tuple[int, frozenset[str], int],
+               tuple[tuple[int, frozenset[str], int], int]] = {}
+
+    def dominated(key: State, g: float, h: int) -> bool:
+        return any(g2 <= g and h2 <= h for (g2, h2) in front.get(key, ()))
+
+    def admit(key: State, g: float, h: int) -> None:
+        lst = front.setdefault(key, [])
+        # Drop anything this label dominates, then add it.
+        lst[:] = [(g2, h2) for (g2, h2) in lst if not (g <= g2 and h <= h2)]
+        lst.append((g, h))
 
     empty: frozenset[str] = frozenset()
     for s in sorted(set(sources)):
-        state = (s, empty)
-        if state not in best:
-            best[state] = 0.0
-            hops[state] = 0
-            heapq.heappush(heap, (0.0, counter, s, empty))
+        key = (s, empty)
+        if not dominated(key, 0.0, 0):
+            admit(key, 0.0, 0)
+            heapq.heappush(heap, (0.0, counter, s, empty, 0))
             counter += 1
 
     while heap:
-        total, _, node, cats = heapq.heappop(heap)
-        state = (node, cats)
-        if total > best.get(state, float("inf")):
+        total, _, node, cats, h = heapq.heappop(heap)
+        key = (node, cats)
+        if (total, h) not in front.get(key, ()):     # stale: removed/dominated since push
             continue
-        if node in target_set and hops[state] > 0:
-            return _reconstruct(graph, state, prev, total)
-        if hops[state] >= max_hops:
+        if node in target_set and h > 0:
+            return _reconstruct(graph, (node, cats, h), prev, total)
+        if h >= max_hops:
             continue
 
         history = synth(cats)
@@ -136,20 +165,22 @@ def exact_history_search(graph: AttackGraph,
             if edge.rel_type not in allowed:
                 continue
             step = cost(graph, ei, history)
-            nxt = (edge.target, cats | {category_of(edge.rel_type)})
-            new_total = total + step
-            if new_total < best.get(nxt, float("inf")):
-                best[nxt] = new_total
-                prev[nxt] = (state, ei)
-                hops[nxt] = hops[state] + 1
-                heapq.heappush(heap, (new_total, counter, nxt[0], nxt[1]))
+            ncats = cats | {category_of(edge.rel_type)}
+            nkey: State = (edge.target, ncats)
+            ng, nh = total + step, h + 1
+            if nh > max_hops:
+                continue
+            if not dominated(nkey, ng, nh):
+                admit(nkey, ng, nh)
+                prev[(edge.target, ncats, nh)] = ((node, cats, h), ei)
+                heapq.heappush(heap, (ng, counter, edge.target, ncats, nh))
                 counter += 1
 
     return None
 
 
 def _reconstruct(graph: AttackGraph,
-                 state: tuple[int, frozenset[str]],
+                 state: tuple[int, frozenset[str], int],
                  prev: dict, total: float) -> Path:
     nodes: list[int] = [state[0]]
     edges: list[int] = []

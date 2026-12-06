@@ -50,3 +50,20 @@ tools/robustness/** -text
 tests/test_benchmark_astar.py -text
 docs/conference_2026/** -text
 results/conference_2026/** -text
+
+# Added 2026-12-06 for the census and Tier 1 harnesses (P-c). Their sha256 is
+# cited in docs/conference_2026 and listed in
+# results/conference_2026/CENSUS_TIER1_SHA256SUMS.txt; stealthpath/analysis is
+# the certificate module the benchmark report also cites by digest. Same rule
+# as above: store and emit the exact bytes on every platform.
+stealthpath/analysis/** -text
+tools/boundary_census.py -text
+tools/boundary_experiment.py -text
+tools/count_baseline_cooptimal.py -text
+tools/tie_bounds_exact.py -text
+tools/figure_boundary_census.py -text
+tools/figure_boundary_experiment.py -text
+tools/derive_robustness_bands.py -text
+tools/validate_non_switch_*.py -text
+tools/verify_census_tier1.py -text
+tools/smoke_census_tier1.py -text

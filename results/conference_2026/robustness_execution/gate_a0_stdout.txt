@@ -1,0 +1,43 @@
+{
+  "gate": "A0",
+  "status": "PASSED",
+  "criteria": {
+    "rows_reconciled_426384": true,
+    "zero_infeasible": true,
+    "zero_census_column_mismatches": true,
+    "switch_set_identical_to_census": true,
+    "switch_count_84": true,
+    "tie_bounds_84_83_91": true,
+    "disappear_1_additional_7": true,
+    "multi_seq_set_equals_preflight_123577": true,
+    "distinct_R_set_equals_recorded_8": true,
+    "tie_cost_matches_census": true,
+    "anchor_R_within_extrema": true,
+    "bounds_bracket_production": true,
+    "gateC_decomposition_exact": true,
+    "frozen_digests_unchanged": true,
+    "production_table_unchanged": true
+  },
+  "tally": {
+    "rows": 426384,
+    "tie_anchor_outside_range": 0,
+    "switch_min": 83,
+    "switch_max": 91,
+    "disappear": 1,
+    "additional": 7,
+    "bound_order_violation": 0,
+    "gateC_violations": 0,
+    "missing_rows": 0
+  },
+  "tie_sensitivity_fields": {
+    "1_switches_production": 84,
+    "2_switches_min": 83,
+    "3_switches_max": 91,
+    "4_pairs_multi_seq": 123577,
+    "5_pairs_distinct_R": 8,
+    "6_switches_disappear": 1,
+    "7_switches_additional": 7
+  },
+  "mismatch_by_column": {},
+  "wall_seconds": 860.4
+}

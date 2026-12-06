@@ -1,0 +1,12 @@
+{
+  "gate": "B",
+  "status": "PASSED",
+  "criteria": {
+    "P0_426384_pairs": true,
+    "P1_426384_pairs": true,
+    "P0_zero_feasibility_or_cost_differences": true,
+    "P1_zero_feasibility_or_cost_differences": true,
+    "frozen_unchanged": true
+  },
+  "wall_seconds": 201.0
+}

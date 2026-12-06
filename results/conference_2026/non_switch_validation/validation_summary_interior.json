@@ -1,0 +1,77 @@
+{
+  "agreement": {
+    "disagreements": 0,
+    "pairs_fully_agreeing": 279
+  },
+  "base_graph_sha256": "3c1bef97f75df7d224a1e35767cdb3bdf0cb3348b8dd8bbff0d777f924a65ba2",
+  "checked": {
+    "pairs": 279,
+    "search_solves": 1395
+  },
+  "coverage": {
+    "edge_on_route": {
+      "off": 144,
+      "on": 135
+    },
+    "entry": {
+      "ADMINISTRATOR@ESSOS.LOCAL": 6,
+      "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL": 11,
+      "ADMINISTRATOR@SEVENKINGDOMS.LOCAL": 6,
+      "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL": 12,
+      "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL": 8,
+      "DAENERYS.TARGARYEN@ESSOS.LOCAL": 11,
+      "DROGON@ESSOS.LOCAL": 12,
+      "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL": 10,
+      "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL": 12,
+      "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL": 12,
+      "LORD.VARYS@SEVENKINGDOMS.LOCAL": 12,
+      "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL": 12,
+      "PETYER.BAELISH@SEVENKINGDOMS.LOCAL": 12,
+      "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL": 11,
+      "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL": 15,
+      "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL": 10,
+      "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL": 11,
+      "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL": 15,
+      "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL": 13,
+      "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL": 12,
+      "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL": 12,
+      "VAGRANT@ESSOS.LOCAL": 15,
+      "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL": 15,
+      "VAGRANT@SEVENKINGDOMS.LOCAL": 14
+    },
+    "repeat_mass": {
+      "R0": 175,
+      "Rpos": 104
+    },
+    "stratum": {
+      "across": 152,
+      "within": 127
+    }
+  },
+  "disagreement_detail": [],
+  "driver_sha256": "b3cba248b14d062d8f1ef1d945b0af7a5ed02ad12f2e9f5fb045a82bc541a157",
+  "environment": {
+    "machine": "AMD64",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.11"
+  },
+  "k_values_checked": [
+    1.0,
+    2.0,
+    1.25,
+    1.5,
+    1.75
+  ],
+  "reference_implementation": "tools/validate_non_switch_reference.py::label_correcting_route (imported, not restated)",
+  "reference_sha256": "1e063c4b6554463e677710e455423bde1d13dba3be4fe2437302eb7142dd098b",
+  "runtime_seconds": 2638.63,
+  "selection": {
+    "cells_filled": 99,
+    "method": "deterministic stratified: shuffle the non-switch population with the seed, scan in that order, admit a pair while its (entry, stratum, edge-on-route, R>0) cell is short of per_cell",
+    "pairs_scanned": 102752,
+    "per_cell": 3,
+    "seed": 20261129
+  },
+  "validation": "non-switch validation pass B: interior penalty values",
+  "verdict": "INDEPENDENT VALIDATION PASSED"
+}

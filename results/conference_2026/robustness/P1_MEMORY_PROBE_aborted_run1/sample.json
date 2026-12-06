@@ -1,0 +1,396 @@
+{
+  "configs": [
+    [
+      1138,
+      882,
+      "AdminTo"
+    ],
+    [
+      1157,
+      882,
+      "SyncLAPSPassword"
+    ],
+    [
+      1899,
+      1515,
+      "DCSync"
+    ],
+    [
+      2385,
+      1779,
+      "DCSync"
+    ],
+    [
+      2748,
+      1838,
+      "SpoofSIDHistory"
+    ],
+    [
+      3135,
+      2008,
+      "AddSelf"
+    ],
+    [
+      3809,
+      2228,
+      "AddMember"
+    ],
+    [
+      4123,
+      2316,
+      "ReadGMSAPassword"
+    ],
+    [
+      4202,
+      2328,
+      "MemberOf"
+    ],
+    [
+      4392,
+      2388,
+      "Owns"
+    ],
+    [
+      4563,
+      2417,
+      "AddAllowedToAct"
+    ],
+    [
+      4930,
+      2445,
+      "HasSession"
+    ],
+    [
+      5324,
+      2541,
+      "AllowedToAct"
+    ],
+    [
+      5534,
+      2551,
+      "WriteSPN"
+    ],
+    [
+      6468,
+      2658,
+      "HasSIDHistory"
+    ],
+    [
+      6901,
+      2697,
+      "MemberOf"
+    ],
+    [
+      6973,
+      2714,
+      "CanPSRemote"
+    ],
+    [
+      7000,
+      2726,
+      "CanPSRemote"
+    ],
+    [
+      7105,
+      2743,
+      "AdminTo"
+    ],
+    [
+      7109,
+      2743,
+      "CanRDP"
+    ],
+    [
+      7115,
+      2743,
+      "HasSIDHistory"
+    ],
+    [
+      7117,
+      2743,
+      "MemberOf"
+    ],
+    [
+      7119,
+      2743,
+      "ReadGMSAPassword"
+    ],
+    [
+      7120,
+      2743,
+      "ReadLAPSPassword"
+    ],
+    [
+      7122,
+      2743,
+      "SpoofSIDHistory"
+    ],
+    [
+      7186,
+      2752,
+      "AdminTo"
+    ],
+    [
+      8381,
+      3018,
+      "ExecuteDCOM"
+    ],
+    [
+      8472,
+      3030,
+      "SpoofSIDHistory"
+    ],
+    [
+      9105,
+      3090,
+      "AllowedToDelegate"
+    ],
+    [
+      9211,
+      3105,
+      "AdminTo"
+    ],
+    [
+      9405,
+      3126,
+      "DCSync"
+    ],
+    [
+      10922,
+      3637,
+      "HasSIDHistory"
+    ],
+    [
+      12694,
+      4154,
+      "AdminTo"
+    ],
+    [
+      12825,
+      4248,
+      "AddAllowedToAct"
+    ],
+    [
+      12826,
+      4248,
+      "AddKeyCredentialLink"
+    ],
+    [
+      12827,
+      4248,
+      "AddMember"
+    ],
+    [
+      12828,
+      4248,
+      "AddSelf"
+    ],
+    [
+      13700,
+      4598,
+      "ExecuteDCOM"
+    ],
+    [
+      14551,
+      4656,
+      "WriteOwner"
+    ],
+    [
+      15237,
+      5178,
+      "DCSync"
+    ],
+    [
+      15266,
+      5189,
+      "ExecuteDCOM"
+    ],
+    [
+      15289,
+      5205,
+      "CanPSRemote"
+    ],
+    [
+      15400,
+      5280,
+      "DumpSMSAPassword"
+    ],
+    [
+      16267,
+      5421,
+      "GenericAll"
+    ],
+    [
+      16530,
+      5439,
+      "AllowedToDelegate"
+    ],
+    [
+      16752,
+      5459,
+      "ForceChangePassword"
+    ],
+    [
+      17350,
+      5492,
+      "HasSession"
+    ]
+  ],
+  "reasons": {
+    "1138": [
+      "cell:across/local_admin"
+    ],
+    "1157": [
+      "touches_P1_split"
+    ],
+    "1899": [
+      "cell:across/domain_replication"
+    ],
+    "2385": [
+      "cell:across/domain_replication"
+    ],
+    "2748": [
+      "cell:across/trust"
+    ],
+    "3135": [
+      "cell:across/acl_abuse"
+    ],
+    "3809": [
+      "touches_P1_split"
+    ],
+    "4123": [
+      "cell:across/credential_access"
+    ],
+    "4202": [
+      "cell:across/group_membership"
+    ],
+    "4392": [
+      "cell:within/acl_abuse"
+    ],
+    "4563": [
+      "cell:across/delegation"
+    ],
+    "4930": [
+      "cell:across/session"
+    ],
+    "5324": [
+      "cell:across/delegation"
+    ],
+    "5534": [
+      "cell:across/acl_abuse"
+    ],
+    "6468": [
+      "cell:across/credential_access"
+    ],
+    "6901": [
+      "cell:across/group_membership"
+    ],
+    "6973": [
+      "cell:within/remote_execution"
+    ],
+    "7000": [
+      "anchor_config"
+    ],
+    "7105": [
+      "deep_baseline_routes"
+    ],
+    "7109": [
+      "deep_baseline_routes"
+    ],
+    "7115": [
+      "deep_baseline_routes"
+    ],
+    "7117": [
+      "deep_baseline_routes"
+    ],
+    "7119": [
+      "deep_baseline_routes"
+    ],
+    "7120": [
+      "deep_baseline_routes"
+    ],
+    "7122": [
+      "deep_baseline_routes"
+    ],
+    "7186": [
+      "deep_baseline_routes"
+    ],
+    "8381": [
+      "cell:across/remote_execution"
+    ],
+    "8472": [
+      "cell:across/trust"
+    ],
+    "9105": [
+      "cell:within/delegation"
+    ],
+    "9211": [
+      "cell:across/local_admin"
+    ],
+    "9405": [
+      "touches_P1_split"
+    ],
+    "10922": [
+      "touches_P1_split"
+    ],
+    "12694": [
+      "touches_P1_split"
+    ],
+    "12825": [
+      "max_source_out_degree"
+    ],
+    "12826": [
+      "max_source_out_degree"
+    ],
+    "12827": [
+      "max_source_out_degree"
+    ],
+    "12828": [
+      "max_source_out_degree"
+    ],
+    "13700": [
+      "touches_P1_split"
+    ],
+    "14551": [
+      "cell:within/acl_abuse"
+    ],
+    "15237": [
+      "touches_P1_split"
+    ],
+    "15266": [
+      "cell:across/remote_execution"
+    ],
+    "15289": [
+      "cell:within/remote_execution"
+    ],
+    "15400": [
+      "cell:within/credential_access"
+    ],
+    "16267": [
+      "touches_P1_split"
+    ],
+    "16530": [
+      "cell:within/delegation"
+    ],
+    "16752": [
+      "cell:within/credential_access"
+    ],
+    "17350": [
+      "cell:across/session"
+    ]
+  },
+  "n_configs": 47,
+  "n_pairs": 1128,
+  "method": {
+    "seed": 20261201,
+    "per_cell": 2,
+    "cells": "(census stratum, new_category) of the configuration",
+    "n_deep": 8,
+    "n_acl": 8,
+    "n_degree": 4,
+    "anchors": [
+      7000
+    ],
+    "entries": "all 24 Gate G principals for every configuration"
+  }
+}

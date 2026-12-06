@@ -1,0 +1,130 @@
+== A1a 2026-12-02T18:51:40+05:30
+{
+  "scenario": "A1a",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 79,
+    "denominator": 426384,
+    "rate": 0.00018527899733573492,
+    "difference_from_census_84": -5,
+    "class": "changed"
+  },
+  "wall_seconds": 2486.6
+}
+== A2a 2026-12-02T19:33:08+05:30
+{
+  "scenario": "A2a",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 73,
+    "denominator": 426384,
+    "rate": 0.00017120717475327404,
+    "difference_from_census_84": -11,
+    "class": "changed"
+  },
+  "wall_seconds": 2600.8
+}
+== A2b 2026-12-02T20:16:31+05:30
+{
+  "scenario": "A2b",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 73,
+    "denominator": 426384,
+    "rate": 0.00017120717475327404,
+    "difference_from_census_84": -11,
+    "class": "changed"
+  },
+  "wall_seconds": 2471.9
+}
+== A3 2026-12-02T20:57:44+05:30
+{
+  "scenario": "A3",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 84,
+    "denominator": 426384,
+    "rate": 0.00019700551615445234,
+    "difference_from_census_84": 0,
+    "class": "identical"
+  },
+  "wall_seconds": 2289.0
+}
+== A4a 2026-12-02T21:35:55+05:30
+{
+  "scenario": "A4a",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 17756,
+    "denominator": 426384,
+    "rate": 0.04164321362902923,
+    "difference_from_census_84": 17672,
+    "class": "changed"
+  },
+  "wall_seconds": 2801.9
+}
+== P1 2026-12-02T22:22:39+05:30
+== PAUSED by user during P1 2026-12-02T23:14:44.3128028+05:30; P1 output is partial and must be rerun
+== RESUMED 2026-12-03T18:43:51+05:30
+== P1 2026-12-03T18:43:51+05:30
+{
+  "scenario": "P1",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 59,
+    "denominator": 426384,
+    "rate": 0.00013837292206086532,
+    "difference_from_census_84": -25,
+    "class": "changed"
+  },
+  "wall_seconds": 4722.7
+}
+== J1 2026-12-03T20:02:37+05:30
+{
+  "scenario": "J1",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 54,
+    "denominator": 426384,
+    "rate": 0.00012664640324214793,
+    "difference_from_census_84": -30,
+    "class": "changed"
+  },
+  "wall_seconds": 4097.3
+}
+== J2a 2026-12-03T21:10:55+05:30
+{
+  "scenario": "J2a",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 38,
+    "denominator": 426384,
+    "rate": 8.912154302225225e-05,
+    "difference_from_census_84": -46,
+    "class": "changed"
+  },
+  "wall_seconds": 1766.7
+}
+== J2b 2026-12-03T21:40:23+05:30
+{
+  "scenario": "J2b",
+  "status": "PASSED",
+  "failed": [],
+  "primary": {
+    "switches_K2": 38,
+    "denominator": 426384,
+    "rate": 8.912154302225225e-05,
+    "difference_from_census_84": -46,
+    "class": "changed"
+  },
+  "wall_seconds": 1750.0
+}
+== done 2026-12-03T22:09:34+05:30

@@ -1,0 +1,57 @@
+{
+  "agreement": {
+    "co_optimal_route_identity_differs": 0,
+    "disagreements": 0,
+    "pairs_fully_agreeing": 426300,
+    "route_classification_agreeing": 426300
+  },
+  "base_graph_sha256": "3c1bef97f75df7d224a1e35767cdb3bdf0cb3348b8dd8bbff0d777f924a65ba2",
+  "checked": {
+    "configurations": 17766,
+    "cost_comparisons": 852600,
+    "pairs": 426300,
+    "pairs_in_first_run": 178333,
+    "pairs_in_resumed_run": 247967
+  },
+  "coverage": {
+    "by_edge_on_reference_route": {
+      "off": 246441,
+      "on": 1526
+    }
+  },
+  "disagreement_detail": [],
+  "environment": {
+    "machine": "AMD64",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.11"
+  },
+  "exhaustive_complete": true,
+  "k_endpoints": [
+    1.0,
+    2.0
+  ],
+  "mode": "exhaustive",
+  "population": {
+    "genuine_switches": 84,
+    "non_switch_pairs": 426300,
+    "pairs_total": 426384
+  },
+  "protocol_matches_frozen": true,
+  "protocol_sha256": "d6b78678bd25a11a91c6458b8222a12d19b63d27ac714565dac8ff46a94d72c9",
+  "reference_implementation": "tools/validate_non_switch_reference.py::label_correcting_route",
+  "reference_sha256": "1e063c4b6554463e677710e455423bde1d13dba3be4fe2437302eb7142dd098b",
+  "resume_driver": "tools/validate_non_switch_resume.py",
+  "resume_driver_sha256": "94954be4afe74773f03ee19dceac9ec146fab21309ed81dae7ae198f81fc042e",
+  "rows_files": [
+    "validation_rows_exhaustive_part1.jsonl.gz",
+    "validation_rows_exhaustive_part2.jsonl.gz"
+  ],
+  "runtime_seconds_resumed_run": 783.87,
+  "selection": {
+    "method": "exhaustive",
+    "seed": null
+  },
+  "validation": "independent non-switch reference validation (pass A)",
+  "verdict": "INDEPENDENT VALIDATION PASSED",
+  "workers": 12
+}

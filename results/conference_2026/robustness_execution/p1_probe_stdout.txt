@@ -1,0 +1,77 @@
+{
+  "memory": {
+    "workers": 12,
+    "chunk": 1,
+    "wall_seconds": 1.28,
+    "configs": 47,
+    "pairs": 1128,
+    "peak_total_wss_MiB": 1348.1,
+    "peak_total_private_MiB": 10806.6,
+    "max_worker_peak_wss_MiB": 42.2,
+    "max_worker_peak_private_MiB": 769.2,
+    "parent_peak_wss_MiB": 843.5,
+    "worker_cpu_seconds_total": 13.8,
+    "cpu_utilisation_of_12_workers": 0.898,
+    "config_seconds": {
+      "min": 0.162,
+      "max": 0.244,
+      "mean": 0.207
+    },
+    "monitor_samples": 7,
+    "monitor_interval_s": 0.2,
+    "note": "per-worker peaks are the OS peak counters (exact); total peaks are the max of 0.2 s samples of the summed current values (a lower bound). cpu = sum of worker process_time at their last task / (wall x 12)."
+  },
+  "pareto": {
+    "status": "AGREE",
+    "criteria": {
+      "zero_feasibility_mismatch": true,
+      "zero_ref_strictly_cheaper": true,
+      "zero_b_strictly_cheaper": true,
+      "zero_instrumented_mismatch": true,
+      "zero_reprice_violations": true,
+      "zero_hop_cap_violations": true,
+      "zero_prod_k1_mismatch": true,
+      "solve_count": true
+    },
+    "tally": {
+      "solves": 6768,
+      "feasibility_mismatch": 0,
+      "instrumented_mismatch": 0,
+      "ref_strictly_cheaper": 0,
+      "b_strictly_cheaper": 0,
+      "ref_hops_gt_b_hops_at_equal_cost": 0,
+      "ref_hops_lt_b_hops_at_equal_cost": 0,
+      "witness_sequence_differs_equal_cost": 236,
+      "reprice_violations": 0,
+      "hop_cap_violations": 0,
+      "b_hops_ge_15": 0,
+      "ref_hops_ge_15": 0,
+      "prod_k1_cost_mismatch": 0,
+      "solves_k1.0": 1128,
+      "solves_k1.2": 1128,
+      "solves_k1.5": 1128,
+      "solves_k2.0": 1128,
+      "solves_k3.0": 1128,
+      "solves_k5.0": 1128
+    },
+    "max_abs_cost_difference": 0.0,
+    "max_frontier": {
+      "b_max_heap": 226,
+      "b_front_labels": 261,
+      "b_front_states": 261,
+      "ref_max_layer_states": 10641,
+      "ref_layer_states_total": 165720
+    },
+    "k_values": [
+      1.0,
+      1.2,
+      1.5,
+      2.0,
+      3.0,
+      5.0
+    ],
+    "wall_seconds": 290.8,
+    "workers": 12
+  },
+  "manifest_status": "AGREE"
+}

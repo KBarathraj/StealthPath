@@ -1,0 +1,53 @@
+{
+  "label": "EXPLORATORY RESOURCE MEASUREMENT -- P1_MEMORY_PROBE. Excluded from the registered robustness results. No switch counts or sensitivity conclusions are derived from or reported for this sample.",
+  "status": "AGREE",
+  "criteria": {
+    "zero_feasibility_mismatch": true,
+    "zero_ref_strictly_cheaper": true,
+    "zero_b_strictly_cheaper": true,
+    "zero_instrumented_mismatch": true,
+    "zero_reprice_violations": true,
+    "zero_hop_cap_violations": true,
+    "zero_prod_k1_mismatch": true,
+    "solve_count": true
+  },
+  "tally": {
+    "solves": 6768,
+    "feasibility_mismatch": 0,
+    "instrumented_mismatch": 0,
+    "ref_strictly_cheaper": 0,
+    "b_strictly_cheaper": 0,
+    "ref_hops_gt_b_hops_at_equal_cost": 0,
+    "ref_hops_lt_b_hops_at_equal_cost": 0,
+    "witness_sequence_differs_equal_cost": 236,
+    "reprice_violations": 0,
+    "hop_cap_violations": 0,
+    "b_hops_ge_15": 0,
+    "ref_hops_ge_15": 0,
+    "prod_k1_cost_mismatch": 0,
+    "solves_k1.0": 1128,
+    "solves_k1.2": 1128,
+    "solves_k1.5": 1128,
+    "solves_k2.0": 1128,
+    "solves_k3.0": 1128,
+    "solves_k5.0": 1128
+  },
+  "max_abs_cost_difference": 0.0,
+  "max_frontier": {
+    "b_max_heap": 226,
+    "b_front_labels": 261,
+    "b_front_states": 261,
+    "ref_max_layer_states": 10641,
+    "ref_layer_states_total": 165720
+  },
+  "k_values": [
+    1.0,
+    1.2,
+    1.5,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "wall_seconds": 290.8,
+  "workers": 12
+}

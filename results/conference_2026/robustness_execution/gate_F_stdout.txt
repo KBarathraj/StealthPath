@@ -1,0 +1,10 @@
+{
+  "gate": "F",
+  "status": "PASSED",
+  "criteria": {
+    "A0_2400_rows_byte_identical": true,
+    "P0_2400_rows_byte_identical": true,
+    "frozen_unchanged": true
+  },
+  "wall_seconds": 21.6
+}

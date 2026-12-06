@@ -1,0 +1,15 @@
+{
+  "gate": "E",
+  "status": "PASSED",
+  "criteria": {
+    "i_gateC_passed_in_A0_and_P0": true,
+    "ii_feasible_and_min_hops_identical_across_grid_all_pairs": true,
+    "iii_pairs_differing_from_census": true,
+    "iii_reference_zero_disagreements_all_426384": true,
+    "iv_positive_control_84_of_84": true,
+    "v_interior_zero_certificate_violations": true,
+    "reference_self_decomposition_exact": true,
+    "frozen_unchanged": true
+  },
+  "wall_seconds": 3166.8
+}

@@ -1,0 +1,2480 @@
+[
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 245,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 329,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "AddMember",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "AddMember",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@ESSOS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 246,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 329,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "AddSelf",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "AddSelf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@ESSOS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 256,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 329,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "GenericAll",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "GenericAll",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@ESSOS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@ESSOS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 257,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 329,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "GenericWrite",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "GenericWrite",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@ESSOS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@ESSOS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 260,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 329,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "Owns",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "Owns",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@ESSOS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@ESSOS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 266,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 329,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "WriteAccountRestrictions",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "WriteAccountRestrictions",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@ESSOS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 267,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 329,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "WriteDacl",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "WriteDacl",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@ESSOS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@ESSOS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 268,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 329,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "WriteOwner",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "WriteOwner",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@ESSOS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@ESSOS.LOCAL"
+ },
+ {
+  "B1": 3.9,
+  "R1": 0.3,
+  "config_id": 3302,
+  "dB": 0.2,
+  "dR": -0.3,
+  "edge_index": 2138,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 3.9,
+  "kK_cost": 4.1,
+  "k_star": 1.666667,
+  "new_type": "CanRDP",
+  "old_type": "GenericWrite",
+  "p_star_at_K": 4.2,
+  "route_k1": [
+   "MemberOf",
+   "CanRDP",
+   "MemberOf",
+   "MemberOf",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "DROGON@ESSOS.LOCAL"
+ },
+ {
+  "B1": 3.9,
+  "R1": 0.3,
+  "config_id": 3315,
+  "dB": 0.2,
+  "dR": -0.3,
+  "edge_index": 2138,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 3.9,
+  "kK_cost": 4.1,
+  "k_star": 1.666667,
+  "new_type": "SpoofSIDHistory",
+  "old_type": "GenericWrite",
+  "p_star_at_K": 4.2,
+  "route_k1": [
+   "MemberOf",
+   "SpoofSIDHistory",
+   "MemberOf",
+   "MemberOf",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "DROGON@ESSOS.LOCAL"
+ },
+ {
+  "B1": 3.9,
+  "R1": 0.3,
+  "config_id": 3869,
+  "dB": 0.2,
+  "dR": -0.3,
+  "edge_index": 2237,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 3.9,
+  "kK_cost": 4.1,
+  "k_star": 1.666667,
+  "new_type": "CanRDP",
+  "old_type": "WriteDacl",
+  "p_star_at_K": 4.2,
+  "route_k1": [
+   "MemberOf",
+   "CanRDP",
+   "MemberOf",
+   "MemberOf",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "DROGON@ESSOS.LOCAL"
+ },
+ {
+  "B1": 3.9,
+  "R1": 0.3,
+  "config_id": 3883,
+  "dB": 0.2,
+  "dR": -0.3,
+  "edge_index": 2237,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 3.9,
+  "kK_cost": 4.1,
+  "k_star": 1.666667,
+  "new_type": "SpoofSIDHistory",
+  "old_type": "WriteDacl",
+  "p_star_at_K": 4.2,
+  "route_k1": [
+   "MemberOf",
+   "SpoofSIDHistory",
+   "MemberOf",
+   "MemberOf",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "DROGON@ESSOS.LOCAL"
+ },
+ {
+  "B1": 3.9,
+  "R1": 0.3,
+  "config_id": 4301,
+  "dB": 0.2,
+  "dR": -0.3,
+  "edge_index": 2364,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 3.9,
+  "kK_cost": 4.1,
+  "k_star": 1.666667,
+  "new_type": "CanRDP",
+  "old_type": "WriteOwner",
+  "p_star_at_K": 4.2,
+  "route_k1": [
+   "MemberOf",
+   "CanRDP",
+   "MemberOf",
+   "MemberOf",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "DROGON@ESSOS.LOCAL"
+ },
+ {
+  "B1": 3.9,
+  "R1": 0.3,
+  "config_id": 4315,
+  "dB": 0.2,
+  "dR": -0.3,
+  "edge_index": 2364,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@ESSOS.LOCAL",
+  "k1_cost": 3.9,
+  "kK_cost": 4.1,
+  "k_star": 1.666667,
+  "new_type": "SpoofSIDHistory",
+  "old_type": "WriteOwner",
+  "p_star_at_K": 4.2,
+  "route_k1": [
+   "MemberOf",
+   "SpoofSIDHistory",
+   "MemberOf",
+   "MemberOf",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@ESSOS.LOCAL",
+  "stratum": "across",
+  "target": "DROGON@ESSOS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 4.0,
+  "config_id": 4510,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 17.1,
+  "k_star": 1.625,
+  "new_type": "AddKeyCredentialLink",
+  "old_type": "HasSession",
+  "p_star_at_K": 18.6,
+  "route_k1": [
+   "SQLAdmin",
+   "AddKeyCredentialLink",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "AddKeyCredentialLink",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 13.6,
+  "R1": 4.0,
+  "config_id": 4511,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 13.6,
+  "kK_cost": 16.1,
+  "k_star": 1.625,
+  "new_type": "AddMember",
+  "old_type": "HasSession",
+  "p_star_at_K": 17.6,
+  "route_k1": [
+   "SQLAdmin",
+   "AddMember",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "AddMember",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 13.6,
+  "R1": 4.0,
+  "config_id": 4512,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 13.6,
+  "kK_cost": 16.1,
+  "k_star": 1.625,
+  "new_type": "AddSelf",
+  "old_type": "HasSession",
+  "p_star_at_K": 17.6,
+  "route_k1": [
+   "SQLAdmin",
+   "AddSelf",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "AddSelf",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 13.1,
+  "R1": 4.0,
+  "config_id": 4522,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 13.1,
+  "kK_cost": 15.6,
+  "k_star": 1.625,
+  "new_type": "GenericAll",
+  "old_type": "HasSession",
+  "p_star_at_K": 17.1,
+  "route_k1": [
+   "SQLAdmin",
+   "GenericAll",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "GenericAll",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 13.1,
+  "R1": 4.0,
+  "config_id": 4523,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 13.1,
+  "kK_cost": 15.6,
+  "k_star": 1.625,
+  "new_type": "GenericWrite",
+  "old_type": "HasSession",
+  "p_star_at_K": 17.1,
+  "route_k1": [
+   "SQLAdmin",
+   "GenericWrite",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "GenericWrite",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 13.1,
+  "R1": 4.0,
+  "config_id": 4526,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 13.1,
+  "kK_cost": 15.6,
+  "k_star": 1.625,
+  "new_type": "Owns",
+  "old_type": "HasSession",
+  "p_star_at_K": 17.1,
+  "route_k1": [
+   "SQLAdmin",
+   "Owns",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "Owns",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 13.6,
+  "R1": 4.0,
+  "config_id": 4532,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 13.6,
+  "kK_cost": 16.1,
+  "k_star": 1.625,
+  "new_type": "WriteAccountRestrictions",
+  "old_type": "HasSession",
+  "p_star_at_K": 17.6,
+  "route_k1": [
+   "SQLAdmin",
+   "WriteAccountRestrictions",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "WriteAccountRestrictions",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 13.1,
+  "R1": 4.0,
+  "config_id": 4533,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 13.1,
+  "kK_cost": 15.6,
+  "k_star": 1.625,
+  "new_type": "WriteDacl",
+  "old_type": "HasSession",
+  "p_star_at_K": 17.1,
+  "route_k1": [
+   "SQLAdmin",
+   "WriteDacl",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "WriteDacl",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 13.1,
+  "R1": 4.0,
+  "config_id": 4534,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 13.1,
+  "kK_cost": 15.6,
+  "k_star": 1.625,
+  "new_type": "WriteOwner",
+  "old_type": "HasSession",
+  "p_star_at_K": 17.1,
+  "route_k1": [
+   "SQLAdmin",
+   "WriteOwner",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "WriteOwner",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 4.0,
+  "config_id": 4535,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2414,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 17.1,
+  "k_star": 1.625,
+  "new_type": "WriteSPN",
+  "old_type": "HasSession",
+  "p_star_at_K": 18.6,
+  "route_k1": [
+   "SQLAdmin",
+   "WriteSPN",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "WriteSPN",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 4646,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "AddMember",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "AddMember",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.5,
+  "R1": 4.0,
+  "config_id": 4646,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.5,
+  "kK_cost": 20.0,
+  "k_star": 1.125,
+  "new_type": "AddMember",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.5,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "AddMember",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 4647,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "AddSelf",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "AddSelf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.5,
+  "R1": 4.0,
+  "config_id": 4647,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.5,
+  "kK_cost": 20.0,
+  "k_star": 1.125,
+  "new_type": "AddSelf",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.5,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "AddSelf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.0,
+  "R1": 4.0,
+  "config_id": 4651,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.0,
+  "kK_cost": 20.0,
+  "k_star": 1.25,
+  "new_type": "CanPSRemote",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.0,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "CanPSRemote",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 18.5,
+  "R1": 3.5,
+  "config_id": 4652,
+  "dB": 1.5,
+  "dR": -3.5,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 18.5,
+  "kK_cost": 20.0,
+  "k_star": 1.428571,
+  "new_type": "CanRDP",
+  "old_type": "MemberOf",
+  "p_star_at_K": 22.0,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "CanRDP",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4657,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "GenericAll",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "GenericAll",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.0,
+  "R1": 4.0,
+  "config_id": 4657,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.0,
+  "kK_cost": 20.0,
+  "k_star": 1.25,
+  "new_type": "GenericAll",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.0,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "GenericAll",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4658,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "GenericWrite",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "GenericWrite",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.0,
+  "R1": 4.0,
+  "config_id": 4658,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.0,
+  "kK_cost": 20.0,
+  "k_star": 1.25,
+  "new_type": "GenericWrite",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.0,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "GenericWrite",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4661,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "Owns",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "Owns",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.0,
+  "R1": 4.0,
+  "config_id": 4661,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.0,
+  "kK_cost": 20.0,
+  "k_star": 1.25,
+  "new_type": "Owns",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.0,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "Owns",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 4667,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "WriteAccountRestrictions",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "WriteAccountRestrictions",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.5,
+  "R1": 4.0,
+  "config_id": 4667,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.5,
+  "kK_cost": 20.0,
+  "k_star": 1.125,
+  "new_type": "WriteAccountRestrictions",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.5,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "WriteAccountRestrictions",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4668,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "WriteDacl",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "WriteDacl",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.0,
+  "R1": 4.0,
+  "config_id": 4668,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.0,
+  "kK_cost": 20.0,
+  "k_star": 1.25,
+  "new_type": "WriteDacl",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.0,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "WriteDacl",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4669,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "WriteOwner",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "WriteOwner",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 19.0,
+  "R1": 4.0,
+  "config_id": 4669,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2426,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 19.0,
+  "kK_cost": 20.0,
+  "k_star": 1.25,
+  "new_type": "WriteOwner",
+  "old_type": "MemberOf",
+  "p_star_at_K": 23.0,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "WriteOwner",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 4862,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2441,
+  "edge_on_baseline_route": true,
+  "entry": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "AddMember",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "AddMember",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 4863,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2441,
+  "edge_on_baseline_route": true,
+  "entry": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "AddSelf",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "AddSelf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4873,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2441,
+  "edge_on_baseline_route": true,
+  "entry": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "GenericAll",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "GenericAll",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4874,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2441,
+  "edge_on_baseline_route": true,
+  "entry": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "GenericWrite",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "GenericWrite",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4877,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2441,
+  "edge_on_baseline_route": true,
+  "entry": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "Owns",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "Owns",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 4883,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 2441,
+  "edge_on_baseline_route": true,
+  "entry": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "WriteAccountRestrictions",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "WriteAccountRestrictions",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4884,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2441,
+  "edge_on_baseline_route": true,
+  "entry": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "WriteDacl",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "WriteDacl",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 4885,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 2441,
+  "edge_on_baseline_route": true,
+  "entry": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "WriteOwner",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "WriteOwner",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 15.6,
+  "R1": 4.0,
+  "config_id": 5131,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 15.6,
+  "kK_cost": 18.1,
+  "k_star": 1.625,
+  "new_type": "AddKeyCredentialLink",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 19.6,
+  "route_k1": [
+   "AddKeyCredentialLink",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AddKeyCredentialLink",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 4.0,
+  "config_id": 5132,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 17.1,
+  "k_star": 1.625,
+  "new_type": "AddMember",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 18.6,
+  "route_k1": [
+   "AddMember",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AddMember",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 4.0,
+  "config_id": 5133,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 17.1,
+  "k_star": 1.625,
+  "new_type": "AddSelf",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 18.6,
+  "route_k1": [
+   "AddSelf",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AddSelf",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.1,
+  "R1": 4.0,
+  "config_id": 5143,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.1,
+  "kK_cost": 16.6,
+  "k_star": 1.625,
+  "new_type": "GenericAll",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "GenericAll",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "GenericAll",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.1,
+  "R1": 4.0,
+  "config_id": 5144,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.1,
+  "kK_cost": 16.6,
+  "k_star": 1.625,
+  "new_type": "GenericWrite",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "GenericWrite",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "GenericWrite",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.1,
+  "R1": 4.0,
+  "config_id": 5148,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.1,
+  "kK_cost": 16.6,
+  "k_star": 1.625,
+  "new_type": "Owns",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "Owns",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "Owns",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 4.0,
+  "config_id": 5153,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 17.1,
+  "k_star": 1.625,
+  "new_type": "WriteAccountRestrictions",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 18.6,
+  "route_k1": [
+   "WriteAccountRestrictions",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "WriteAccountRestrictions",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.1,
+  "R1": 4.0,
+  "config_id": 5154,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.1,
+  "kK_cost": 16.6,
+  "k_star": 1.625,
+  "new_type": "WriteDacl",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "WriteDacl",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "WriteDacl",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.1,
+  "R1": 4.0,
+  "config_id": 5155,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.1,
+  "kK_cost": 16.6,
+  "k_star": 1.625,
+  "new_type": "WriteOwner",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "WriteOwner",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "WriteOwner",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 15.6,
+  "R1": 4.0,
+  "config_id": 5156,
+  "dB": 2.5,
+  "dR": -4.0,
+  "edge_index": 2478,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 15.6,
+  "kK_cost": 18.1,
+  "k_star": 1.625,
+  "new_type": "WriteSPN",
+  "old_type": "SQLAdmin",
+  "p_star_at_K": 19.6,
+  "route_k1": [
+   "WriteSPN",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "WriteSPN",
+   "HasSession",
+   "MemberOf",
+   "DCSync"
+  ],
+  "source": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "CASTELBLACK.NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 15.1,
+  "R1": 4.0,
+  "config_id": 7000,
+  "dB": 0.0,
+  "dR": -4.0,
+  "edge_index": 2726,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 15.1,
+  "kK_cost": 15.1,
+  "k_star": 1.0,
+  "new_type": "CanPSRemote",
+  "old_type": "GenericWrite",
+  "p_star_at_K": 19.1,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanPSRemote"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "WriteDacl"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "DOMAIN ADMINS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 3.5,
+  "config_id": 7001,
+  "dB": 0.5,
+  "dR": -3.5,
+  "edge_index": 2726,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 15.1,
+  "k_star": 1.142857,
+  "new_type": "CanRDP",
+  "old_type": "GenericWrite",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "WriteDacl"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "DOMAIN ADMINS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.7,
+  "R1": 3.6,
+  "config_id": 7109,
+  "dB": 0.4,
+  "dR": -3.6,
+  "edge_index": 2743,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.7,
+  "kK_cost": 15.1,
+  "k_star": 1.111111,
+  "new_type": "CanRDP",
+  "old_type": "GenericWrite",
+  "p_star_at_K": 18.3,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.7,
+  "R1": 3.6,
+  "config_id": 7190,
+  "dB": 0.4,
+  "dR": -3.6,
+  "edge_index": 2752,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.7,
+  "kK_cost": 15.1,
+  "k_star": 1.111111,
+  "new_type": "CanRDP",
+  "old_type": "GenericWrite",
+  "p_star_at_K": 18.3,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 3.5,
+  "config_id": 7460,
+  "dB": 0.5,
+  "dR": -3.5,
+  "edge_index": 2811,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 15.1,
+  "k_star": 1.142857,
+  "new_type": "CanRDP",
+  "old_type": "WriteDacl",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.7,
+  "R1": 3.6,
+  "config_id": 7487,
+  "dB": 0.4,
+  "dR": -3.6,
+  "edge_index": 2812,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.7,
+  "kK_cost": 15.1,
+  "k_star": 1.111111,
+  "new_type": "CanRDP",
+  "old_type": "WriteDacl",
+  "p_star_at_K": 18.3,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.7,
+  "R1": 3.5,
+  "config_id": 7568,
+  "dB": 0.4,
+  "dR": -3.5,
+  "edge_index": 2835,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.7,
+  "kK_cost": 15.1,
+  "k_star": 1.114286,
+  "new_type": "CanRDP",
+  "old_type": "WriteDacl",
+  "p_star_at_K": 18.2,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP",
+   "Contains"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "USERS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 3.5,
+  "config_id": 7649,
+  "dB": 0.5,
+  "dR": -3.5,
+  "edge_index": 2843,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 15.1,
+  "k_star": 1.142857,
+  "new_type": "CanRDP",
+  "old_type": "WriteDacl",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "DOMAIN ADMINS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.7,
+  "R1": 3.6,
+  "config_id": 7676,
+  "dB": 0.4,
+  "dR": -3.6,
+  "edge_index": 2847,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.7,
+  "kK_cost": 15.1,
+  "k_star": 1.111111,
+  "new_type": "CanRDP",
+  "old_type": "WriteDacl",
+  "p_star_at_K": 18.3,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 3.5,
+  "config_id": 7703,
+  "dB": 0.5,
+  "dR": -3.5,
+  "edge_index": 2848,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 15.1,
+  "k_star": 1.142857,
+  "new_type": "CanRDP",
+  "old_type": "DCSync",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 3.5,
+  "config_id": 7730,
+  "dB": 0.5,
+  "dR": -3.5,
+  "edge_index": 2859,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 15.1,
+  "k_star": 1.142857,
+  "new_type": "CanRDP",
+  "old_type": "Owns",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 3.5,
+  "config_id": 7784,
+  "dB": 0.5,
+  "dR": -3.5,
+  "edge_index": 2880,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 15.1,
+  "k_star": 1.142857,
+  "new_type": "CanRDP",
+  "old_type": "WriteOwner",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.6,
+  "R1": 3.5,
+  "config_id": 7892,
+  "dB": 0.5,
+  "dR": -3.5,
+  "edge_index": 2890,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.6,
+  "kK_cost": 15.1,
+  "k_star": 1.142857,
+  "new_type": "CanRDP",
+  "old_type": "WriteOwner",
+  "p_star_at_K": 18.1,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "DOMAIN ADMINS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.7,
+  "R1": 3.5,
+  "config_id": 7919,
+  "dB": 0.4,
+  "dR": -3.5,
+  "edge_index": 2892,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.7,
+  "kK_cost": 15.1,
+  "k_star": 1.114286,
+  "new_type": "CanRDP",
+  "old_type": "WriteOwner",
+  "p_star_at_K": 18.2,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP",
+   "Contains"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "USERS@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.7,
+  "R1": 3.6,
+  "config_id": 8054,
+  "dB": 0.4,
+  "dR": -3.6,
+  "edge_index": 2935,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.7,
+  "kK_cost": 15.1,
+  "k_star": 1.111111,
+  "new_type": "CanRDP",
+  "old_type": "WriteOwner",
+  "p_star_at_K": 18.3,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 14.7,
+  "R1": 3.6,
+  "config_id": 8162,
+  "dB": 0.4,
+  "dR": -3.6,
+  "edge_index": 2947,
+  "edge_on_baseline_route": true,
+  "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+  "k1_cost": 14.7,
+  "kK_cost": 15.1,
+  "k_star": 1.111111,
+  "new_type": "CanRDP",
+  "old_type": "WriteOwner",
+  "p_star_at_K": 18.3,
+  "route_k1": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "CanRDP",
+   "MemberOf"
+  ],
+  "route_kK": [
+   "SQLAdmin",
+   "HasSession",
+   "MemberOf",
+   "GenericWrite"
+  ],
+  "source": "ADMINISTRATORS@NORTH.SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 16094,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 5409,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "AddMember",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "AddMember",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 16095,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 5409,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "AddSelf",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "AddSelf",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 16105,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 5409,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "GenericAll",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "GenericAll",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 16106,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 5409,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "GenericWrite",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "GenericWrite",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 16109,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 5409,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "Owns",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "Owns",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.5,
+  "R1": 4.0,
+  "config_id": 16115,
+  "dB": 0.5,
+  "dR": -4.0,
+  "edge_index": 5409,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.5,
+  "kK_cost": 9.0,
+  "k_star": 1.125,
+  "new_type": "WriteAccountRestrictions",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.5,
+  "route_k1": [
+   "WriteAccountRestrictions",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "stratum": "across",
+  "target": "ADMINISTRATORS@SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 16116,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 5409,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "WriteDacl",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "WriteDacl",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@SEVENKINGDOMS.LOCAL"
+ },
+ {
+  "B1": 8.0,
+  "R1": 4.0,
+  "config_id": 16117,
+  "dB": 1.0,
+  "dR": -4.0,
+  "edge_index": 5409,
+  "edge_on_baseline_route": true,
+  "entry": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "k1_cost": 8.0,
+  "kK_cost": 9.0,
+  "k_star": 1.25,
+  "new_type": "WriteOwner",
+  "old_type": "MemberOf",
+  "p_star_at_K": 12.0,
+  "route_k1": [
+   "WriteOwner",
+   "GenericWrite"
+  ],
+  "route_kK": [
+   "AdminTo",
+   "DCSync"
+  ],
+  "source": "VAGRANT@SEVENKINGDOMS.LOCAL",
+  "stratum": "within",
+  "target": "ADMINISTRATORS@SEVENKINGDOMS.LOCAL"
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "gate": "D",
+  "status": "PASSED",
+  "criteria": {
+    "trustedby_not_in_allowed": true,
+    "allowed_has_30_types": true,
+    "trustedby_not_in_EDGE_CATEGORIES": true,
+    "P0_total_over_30_allowed": true,
+    "P0_raises_on_every_non_allowed_type": true,
+    "P0_trustedby_explicit_error": true,
+    "P0_no_category_invented": true,
+    "P1_total_over_30_allowed": true,
+    "P1_raises_on_every_non_allowed_type": true,
+    "P1_trustedby_explicit_error": true,
+    "P1_no_category_invented": true,
+    "P1_split_categories_exactly_protocol": true,
+    "trustedby_held_in_A0_A2a_A2b_A3": true,
+    "trustedby_A1a_A4a_use_frozen_file_values_with_label": true,
+    "joint_cells_constructible_without_categorising_trustedby": true,
+    "trustedby_weight_inert_on_routes_and_costs_48_solves": true,
+    "frozen_unchanged": true,
+    "production_table_unchanged": true
+  },
+  "wall_seconds": 0.2
+}

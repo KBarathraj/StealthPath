@@ -1,0 +1,39 @@
+{
+  "code": {
+    "__init__.py": "d8a3fae786af9e6242ecffd4d6bb2340b1e8ca6ab2f4ae8d076c4531ee29b831",
+    "frame.py": "3b62253a4b8488ab733628a5c04f880655311cb9726b05012690a4884ae8f5c3",
+    "gates.py": "a4b26dc80d5739b66a1c2cb4c9cce3fbb70feeceef4b59903b4db06625f6e27d",
+    "harness.py": "5c2884033f890d1c960f5322286b4b22b490f8a89a27e0828d38154aa80abaf6",
+    "p1_probe.py": "9cd7dc997c846e8339c8b8b03a52d72309eeb780277d54ce5185bc6d74bb3f6a",
+    "reference.py": "4d9bea78020d342d925722553d3adb3e07f4c212ab114a31f3b3f47d9ccdeb3f",
+    "scenarios.py": "17bdbe49360f80e380d11dddf8beb46999153120539b7f28a197e9b3f38807a2",
+    "search_b.py": "51db722333d8ed77994d74d4ff8266964af2fc72e5e8e6ec6656c809f264d552",
+    "tie_bounds.py": "bf3a060957b883cedc8272ee4615ec1cc8f90e8a8d4cecc7e05e67b5ea12db03",
+    "tier1.py": "e7d2637a777926a2a7b6f684e02879782d9c32efbdd008e6d00880165b16594a"
+  },
+  "command": "python -m tools.robustness.tier1 run --scenario P1",
+  "environment": {
+    "cpu_count": 24,
+    "machine": "AMD64",
+    "numpy": "2.5.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.11"
+  },
+  "inputs": {
+    "data/goad_graph.json": "3c1bef97f75df7d224a1e35767cdb3bdf0cb3348b8dd8bbff0d777f924a65ba2",
+    "docs/conference_2026/03_BOUNDARY_PREREGISTRATION.md": "d6b78678bd25a11a91c6458b8222a12d19b63d27ac714565dac8ff46a94d72c9",
+    "docs/conference_2026/17C_ROBUSTNESS_PROTOCOL_AMENDMENT_V1_1.md": "ff6583308feabe6835751ef031b5076536d2ad4d540bd7356bfcfbfede7e08a2",
+    "docs/conference_2026/17E_PRE_EXECUTION_CLARIFICATION_V1_2.md": "b6cca5ccead8d723ce03e6329dd392c82fd2cedbcc3547db1ae50fcc42e0c20b",
+    "docs/conference_2026/17_ROBUSTNESS_PREREGISTRATION.md": "defcba1dfbe3f69582d9d5552989adc8d4a6c6787e1bd939e8759c684c00950a",
+    "docs/conference_2026/robustness/scenarios_v1.json": "44c023843d97e9cdd613c4f62f8c4d68416b979400c68005986b90d66f5b4ef2",
+    "results/conference_2026/baseline_ties/cooptimal_type_sequence_pairs.jsonl.gz": "16f5585daff7597e594e8aa0e1442ad6279879df55ed170a7f8dc438b96dc4e2",
+    "results/conference_2026/baseline_ties/tie_bounds_exact.json": "6e5cb2376a59e96edd1a5cb8750c8a643a5a3fc547e5791a731f0fc5fc72060e",
+    "results/conference_2026/census_pairs.csv.gz": "81bea09b577d8ed1dd4ef8088b085ea8976502edc407490d571d8f112d3bdd10",
+    "results/conference_2026/census_summary.json": "06817de0c8c0475491b7e71be1cba7eee51128a5a738445d823d05160e5efedb",
+    "stealthpath/risk.py": "be87516a3848be9ad781cc317f51d8cc676b5941230e8eabaa0881b1f3bfd06f"
+  },
+  "outputs": {
+    "pairs.csv.gz": "3edea02fd945a2e3d1100059fb6a324a4b7e4603eaf0992bc6a9fc28bee14662"
+  },
+  "scenario": "P1"
+}

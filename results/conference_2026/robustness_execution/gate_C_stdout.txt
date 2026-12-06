@@ -1,0 +1,14 @@
+{
+  "gate": "C",
+  "status": "PASSED",
+  "criteria": {
+    "A0_426384_rows": true,
+    "A0_zero_in_run_violations": true,
+    "A0_zero_sequence_recheck_violations": true,
+    "P0_426384_rows": true,
+    "P0_zero_in_run_violations": true,
+    "P0_zero_sequence_recheck_violations": true,
+    "frozen_unchanged": true
+  },
+  "wall_seconds": 9.8
+}

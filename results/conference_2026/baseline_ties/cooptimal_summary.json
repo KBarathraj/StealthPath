@@ -1,0 +1,338 @@
+{
+  "base_graph_sha256": "3c1bef97f75df7d224a1e35767cdb3bdf0cb3348b8dd8bbff0d777f924a65ba2",
+  "census_pairs_sha256": "81bea09b577d8ed1dd4ef8088b085ea8976502edc407490d571d8f112d3bdd10",
+  "diagnostic": "co-optimal static (k=1) routes, production weights and partition; pre-flight for robustness amendment v1.1",
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.11"
+  },
+  "generator_sha256": "ac77c1ca958bbce433d50369e9573f35dc663df6b49fab514bee1df9cc9c3fba",
+  "not_a_robustness_run": true,
+  "principal_resolution": "(name, kind == 'User'), exactly one match asserted",
+  "runtime_seconds": 18.4,
+  "tally": {
+    "capped": 0,
+    "cost_mismatch": 0,
+    "infeasible": 0,
+    "multi_edge_one_type_seq": 70918,
+    "multi_type_seq": 123577,
+    "multi_type_seq_among_switches": 63,
+    "multi_type_seq_distinct_R": 8,
+    "pairs": 426384,
+    "unique_edge_path": 231889
+  },
+  "unperturbed_baseline_24": {
+    "ADMINISTRATOR@ESSOS.LOCAL": {
+      "capped": false,
+      "cstar10": 1,
+      "edge_paths": 2,
+      "feasible": true,
+      "hop_counts": [
+        1
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 1,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        1
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "ADMINISTRATOR@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 1,
+      "edge_paths": 2,
+      "feasible": true,
+      "hop_counts": [
+        1
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 41,
+      "edge_paths": 6,
+      "feasible": true,
+      "hop_counts": [
+        2
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 4
+    },
+    "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 1,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        1
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "DAENERYS.TARGARYEN@ESSOS.LOCAL": {
+      "capped": false,
+      "cstar10": 1,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        1
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "DROGON@ESSOS.LOCAL": {
+      "capped": false,
+      "cstar10": 3,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        3
+      ],
+      "r_values10": [
+        2
+      ],
+      "type_seqs": 1
+    },
+    "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 1,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        1
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 355,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        8
+      ],
+      "r_values10": [
+        250
+      ],
+      "type_seqs": 1
+    },
+    "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 315,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        7
+      ],
+      "r_values10": [
+        210
+      ],
+      "type_seqs": 1
+    },
+    "LORD.VARYS@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 40,
+      "edge_paths": 2,
+      "feasible": true,
+      "hop_counts": [
+        1
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 231,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        6
+      ],
+      "r_values10": [
+        120
+      ],
+      "type_seqs": 1
+    },
+    "PETYER.BAELISH@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 231,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        6
+      ],
+      "r_values10": [
+        120
+      ],
+      "type_seqs": 1
+    },
+    "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 42,
+      "edge_paths": 2,
+      "feasible": true,
+      "hop_counts": [
+        3
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 41,
+      "edge_paths": 6,
+      "feasible": true,
+      "hop_counts": [
+        2
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 4
+    },
+    "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 1,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        1
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 41,
+      "edge_paths": 3,
+      "feasible": true,
+      "hop_counts": [
+        2
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 3
+    },
+    "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 151,
+      "edge_paths": 6,
+      "feasible": true,
+      "hop_counts": [
+        4
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 4
+    },
+    "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 105,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        2
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 1
+    },
+    "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 275,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        6
+      ],
+      "r_values10": [
+        165
+      ],
+      "type_seqs": 1
+    },
+    "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 395,
+      "edge_paths": 1,
+      "feasible": true,
+      "hop_counts": [
+        9
+      ],
+      "r_values10": [
+        250
+      ],
+      "type_seqs": 1
+    },
+    "VAGRANT@ESSOS.LOCAL": {
+      "capped": false,
+      "cstar10": 41,
+      "edge_paths": 9,
+      "feasible": true,
+      "hop_counts": [
+        2
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 4
+    },
+    "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 41,
+      "edge_paths": 10,
+      "feasible": true,
+      "hop_counts": [
+        2
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 8
+    },
+    "VAGRANT@SEVENKINGDOMS.LOCAL": {
+      "capped": false,
+      "cstar10": 41,
+      "edge_paths": 9,
+      "feasible": true,
+      "hop_counts": [
+        2
+      ],
+      "r_values10": [
+        0
+      ],
+      "type_seqs": 4
+    }
+  }
+}

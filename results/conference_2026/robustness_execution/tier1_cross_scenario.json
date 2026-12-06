@@ -1,0 +1,135 @@
+{
+ "census": {
+  "n": 426384,
+  "switches": 84,
+  "certified": 426300,
+  "all_dR_neg": true,
+  "max_dR": -0.3,
+  "static_changed": 84,
+  "R1_zero": 0,
+  "strata": {
+   "across": 47,
+   "within": 37
+  }
+ },
+ "A1a": {
+  "n": 426384,
+  "switches": 79,
+  "certified": 426305,
+  "all_dR_neg": true,
+  "max_dR": -4.06,
+  "static_changed": 79,
+  "R1_zero": 0,
+  "strata": {
+   "across": 42,
+   "within": 37
+  }
+ },
+ "A2a": {
+  "n": 426384,
+  "switches": 73,
+  "certified": 426311,
+  "all_dR_neg": true,
+  "max_dR": -0.3,
+  "static_changed": 73,
+  "R1_zero": 0,
+  "strata": {
+   "across": 38,
+   "within": 35
+  }
+ },
+ "A2b": {
+  "n": 426384,
+  "switches": 73,
+  "certified": 426311,
+  "all_dR_neg": true,
+  "max_dR": -0.3,
+  "static_changed": 73,
+  "R1_zero": 0,
+  "strata": {
+   "across": 38,
+   "within": 35
+  }
+ },
+ "A3": {
+  "n": 426384,
+  "switches": 84,
+  "certified": 426300,
+  "all_dR_neg": true,
+  "max_dR": -0.3,
+  "static_changed": 84,
+  "R1_zero": 0,
+  "strata": {
+   "across": 47,
+   "within": 37
+  }
+ },
+ "A4a": {
+  "n": 426384,
+  "switches": 17756,
+  "certified": 408628,
+  "all_dR_neg": true,
+  "max_dR": -4.0,
+  "static_changed": 44,
+  "R1_zero": 0,
+  "strata": {
+   "across": 12396,
+   "within": 5360
+  }
+ },
+ "P1": {
+  "n": 426384,
+  "switches": 59,
+  "certified": 426325,
+  "all_dR_neg": true,
+  "max_dR": -0.3,
+  "static_changed": 59,
+  "R1_zero": 0,
+  "strata": {
+   "within": 37,
+   "across": 22
+  }
+ },
+ "J1": {
+  "n": 426384,
+  "switches": 54,
+  "certified": 426330,
+  "all_dR_neg": true,
+  "max_dR": -4.06,
+  "static_changed": 54,
+  "R1_zero": 0,
+  "strata": {
+   "within": 37,
+   "across": 17
+  }
+ },
+ "J2a": {
+  "n": 426384,
+  "switches": 38,
+  "certified": 426346,
+  "all_dR_neg": true,
+  "max_dR": -0.3,
+  "static_changed": 38,
+  "R1_zero": 0,
+  "strata": {
+   "within": 35,
+   "across": 3
+  }
+ },
+ "J2b": {
+  "n": 426384,
+  "switches": 38,
+  "certified": 426346,
+  "all_dR_neg": true,
+  "max_dR": -0.3,
+  "static_changed": 38,
+  "R1_zero": 0,
+  "strata": {
+   "within": 35,
+   "across": 3
+  }
+ },
+ "core_in_census_and_all_8_nonstress": 35,
+ "union_8_nonstress": 95,
+ "union_outside_census": 11
+}

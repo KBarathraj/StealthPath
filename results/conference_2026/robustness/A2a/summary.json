@@ -1,0 +1,1311 @@
+{
+  "baseline_wall_seconds": 1.0,
+  "code_sha256": {
+    "__init__.py": "d8a3fae786af9e6242ecffd4d6bb2340b1e8ca6ab2f4ae8d076c4531ee29b831",
+    "frame.py": "3b62253a4b8488ab733628a5c04f880655311cb9726b05012690a4884ae8f5c3",
+    "gates.py": "a4b26dc80d5739b66a1c2cb4c9cce3fbb70feeceef4b59903b4db06625f6e27d",
+    "harness.py": "5c2884033f890d1c960f5322286b4b22b490f8a89a27e0828d38154aa80abaf6",
+    "p1_probe.py": "9cd7dc997c846e8339c8b8b03a52d72309eeb780277d54ce5185bc6d74bb3f6a",
+    "reference.py": "4d9bea78020d342d925722553d3adb3e07f4c212ab114a31f3b3f47d9ccdeb3f",
+    "scenarios.py": "17bdbe49360f80e380d11dddf8beb46999153120539b7f28a197e9b3f38807a2",
+    "search_b.py": "51db722333d8ed77994d74d4ff8266964af2fc72e5e8e6ec6656c809f264d552",
+    "tie_bounds.py": "bf3a060957b883cedc8272ee4615ec1cc8f90e8a8d4cecc7e05e67b5ea12db03",
+    "tier1.py": "e7d2637a777926a2a7b6f684e02879782d9c32efbdd008e6d00880165b16594a"
+  },
+  "criteria": {
+    "C_in_run_residual_le_1e-9": true,
+    "C_sequence_repricing_le_1e-6": true,
+    "D_no_category_invented": true,
+    "D_partition_total_over_30_allowed": true,
+    "D_trustedby_not_allowed": true,
+    "D_trustedby_raises": true,
+    "E_ii_feasible_and_min_hops_identical_across_k": true,
+    "E_iii_reference_zero_disagreements": true,
+    "E_iv_positive_control_all_switches_detected": true,
+    "E_v_interior_zero_certificate_violations": true,
+    "F_first_100_configs_byte_identical": true,
+    "G_passed": true,
+    "frozen_digests_unchanged": true,
+    "production_table_unchanged": true,
+    "rows_reconciled_426384": true,
+    "zero_infeasible": true
+  },
+  "environment": {
+    "cpu_count": 24,
+    "machine": "AMD64",
+    "numpy": "2.5.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.11"
+  },
+  "gate_E": {
+    "first_disagreements": [],
+    "full_grid_pairs": 31,
+    "interior": {
+      "cells": 97,
+      "k": [
+        1.25,
+        1.5,
+        1.75
+      ],
+      "pairs": 269,
+      "scanned": 100001,
+      "seed": 20261129,
+      "solves": 807,
+      "violations": []
+    },
+    "pairs_differing_from_census": 31,
+    "positive_control": {
+      "detected": 73,
+      "switches": 73
+    },
+    "tally": {
+      "k1_witness_differs_equal_cost": 17681,
+      "kK_witness_differs_equal_cost": 17681,
+      "pairs_checked": 426384,
+      "solves": 852892
+    },
+    "wall_seconds": 1700.8
+  },
+  "gate_F": {
+    "chunk": 7,
+    "rows_compared": 2400,
+    "stderr_tail": "",
+    "workers": 3
+  },
+  "input_digests": {
+    "data/goad_graph.json": "3c1bef97f75df7d224a1e35767cdb3bdf0cb3348b8dd8bbff0d777f924a65ba2",
+    "docs/conference_2026/03_BOUNDARY_PREREGISTRATION.md": "d6b78678bd25a11a91c6458b8222a12d19b63d27ac714565dac8ff46a94d72c9",
+    "docs/conference_2026/17C_ROBUSTNESS_PROTOCOL_AMENDMENT_V1_1.md": "ff6583308feabe6835751ef031b5076536d2ad4d540bd7356bfcfbfede7e08a2",
+    "docs/conference_2026/17E_PRE_EXECUTION_CLARIFICATION_V1_2.md": "b6cca5ccead8d723ce03e6329dd392c82fd2cedbcc3547db1ae50fcc42e0c20b",
+    "docs/conference_2026/17_ROBUSTNESS_PREREGISTRATION.md": "defcba1dfbe3f69582d9d5552989adc8d4a6c6787e1bd939e8759c684c00950a",
+    "docs/conference_2026/robustness/scenarios_v1.json": "44c023843d97e9cdd613c4f62f8c4d68416b979400c68005986b90d66f5b4ef2",
+    "results/conference_2026/baseline_ties/cooptimal_type_sequence_pairs.jsonl.gz": "16f5585daff7597e594e8aa0e1442ad6279879df55ed170a7f8dc438b96dc4e2",
+    "results/conference_2026/baseline_ties/tie_bounds_exact.json": "6e5cb2376a59e96edd1a5cb8750c8a643a5a3fc547e5791a731f0fc5fc72060e",
+    "results/conference_2026/census_pairs.csv.gz": "81bea09b577d8ed1dd4ef8088b085ea8976502edc407490d571d8f112d3bdd10",
+    "results/conference_2026/census_summary.json": "06817de0c8c0475491b7e71be1cba7eee51128a5a738445d823d05160e5efedb",
+    "stealthpath/risk.py": "be87516a3848be9ad781cc317f51d8cc676b5941230e8eabaa0881b1f3bfd06f"
+  },
+  "outcomes": {
+    "R_P1_zero_over_frame": 301720,
+    "baseline_R_zero_principals": 17,
+    "baseline_per_principal": {
+      "ADMINISTRATOR@ESSOS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "ADMINISTRATOR@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "DAENERYS.TARGARYEN@ESSOS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "DROGON@ESSOS.LOCAL": {
+        "R_P0": 0.2,
+        "R_P1_partition_of_S": 0.2,
+        "R_is_zero": false,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 25.0,
+        "R_P1_partition_of_S": 25.0,
+        "R_is_zero": false,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 21.0,
+        "R_P1_partition_of_S": 21.0,
+        "R_is_zero": false,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "LORD.VARYS@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 12.0,
+        "R_P1_partition_of_S": 12.0,
+        "R_is_zero": false,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "PETYER.BAELISH@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 12.0,
+        "R_P1_partition_of_S": 12.0,
+        "R_is_zero": false,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 16.5,
+        "R_P1_partition_of_S": 16.5,
+        "R_is_zero": false,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 25.0,
+        "R_P1_partition_of_S": 25.0,
+        "R_is_zero": false,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "VAGRANT@ESSOS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      },
+      "VAGRANT@SEVENKINGDOMS.LOCAL": {
+        "R_P0": 0.0,
+        "R_P1_partition_of_S": 0.0,
+        "R_is_zero": true,
+        "route_changed_vs_production": false,
+        "signed_cost_delta_S_minus_production": 0.0
+      }
+    },
+    "baseline_route_changed_vs_production": 0,
+    "changed_classifications_anchor_sensitive": 3,
+    "changed_classifications_substantive": 28,
+    "changed_classifications_vs_census": 31,
+    "decomposition_vs_census": {
+      "new": 10,
+      "new_pairs": [
+        [
+          244,
+          "VAGRANT@ESSOS.LOCAL"
+        ],
+        [
+          269,
+          "VAGRANT@ESSOS.LOCAL"
+        ],
+        [
+          4645,
+          "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+        ],
+        [
+          4645,
+          "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL"
+        ],
+        [
+          4670,
+          "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+        ],
+        [
+          4670,
+          "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL"
+        ],
+        [
+          4861,
+          "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+        ],
+        [
+          4886,
+          "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL"
+        ],
+        [
+          16093,
+          "VAGRANT@SEVENKINGDOMS.LOCAL"
+        ],
+        [
+          16118,
+          "VAGRANT@SEVENKINGDOMS.LOCAL"
+        ]
+      ],
+      "persisted_of_84": 63,
+      "vanished_of_84": 21
+    },
+    "descriptors": {
+      "categories_used": 9,
+      "category_hhi_expansion_view": 0.7320031145642764,
+      "default_set": {
+        "edges": 4991,
+        "modal_count": 4754,
+        "modal_share": 0.9525145261470647,
+        "modal_weight": 4.0,
+        "weight_hhi": 0.9088922272071295
+      },
+      "expansion_view": {
+        "edges": 5608,
+        "modal_count": 4754,
+        "modal_share": 0.8477175463623395,
+        "modal_weight": 4.0,
+        "weight_hhi": 0.7398118466384888
+      },
+      "label": "descriptor of the scenario table only (v1 \u00a77.2 circularity rule)"
+    },
+    "false_invariant_certifications": 0,
+    "primary": {
+      "class": "changed",
+      "denominator": 426384,
+      "difference_from_census_84": -11,
+      "rate": 0.00017120717475327404,
+      "switches_K2": 73
+    },
+    "reachable_states_unperturbed": 3784,
+    "route_change": 73,
+    "rows_wall_seconds": 870.0,
+    "switch_sets_nested": true,
+    "switches_at_k": {
+      "1.2": 10,
+      "1.5": 50,
+      "2.0": 73,
+      "3.0": 76,
+      "5.0": 78
+    },
+    "tie": 0,
+    "unsourced_32": {
+      "degenerate_band_21": 21,
+      "degenerate_persisted": 0,
+      "denominator": 32,
+      "persisted": 11,
+      "vanished": 21
+    },
+    "wall_seconds_per_solve": 0.0040808987105745795
+  },
+  "output_sha256": {
+    "pairs.csv.gz": "a1190c2c8ec81b16baf0660dea49c0de3a444cb9a21b1f78de5106f427228364"
+  },
+  "partition": "P0",
+  "partition_file_sha256": "4c377aed65eee0e8e81490403896b34bd309c26c4282e47b0f8e7599b49817ed",
+  "protocol": "v1 defcba1d + v1.1 ff658330 + v1.2 b6cca5cc; scenarios 44c02384",
+  "scenario": "A2a",
+  "scenario_value_table": {
+    "AddAllowedToAct": {
+      "production": 5.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 5.0
+    },
+    "AddKeyCredentialLink": {
+      "production": 5.5,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 4.0
+    },
+    "AddMember": {
+      "production": 4.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.5
+    },
+    "AddSelf": {
+      "production": 4.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.5
+    },
+    "AdminTo": {
+      "production": 2.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 2.5
+    },
+    "AllowedToAct": {
+      "production": 4.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.5
+    },
+    "AllowedToDelegate": {
+      "production": 4.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.0
+    },
+    "CanPSRemote": {
+      "production": 4.0,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 5.0
+    },
+    "CanRDP": {
+      "production": 3.5,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 5.0
+    },
+    "Contains": {
+      "production": 0.1,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 0.1
+    },
+    "DCSync": {
+      "production": 6.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 6.5
+    },
+    "DumpSMSAPassword": {
+      "production": 4.0,
+      "provenance": [
+        "production_unsourced"
+      ],
+      "sourced_in_production": false,
+      "value": 4.0
+    },
+    "ExecuteDCOM": {
+      "production": 5.5,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 5.0
+    },
+    "ForceChangePassword": {
+      "production": 4.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.0
+    },
+    "GPLink": {
+      "production": 0.1,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 0.1
+    },
+    "GenericAll": {
+      "production": 4.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.0
+    },
+    "GenericWrite": {
+      "production": 4.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.0
+    },
+    "GetChanges": {
+      "production": 6.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 6.5
+    },
+    "GetChangesAll": {
+      "production": 6.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 6.5
+    },
+    "GetChangesInFilteredSet": {
+      "production": 6.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 6.5
+    },
+    "HasSIDHistory": {
+      "production": 0.3,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 4.0
+    },
+    "HasSession": {
+      "production": 6.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 6.0
+    },
+    "MemberOf": {
+      "production": 0.1,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 0.1
+    },
+    "Owns": {
+      "production": 4.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.0
+    },
+    "ReadGMSAPassword": {
+      "production": 2.5,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 4.0
+    },
+    "ReadLAPSPassword": {
+      "production": 2.5,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 4.0
+    },
+    "SQLAdmin": {
+      "production": 5.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 5.0
+    },
+    "SpoofSIDHistory": {
+      "production": 3.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 3.5
+    },
+    "SyncLAPSPassword": {
+      "production": 6.5,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 6.5
+    },
+    "TrustedBy": {
+      "production": 1.0,
+      "provenance": [
+        "production_unsourced"
+      ],
+      "sourced_in_production": false,
+      "value": 1.0
+    },
+    "WriteAccountRestrictions": {
+      "production": 4.5,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 4.0
+    },
+    "WriteDacl": {
+      "production": 4.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.0
+    },
+    "WriteGPLink": {
+      "production": 6.0,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 4.0
+    },
+    "WriteOwner": {
+      "production": 4.0,
+      "provenance": [
+        "production_sourced"
+      ],
+      "sourced_in_production": true,
+      "value": 4.0
+    },
+    "WriteSPN": {
+      "production": 5.5,
+      "provenance": [
+        "hypothetical_unsourced_scenario"
+      ],
+      "sourced_in_production": false,
+      "value": 4.0
+    }
+  },
+  "status": "PASSED",
+  "study": "A",
+  "tally": {
+    "extra_rows": 0,
+    "missing_rows": 0,
+    "rows": 426384
+  },
+  "tie_pair_lists": {
+    "additional": [
+      [
+        4651,
+        395
+      ],
+      [
+        4652,
+        395
+      ],
+      [
+        4655,
+        395
+      ],
+      [
+        4664,
+        395
+      ]
+    ],
+    "distinct_R": [
+      [
+        4651,
+        395
+      ],
+      [
+        4652,
+        395
+      ],
+      [
+        4655,
+        395
+      ],
+      [
+        4664,
+        395
+      ]
+    ],
+    "switch_max": [
+      [
+        244,
+        267
+      ],
+      [
+        245,
+        267
+      ],
+      [
+        246,
+        267
+      ],
+      [
+        256,
+        267
+      ],
+      [
+        257,
+        267
+      ],
+      [
+        260,
+        267
+      ],
+      [
+        266,
+        267
+      ],
+      [
+        267,
+        267
+      ],
+      [
+        268,
+        267
+      ],
+      [
+        269,
+        267
+      ],
+      [
+        3315,
+        267
+      ],
+      [
+        3883,
+        267
+      ],
+      [
+        4315,
+        267
+      ],
+      [
+        4510,
+        395
+      ],
+      [
+        4511,
+        395
+      ],
+      [
+        4512,
+        395
+      ],
+      [
+        4522,
+        395
+      ],
+      [
+        4523,
+        395
+      ],
+      [
+        4526,
+        395
+      ],
+      [
+        4532,
+        395
+      ],
+      [
+        4533,
+        395
+      ],
+      [
+        4534,
+        395
+      ],
+      [
+        4535,
+        395
+      ],
+      [
+        4645,
+        381
+      ],
+      [
+        4645,
+        395
+      ],
+      [
+        4646,
+        381
+      ],
+      [
+        4646,
+        395
+      ],
+      [
+        4647,
+        381
+      ],
+      [
+        4647,
+        395
+      ],
+      [
+        4651,
+        395
+      ],
+      [
+        4652,
+        395
+      ],
+      [
+        4655,
+        395
+      ],
+      [
+        4657,
+        381
+      ],
+      [
+        4657,
+        395
+      ],
+      [
+        4658,
+        381
+      ],
+      [
+        4658,
+        395
+      ],
+      [
+        4661,
+        381
+      ],
+      [
+        4661,
+        395
+      ],
+      [
+        4664,
+        395
+      ],
+      [
+        4667,
+        381
+      ],
+      [
+        4667,
+        395
+      ],
+      [
+        4668,
+        381
+      ],
+      [
+        4668,
+        395
+      ],
+      [
+        4669,
+        381
+      ],
+      [
+        4669,
+        395
+      ],
+      [
+        4670,
+        381
+      ],
+      [
+        4670,
+        395
+      ],
+      [
+        4861,
+        383
+      ],
+      [
+        4862,
+        383
+      ],
+      [
+        4863,
+        383
+      ],
+      [
+        4873,
+        383
+      ],
+      [
+        4874,
+        383
+      ],
+      [
+        4877,
+        383
+      ],
+      [
+        4883,
+        383
+      ],
+      [
+        4884,
+        383
+      ],
+      [
+        4885,
+        383
+      ],
+      [
+        4886,
+        383
+      ],
+      [
+        5131,
+        395
+      ],
+      [
+        5132,
+        395
+      ],
+      [
+        5133,
+        395
+      ],
+      [
+        5143,
+        395
+      ],
+      [
+        5144,
+        395
+      ],
+      [
+        5148,
+        395
+      ],
+      [
+        5153,
+        395
+      ],
+      [
+        5154,
+        395
+      ],
+      [
+        5155,
+        395
+      ],
+      [
+        5156,
+        395
+      ],
+      [
+        16093,
+        671
+      ],
+      [
+        16094,
+        671
+      ],
+      [
+        16095,
+        671
+      ],
+      [
+        16105,
+        671
+      ],
+      [
+        16106,
+        671
+      ],
+      [
+        16109,
+        671
+      ],
+      [
+        16115,
+        671
+      ],
+      [
+        16116,
+        671
+      ],
+      [
+        16117,
+        671
+      ],
+      [
+        16118,
+        671
+      ]
+    ],
+    "switch_min": [
+      [
+        244,
+        267
+      ],
+      [
+        245,
+        267
+      ],
+      [
+        246,
+        267
+      ],
+      [
+        256,
+        267
+      ],
+      [
+        257,
+        267
+      ],
+      [
+        260,
+        267
+      ],
+      [
+        266,
+        267
+      ],
+      [
+        267,
+        267
+      ],
+      [
+        268,
+        267
+      ],
+      [
+        269,
+        267
+      ],
+      [
+        3315,
+        267
+      ],
+      [
+        3883,
+        267
+      ],
+      [
+        4315,
+        267
+      ],
+      [
+        4510,
+        395
+      ],
+      [
+        4511,
+        395
+      ],
+      [
+        4512,
+        395
+      ],
+      [
+        4522,
+        395
+      ],
+      [
+        4523,
+        395
+      ],
+      [
+        4526,
+        395
+      ],
+      [
+        4532,
+        395
+      ],
+      [
+        4533,
+        395
+      ],
+      [
+        4534,
+        395
+      ],
+      [
+        4535,
+        395
+      ],
+      [
+        4645,
+        381
+      ],
+      [
+        4645,
+        395
+      ],
+      [
+        4646,
+        381
+      ],
+      [
+        4646,
+        395
+      ],
+      [
+        4647,
+        381
+      ],
+      [
+        4647,
+        395
+      ],
+      [
+        4657,
+        381
+      ],
+      [
+        4657,
+        395
+      ],
+      [
+        4658,
+        381
+      ],
+      [
+        4658,
+        395
+      ],
+      [
+        4661,
+        381
+      ],
+      [
+        4661,
+        395
+      ],
+      [
+        4667,
+        381
+      ],
+      [
+        4667,
+        395
+      ],
+      [
+        4668,
+        381
+      ],
+      [
+        4668,
+        395
+      ],
+      [
+        4669,
+        381
+      ],
+      [
+        4669,
+        395
+      ],
+      [
+        4670,
+        381
+      ],
+      [
+        4670,
+        395
+      ],
+      [
+        4861,
+        383
+      ],
+      [
+        4862,
+        383
+      ],
+      [
+        4863,
+        383
+      ],
+      [
+        4873,
+        383
+      ],
+      [
+        4874,
+        383
+      ],
+      [
+        4877,
+        383
+      ],
+      [
+        4883,
+        383
+      ],
+      [
+        4884,
+        383
+      ],
+      [
+        4885,
+        383
+      ],
+      [
+        4886,
+        383
+      ],
+      [
+        5131,
+        395
+      ],
+      [
+        5132,
+        395
+      ],
+      [
+        5133,
+        395
+      ],
+      [
+        5143,
+        395
+      ],
+      [
+        5144,
+        395
+      ],
+      [
+        5148,
+        395
+      ],
+      [
+        5153,
+        395
+      ],
+      [
+        5154,
+        395
+      ],
+      [
+        5155,
+        395
+      ],
+      [
+        5156,
+        395
+      ],
+      [
+        16093,
+        671
+      ],
+      [
+        16094,
+        671
+      ],
+      [
+        16095,
+        671
+      ],
+      [
+        16105,
+        671
+      ],
+      [
+        16106,
+        671
+      ],
+      [
+        16109,
+        671
+      ],
+      [
+        16115,
+        671
+      ],
+      [
+        16116,
+        671
+      ],
+      [
+        16117,
+        671
+      ],
+      [
+        16118,
+        671
+      ]
+    ]
+  },
+  "tie_sensitivity_fields": {
+    "1_switches_production": 73,
+    "2_switches_min": 73,
+    "3_switches_max": 77,
+    "4_note": "exact: retention cap 2 decides >= 2 distinct sequences",
+    "4_pairs_multi_seq": 124071,
+    "5_pairs_distinct_R": 4,
+    "6_switches_disappear": 0,
+    "7_switches_additional": 4,
+    "missing": 0
+  },
+  "wall_seconds": 2600.8,
+  "weight_scenario": "A2a"
+}

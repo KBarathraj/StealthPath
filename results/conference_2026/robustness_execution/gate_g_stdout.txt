@@ -1,0 +1,9 @@
+{
+  "n_names_is_24": true,
+  "names_distinct": true,
+  "each_resolves_to_exactly_one_user": true,
+  "ids_distinct": true,
+  "matches_17E_table": true,
+  "certtemplate_collisions_exactly_as_recorded": true,
+  "certtemplate_ids_not_sources": true
+} PASSED

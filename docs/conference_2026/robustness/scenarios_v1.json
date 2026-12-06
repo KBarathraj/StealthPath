@@ -1,0 +1,3518 @@
+{
+  "a2_derivation": {
+    "AddKeyCredentialLink": {
+      "category": "acl_abuse",
+      "hi": 4.5,
+      "lo": 4.0,
+      "neighbours": {
+        "AddMember": 4.5,
+        "AddSelf": 4.5,
+        "GenericAll": 4.0,
+        "GenericWrite": 4.0,
+        "Owns": 4.0,
+        "WriteDacl": 4.0,
+        "WriteOwner": 4.0
+      },
+      "production": 5.5,
+      "sourced": false,
+      "status": "RESOLVED",
+      "traversable": true,
+      "type": "AddKeyCredentialLink"
+    },
+    "CanPSRemote": {
+      "category": "remote_execution",
+      "hi": 5.0,
+      "lo": 5.0,
+      "neighbours": {
+        "SQLAdmin": 5.0
+      },
+      "production": 4.0,
+      "sourced": false,
+      "status": "DEGENERATE",
+      "traversable": true,
+      "type": "CanPSRemote"
+    },
+    "CanRDP": {
+      "category": "remote_execution",
+      "hi": 5.0,
+      "lo": 5.0,
+      "neighbours": {
+        "SQLAdmin": 5.0
+      },
+      "production": 3.5,
+      "sourced": false,
+      "status": "DEGENERATE",
+      "traversable": true,
+      "type": "CanRDP"
+    },
+    "DumpSMSAPassword": {
+      "category": "credential_access",
+      "hi": 6.5,
+      "lo": 4.0,
+      "neighbours": {
+        "ForceChangePassword": 4.0,
+        "SyncLAPSPassword": 6.5
+      },
+      "production": 4.0,
+      "sourced": false,
+      "status": "RESOLVED",
+      "traversable": true,
+      "type": "DumpSMSAPassword"
+    },
+    "ExecuteDCOM": {
+      "category": "remote_execution",
+      "hi": 5.0,
+      "lo": 5.0,
+      "neighbours": {
+        "SQLAdmin": 5.0
+      },
+      "production": 5.5,
+      "sourced": false,
+      "status": "DEGENERATE",
+      "traversable": true,
+      "type": "ExecuteDCOM"
+    },
+    "HasSIDHistory": {
+      "category": "credential_access",
+      "hi": 6.5,
+      "lo": 4.0,
+      "neighbours": {
+        "ForceChangePassword": 4.0,
+        "SyncLAPSPassword": 6.5
+      },
+      "production": 0.3,
+      "sourced": false,
+      "status": "RESOLVED",
+      "traversable": true,
+      "type": "HasSIDHistory"
+    },
+    "ReadGMSAPassword": {
+      "category": "credential_access",
+      "hi": 6.5,
+      "lo": 4.0,
+      "neighbours": {
+        "ForceChangePassword": 4.0,
+        "SyncLAPSPassword": 6.5
+      },
+      "production": 2.5,
+      "sourced": false,
+      "status": "RESOLVED",
+      "traversable": true,
+      "type": "ReadGMSAPassword"
+    },
+    "ReadLAPSPassword": {
+      "category": "credential_access",
+      "hi": 6.5,
+      "lo": 4.0,
+      "neighbours": {
+        "ForceChangePassword": 4.0,
+        "SyncLAPSPassword": 6.5
+      },
+      "production": 2.5,
+      "sourced": false,
+      "status": "RESOLVED",
+      "traversable": true,
+      "type": "ReadLAPSPassword"
+    },
+    "TrustedBy": {
+      "category": null,
+      "neighbours": {},
+      "production": 1.0,
+      "reason": "no category in EDGE_CATEGORIES",
+      "sourced": false,
+      "status": "UNRESOLVED",
+      "traversable": false,
+      "type": "TrustedBy"
+    },
+    "WriteAccountRestrictions": {
+      "category": "acl_abuse",
+      "hi": 4.5,
+      "lo": 4.0,
+      "neighbours": {
+        "AddMember": 4.5,
+        "AddSelf": 4.5,
+        "GenericAll": 4.0,
+        "GenericWrite": 4.0,
+        "Owns": 4.0,
+        "WriteDacl": 4.0,
+        "WriteOwner": 4.0
+      },
+      "production": 4.5,
+      "sourced": false,
+      "status": "RESOLVED",
+      "traversable": true,
+      "type": "WriteAccountRestrictions"
+    },
+    "WriteGPLink": {
+      "category": "acl_abuse",
+      "hi": 4.5,
+      "lo": 4.0,
+      "neighbours": {
+        "AddMember": 4.5,
+        "AddSelf": 4.5,
+        "GenericAll": 4.0,
+        "GenericWrite": 4.0,
+        "Owns": 4.0,
+        "WriteDacl": 4.0,
+        "WriteOwner": 4.0
+      },
+      "production": 6.0,
+      "sourced": false,
+      "status": "RESOLVED",
+      "traversable": false,
+      "type": "WriteGPLink"
+    },
+    "WriteSPN": {
+      "category": "acl_abuse",
+      "hi": 4.5,
+      "lo": 4.0,
+      "neighbours": {
+        "AddMember": 4.5,
+        "AddSelf": 4.5,
+        "GenericAll": 4.0,
+        "GenericWrite": 4.0,
+        "Owns": 4.0,
+        "WriteDacl": 4.0,
+        "WriteOwner": 4.0
+      },
+      "production": 5.5,
+      "sourced": false,
+      "status": "RESOLVED",
+      "traversable": true,
+      "type": "WriteSPN"
+    }
+  },
+  "a3_derivation": {
+    "AddAllowedToAct": {
+      "a3_value": 4.5,
+      "category": "delegation",
+      "category_sourced_family": {
+        "AddAllowedToAct": 5.0,
+        "AllowedToAct": 4.5,
+        "AllowedToDelegate": 4.0
+      },
+      "channels": [
+        "native_ad_sacl",
+        "endpoint_none_found"
+      ],
+      "floor": 4.0,
+      "none_found_halves": 1,
+      "production": 5.0,
+      "rule": "midpoint 4.5 -> snap 4.5",
+      "traversable": true,
+      "type": "AddAllowedToAct"
+    },
+    "AddMember": {
+      "a3_value": 4.0,
+      "category": "acl_abuse",
+      "category_sourced_family": {
+        "AddMember": 4.5,
+        "AddSelf": 4.5,
+        "GenericAll": 4.0,
+        "GenericWrite": 4.0,
+        "Owns": 4.0,
+        "WriteDacl": 4.0,
+        "WriteOwner": 4.0
+      },
+      "channels": [
+        "native_default_channel",
+        "endpoint_none_found"
+      ],
+      "floor": 4.0,
+      "none_found_halves": 1,
+      "production": 4.5,
+      "rule": "midpoint 4.25 -> snap 4 (TIE, went lower)",
+      "traversable": true,
+      "type": "AddMember"
+    },
+    "AddSelf": {
+      "a3_value": 4.0,
+      "category": "acl_abuse",
+      "category_sourced_family": {
+        "AddMember": 4.5,
+        "AddSelf": 4.5,
+        "GenericAll": 4.0,
+        "GenericWrite": 4.0,
+        "Owns": 4.0,
+        "WriteDacl": 4.0,
+        "WriteOwner": 4.0
+      },
+      "channels": [
+        "native_default_channel",
+        "endpoint_none_found"
+      ],
+      "floor": 4.0,
+      "none_found_halves": 1,
+      "production": 4.5,
+      "rule": "midpoint 4.25 -> snap 4 (TIE, went lower)",
+      "traversable": true,
+      "type": "AddSelf"
+    },
+    "AdminTo": {
+      "a3_value": 2.5,
+      "category": "local_admin",
+      "category_sourced_family": {
+        "AdminTo": 2.5
+      },
+      "channels": [
+        "native_default_channel",
+        "endpoint_none_found"
+      ],
+      "floor": 2.5,
+      "none_found_halves": 1,
+      "production": 2.5,
+      "rule": "midpoint 2.5 -> snap 2.5",
+      "traversable": true,
+      "type": "AdminTo"
+    },
+    "AllowedToAct": {
+      "a3_value": 4.0,
+      "category": "delegation",
+      "category_sourced_family": {
+        "AddAllowedToAct": 5.0,
+        "AllowedToAct": 4.5,
+        "AllowedToDelegate": 4.0
+      },
+      "channels": [
+        "native_default_channel",
+        "endpoint_none_found"
+      ],
+      "floor": 4.0,
+      "none_found_halves": 1,
+      "production": 4.5,
+      "rule": "midpoint 4.25 -> snap 4 (TIE, went lower)",
+      "traversable": true,
+      "type": "AllowedToAct"
+    },
+    "AllowedToDelegate": {
+      "a3_value": 4.0,
+      "category": "delegation",
+      "category_sourced_family": {
+        "AddAllowedToAct": 5.0,
+        "AllowedToAct": 4.5,
+        "AllowedToDelegate": 4.0
+      },
+      "channels": [
+        "native_default_channel",
+        "endpoint_none_found"
+      ],
+      "floor": 4.0,
+      "none_found_halves": 1,
+      "production": 4.0,
+      "rule": "midpoint 4 -> snap 4",
+      "traversable": true,
+      "type": "AllowedToDelegate"
+    },
+    "Contains": {
+      "a3_value": 0.1,
+      "category": "structural",
+      "category_sourced_family": {
+        "Contains": 0.1,
+        "GPLink": 0.1
+      },
+      "channels": [
+        "native_none_found",
+        "endpoint_none_found"
+      ],
+      "floor": 0.1,
+      "none_found_halves": 2,
+      "production": 0.1,
+      "rule": "both halves none_found -> floor",
+      "traversable": false,
+      "type": "Contains"
+    },
+    "DCSync": {
+      "a3_value": 6.5,
+      "category": "domain_replication",
+      "category_sourced_family": {
+        "DCSync": 6.5,
+        "GetChanges": 6.5,
+        "GetChangesAll": 6.5,
+        "GetChangesInFilteredSet": 6.5
+      },
+      "channels": [
+        "native_ad_sacl",
+        "endpoint_none_found"
+      ],
+      "floor": 6.5,
+      "none_found_halves": 1,
+      "production": 6.5,
+      "rule": "midpoint 6.5 -> snap 6.5",
+      "traversable": true,
+      "type": "DCSync"
+    },
+    "ForceChangePassword": {
+      "a3_value": 4.0,
+      "category": "credential_access",
+      "category_sourced_family": {
+        "ForceChangePassword": 4.0,
+        "SyncLAPSPassword": 6.5
+      },
+      "channels": [
+        "native_default_channel",
+        "endpoint_none_found"
+      ],
+      "floor": 4.0,
+      "none_found_halves": 1,
+      "production": 4.0,
+      "rule": "midpoint 4 -> snap 4",
+      "traversable": true,
+      "type": "ForceChangePassword"
+    },
+    "GPLink": {
+      "a3_value": 0.1,
+      "category": "structural",
+      "category_sourced_family": {
+        "Contains": 0.1,
+        "GPLink": 0.1
+      },
+      "channels": [
+        "native_none_found",
+        "endpoint_none_found"
+      ],
+      "floor": 0.1,
+      "none_found_halves": 2,
+      "production": 0.1,
+      "rule": "both halves none_found -> floor",
+      "traversable": false,
+      "type": "GPLink"
+    },
+    "GetChanges": {
+      "a3_value": 6.5,
+      "category": "domain_replication",
+      "category_sourced_family": {
+        "DCSync": 6.5,
+        "GetChanges": 6.5,
+        "GetChangesAll": 6.5,
+        "GetChangesInFilteredSet": 6.5
+      },
+      "channels": [
+        "native_ad_sacl",
+        "endpoint_none_found"
+      ],
+      "floor": 6.5,
+      "none_found_halves": 1,
+      "production": 6.5,
+      "rule": "midpoint 6.5 -> snap 6.5",
+      "traversable": false,
+      "type": "GetChanges"
+    },
+    "GetChangesAll": {
+      "a3_value": 6.5,
+      "category": "domain_replication",
+      "category_sourced_family": {
+        "DCSync": 6.5,
+        "GetChanges": 6.5,
+        "GetChangesAll": 6.5,
+        "GetChangesInFilteredSet": 6.5
+      },
+      "channels": [
+        "native_ad_sacl",
+        "endpoint_none_found"
+      ],
+      "floor": 6.5,
+      "none_found_halves": 1,
+      "production": 6.5,
+      "rule": "midpoint 6.5 -> snap 6.5",
+      "traversable": false,
+      "type": "GetChangesAll"
+    },
+    "GetChangesInFilteredSet": {
+      "a3_value": 6.5,
+      "category": "domain_replication",
+      "category_sourced_family": {
+        "DCSync": 6.5,
+        "GetChanges": 6.5,
+        "GetChangesAll": 6.5,
+        "GetChangesInFilteredSet": 6.5
+      },
+      "channels": [
+        "native_ad_sacl",
+        "endpoint_none_found"
+      ],
+      "floor": 6.5,
+      "none_found_halves": 1,
+      "production": 6.5,
+      "rule": "midpoint 6.5 -> snap 6.5",
+      "traversable": false,
+      "type": "GetChangesInFilteredSet"
+    },
+    "HasSession": {
+      "a3_value": 6.0,
+      "category": "session",
+      "category_sourced_family": {
+        "HasSession": 6.0
+      },
+      "channels": [
+        "native_none_found",
+        "endpoint_named_rule"
+      ],
+      "floor": 6.0,
+      "none_found_halves": 1,
+      "production": 6.0,
+      "rule": "midpoint 6 -> snap 6",
+      "traversable": true,
+      "type": "HasSession"
+    },
+    "MemberOf": {
+      "a3_value": 0.1,
+      "category": "group_membership",
+      "category_sourced_family": {
+        "MemberOf": 0.1
+      },
+      "channels": [
+        "native_none_found",
+        "endpoint_none_found"
+      ],
+      "floor": 0.1,
+      "none_found_halves": 2,
+      "production": 0.1,
+      "rule": "both halves none_found -> floor",
+      "traversable": true,
+      "type": "MemberOf"
+    },
+    "SQLAdmin": {
+      "a3_value": 5.0,
+      "category": "remote_execution",
+      "category_sourced_family": {
+        "SQLAdmin": 5.0
+      },
+      "channels": [
+        "native_none_found",
+        "endpoint_named_rule"
+      ],
+      "floor": 5.0,
+      "none_found_halves": 1,
+      "production": 5.0,
+      "rule": "midpoint 5 -> snap 5",
+      "traversable": true,
+      "type": "SQLAdmin"
+    },
+    "SpoofSIDHistory": {
+      "a3_value": 3.5,
+      "category": "trust",
+      "category_sourced_family": {
+        "SpoofSIDHistory": 3.5
+      },
+      "channels": [
+        "native_default_channel",
+        "endpoint_none_found"
+      ],
+      "floor": 3.5,
+      "none_found_halves": 1,
+      "production": 3.5,
+      "rule": "midpoint 3.5 -> snap 3.5",
+      "traversable": true,
+      "type": "SpoofSIDHistory"
+    },
+    "SyncLAPSPassword": {
+      "a3_value": 6.5,
+      "category": "credential_access",
+      "category_sourced_family": {
+        "ForceChangePassword": 4.0,
+        "SyncLAPSPassword": 6.5
+      },
+      "channels": [
+        "native_ad_sacl",
+        "endpoint_none_found"
+      ],
+      "floor": 4.0,
+      "none_found_halves": 1,
+      "production": 6.5,
+      "rule": "midpoint 5.25 -> snap 5 (TIE, went lower); SUBSUMPTION CLAMP 5 -> 6.5",
+      "traversable": true,
+      "type": "SyncLAPSPassword"
+    }
+  },
+  "a3_subsumption_repairs": [
+    {
+      "before": 5.0,
+      "clamped_to": 6.5,
+      "components": {
+        "GetChanges": 6.5,
+        "GetChangesInFilteredSet": 6.5
+      },
+      "composite": "SyncLAPSPassword"
+    }
+  ],
+  "artifact": "robustness weight scenarios, Study A",
+  "generated_by": "tools/derive_robustness_bands.py",
+  "generator_sha256": "3322685d6a4d39541d6fc57db75063c18a0e7f0475fbea783d9bd412533f4e75",
+  "lattice": [
+    0.1,
+    0.3,
+    1.0,
+    2.5,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5
+  ],
+  "production_ad_schema_sha256": "01d2c842499fa2fec87b711ef293aa0c4989d41dc5db1f1fba22def763a3e281",
+  "production_risk_py_sha256": "be87516a3848be9ad781cc317f51d8cc676b5941230e8eabaa0881b1f3bfd06f",
+  "scenarios": {
+    "A0": {
+      "changed_types": [],
+      "class": "control",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": true,
+        "tier_zero_violations": [],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "preserved",
+      "order_flips_among_traversable_pairs": [
+        0,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 5.0
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 5.5
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 2.5
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 3.5
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 5.5
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 0.3
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.0
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 2.5
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 2.5
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 5.0
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 3.5
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 1.0
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.5
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 6.0
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 5.5
+        }
+      }
+    },
+    "A1a": {
+      "changed_types": [
+        "AddAllowedToAct",
+        "AddKeyCredentialLink",
+        "AddMember",
+        "AddSelf",
+        "AdminTo",
+        "AllowedToAct",
+        "AllowedToDelegate",
+        "CanPSRemote",
+        "CanRDP",
+        "DCSync",
+        "DumpSMSAPassword",
+        "ExecuteDCOM",
+        "ForceChangePassword",
+        "GenericAll",
+        "GenericWrite",
+        "GetChanges",
+        "GetChangesAll",
+        "GetChangesInFilteredSet",
+        "HasSIDHistory",
+        "HasSession",
+        "Owns",
+        "ReadGMSAPassword",
+        "ReadLAPSPassword",
+        "SQLAdmin",
+        "SpoofSIDHistory",
+        "SyncLAPSPassword",
+        "TrustedBy",
+        "WriteAccountRestrictions",
+        "WriteDacl",
+        "WriteGPLink",
+        "WriteOwner",
+        "WriteSPN"
+      ],
+      "class": "ordinal",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": false,
+        "tier_zero_violations": [
+          "GenericWrite",
+          "AddAllowedToAct"
+        ],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "preserved",
+      "order_flips_among_traversable_pairs": [
+        0,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 7.03
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 8.02
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.04
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.04
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 3.07
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.04
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.05
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.05
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.06
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.05
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 8.02
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.05
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.05
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.05
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 1.09
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 9.01
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.05
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 3.07
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 3.07
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 7.03
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.06
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 2.08
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.04
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.05
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 9.01
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.05
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 8.02
+        }
+      }
+    },
+    "A1b": {
+      "changed_types": [
+        "AddAllowedToAct",
+        "AddKeyCredentialLink",
+        "AddMember",
+        "AddSelf",
+        "AdminTo",
+        "AllowedToAct",
+        "AllowedToDelegate",
+        "CanPSRemote",
+        "CanRDP",
+        "DCSync",
+        "DumpSMSAPassword",
+        "ExecuteDCOM",
+        "ForceChangePassword",
+        "GenericAll",
+        "GenericWrite",
+        "GetChanges",
+        "GetChangesAll",
+        "GetChangesInFilteredSet",
+        "HasSIDHistory",
+        "HasSession",
+        "Owns",
+        "ReadGMSAPassword",
+        "ReadLAPSPassword",
+        "SQLAdmin",
+        "SpoofSIDHistory",
+        "SyncLAPSPassword",
+        "TrustedBy",
+        "WriteAccountRestrictions",
+        "WriteDacl",
+        "WriteGPLink",
+        "WriteOwner",
+        "WriteSPN"
+      ],
+      "class": "relative-weight",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": true,
+        "tier_zero_violations": [],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "preserved",
+      "order_flips_among_traversable_pairs": [
+        0,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.2975
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.7
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.06
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.06
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 1.3375
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.06
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 2.9875
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 2.9875
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 2.08
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 2.9875
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.7
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 2.9875
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 2.9875
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 2.9875
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 0.3475
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 8.2675
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 2.9875
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 1.3375
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 1.3375
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.2975
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 2.08
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 0.76
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.06
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 2.9875
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 8.2675
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 2.9875
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.7
+        }
+      }
+    },
+    "A1c": {
+      "changed_types": [
+        "AddAllowedToAct",
+        "AddKeyCredentialLink",
+        "AddMember",
+        "AddSelf",
+        "AdminTo",
+        "AllowedToAct",
+        "AllowedToDelegate",
+        "CanPSRemote",
+        "CanRDP",
+        "DCSync",
+        "DumpSMSAPassword",
+        "ExecuteDCOM",
+        "ForceChangePassword",
+        "GenericAll",
+        "GenericWrite",
+        "GetChanges",
+        "GetChangesAll",
+        "GetChangesInFilteredSet",
+        "HasSIDHistory",
+        "HasSession",
+        "Owns",
+        "ReadGMSAPassword",
+        "ReadLAPSPassword",
+        "SQLAdmin",
+        "SpoofSIDHistory",
+        "SyncLAPSPassword",
+        "TrustedBy",
+        "WriteAccountRestrictions",
+        "WriteDacl",
+        "WriteGPLink",
+        "WriteOwner",
+        "WriteSPN"
+      ],
+      "class": "relative-weight",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": false,
+        "tier_zero_violations": [
+          "GenericWrite",
+          "Owns",
+          "GenericAll",
+          "WriteDacl",
+          "WriteOwner",
+          "AddAllowedToAct"
+        ],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "preserved",
+      "order_flips_among_traversable_pairs": [
+        0,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 7.913708
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 8.646917
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 7.13305
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 7.13305
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.373459
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 7.13305
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.294334
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.294334
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.382285
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.294334
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 8.646917
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.294334
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.294334
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.294334
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 1.870124
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 9.340404
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.294334
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.373459
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.373459
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 7.913708
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 5.382285
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 10.0
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 3.228389
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 7.13305
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.294334
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 9.340404
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "ordinal_reparameterisation"
+          ],
+          "sourced_in_production": true,
+          "value": 6.294334
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "ordinal_reparameterisation",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 8.646917
+        }
+      }
+    },
+    "A2a": {
+      "changed_types": [
+        "AddKeyCredentialLink",
+        "CanPSRemote",
+        "CanRDP",
+        "ExecuteDCOM",
+        "HasSIDHistory",
+        "ReadGMSAPassword",
+        "ReadLAPSPassword",
+        "WriteAccountRestrictions",
+        "WriteGPLink",
+        "WriteSPN"
+      ],
+      "class": "uncertainty",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": true,
+        "tier_zero_violations": [],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "may change",
+      "order_flips_among_traversable_pairs": [
+        120,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 5.0
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 2.5
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.0
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.0
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.0
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.0
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 5.0
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 3.5
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 1.0
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        }
+      }
+    },
+    "A2b": {
+      "changed_types": [
+        "AddKeyCredentialLink",
+        "CanPSRemote",
+        "CanRDP",
+        "DumpSMSAPassword",
+        "ExecuteDCOM",
+        "HasSIDHistory",
+        "ReadGMSAPassword",
+        "ReadLAPSPassword",
+        "WriteGPLink",
+        "WriteSPN"
+      ],
+      "class": "uncertainty",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": true,
+        "tier_zero_violations": [],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "may change",
+      "order_flips_among_traversable_pairs": [
+        144,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 5.0
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.5
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 2.5
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.0
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.0
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.5
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.0
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.5
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.0
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.5
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.5
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 5.0
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 3.5
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 1.0
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.5
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.5
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.5
+        }
+      }
+    },
+    "A3": {
+      "changed_types": [
+        "AddAllowedToAct",
+        "AddMember",
+        "AddSelf",
+        "AllowedToAct"
+      ],
+      "class": "uncertainty",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": true,
+        "tier_zero_violations": [],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "may change",
+      "order_flips_among_traversable_pairs": [
+        32,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "hypothetical_sourced_perturbation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 5.5
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "hypothetical_sourced_perturbation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "hypothetical_sourced_perturbation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 2.5
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "hypothetical_sourced_perturbation"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 3.5
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 5.5
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 0.3
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.0
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 2.5
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 2.5
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 5.0
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 3.5
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 1.0
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.5
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 6.0
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "production_sourced"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 5.5
+        }
+      }
+    },
+    "A4a": {
+      "changed_types": [
+        "AddAllowedToAct",
+        "AddKeyCredentialLink",
+        "AddMember",
+        "AddSelf",
+        "AdminTo",
+        "AllowedToAct",
+        "CanRDP",
+        "Contains",
+        "DCSync",
+        "ExecuteDCOM",
+        "GPLink",
+        "GetChanges",
+        "GetChangesAll",
+        "GetChangesInFilteredSet",
+        "HasSIDHistory",
+        "HasSession",
+        "MemberOf",
+        "ReadGMSAPassword",
+        "ReadLAPSPassword",
+        "SQLAdmin",
+        "SpoofSIDHistory",
+        "SyncLAPSPassword",
+        "TrustedBy",
+        "WriteAccountRestrictions",
+        "WriteGPLink",
+        "WriteSPN"
+      ],
+      "class": "stress",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": true,
+        "tier_zero_violations": [],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "destroyed",
+      "order_flips_among_traversable_pairs": [
+        327,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe",
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe",
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        }
+      }
+    },
+    "A4b": {
+      "changed_types": [
+        "AddAllowedToAct",
+        "AddKeyCredentialLink",
+        "AddMember",
+        "AddSelf",
+        "AdminTo",
+        "AllowedToAct",
+        "CanRDP",
+        "Contains",
+        "DCSync",
+        "ExecuteDCOM",
+        "GPLink",
+        "GetChanges",
+        "GetChangesAll",
+        "GetChangesInFilteredSet",
+        "HasSIDHistory",
+        "HasSession",
+        "MemberOf",
+        "ReadGMSAPassword",
+        "ReadLAPSPassword",
+        "SQLAdmin",
+        "SpoofSIDHistory",
+        "SyncLAPSPassword",
+        "TrustedBy",
+        "WriteAccountRestrictions",
+        "WriteGPLink",
+        "WriteSPN"
+      ],
+      "class": "stress",
+      "invariants": {
+        "floor_ceiling_ok": true,
+        "note": "conditionals are not read by any planner or by the certificate; these two checks are informational",
+        "subsumption_ok": true,
+        "subsumption_violations": [],
+        "tier_zero_conditional_ge_base_ok": true,
+        "tier_zero_violations": [],
+        "tooling_conditional_le_base_ok": true,
+        "tooling_violations": []
+      },
+      "order": "inverted",
+      "order_flips_among_traversable_pairs": [
+        327,
+        378
+      ],
+      "weights": {
+        "AddAllowedToAct": {
+          "production": 5.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 2.5
+        },
+        "AddKeyCredentialLink": {
+          "production": 5.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 1.0
+        },
+        "AddMember": {
+          "production": 4.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 3.5
+        },
+        "AddSelf": {
+          "production": 4.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 3.5
+        },
+        "AdminTo": {
+          "production": 2.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 5.0
+        },
+        "AllowedToAct": {
+          "production": 4.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 3.5
+        },
+        "AllowedToDelegate": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "CanPSRemote": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe",
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "CanRDP": {
+          "production": 3.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 4.5
+        },
+        "Contains": {
+          "production": 0.1,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "DCSync": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "DumpSMSAPassword": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe",
+            "production_unsourced"
+          ],
+          "sourced_in_production": false,
+          "value": 4.0
+        },
+        "ExecuteDCOM": {
+          "production": 5.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 1.0
+        },
+        "ForceChangePassword": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GPLink": {
+          "production": 0.1,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "GenericAll": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GenericWrite": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "GetChanges": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GetChangesAll": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "GetChangesInFilteredSet": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "HasSIDHistory": {
+          "production": 0.3,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 6.0
+        },
+        "HasSession": {
+          "production": 6.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 0.3
+        },
+        "MemberOf": {
+          "production": 0.1,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 6.5
+        },
+        "Owns": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "ReadGMSAPassword": {
+          "production": 2.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.0
+        },
+        "ReadLAPSPassword": {
+          "production": 2.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.0
+        },
+        "SQLAdmin": {
+          "production": 5.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 2.5
+        },
+        "SpoofSIDHistory": {
+          "production": 3.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.5
+        },
+        "SyncLAPSPassword": {
+          "production": 6.5,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 0.1
+        },
+        "TrustedBy": {
+          "production": 1.0,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 5.5
+        },
+        "WriteAccountRestrictions": {
+          "production": 4.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 3.5
+        },
+        "WriteDacl": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteGPLink": {
+          "production": 6.0,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 0.3
+        },
+        "WriteOwner": {
+          "production": 4.0,
+          "provenance": [
+            "stress_probe"
+          ],
+          "sourced_in_production": true,
+          "value": 4.0
+        },
+        "WriteSPN": {
+          "production": 5.5,
+          "provenance": [
+            "stress_probe",
+            "hypothetical_unsourced_scenario"
+          ],
+          "sourced_in_production": false,
+          "value": 1.0
+        }
+      }
+    }
+  },
+  "status": "SECONDARY POST-HOC ROBUSTNESS ANALYSIS -- hypothetical values, not measured detection probabilities; production table unchanged"
+}

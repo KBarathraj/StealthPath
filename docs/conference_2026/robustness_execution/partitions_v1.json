@@ -1,0 +1,33 @@
+{
+  "artifact": "robustness Study B partition definitions",
+  "status": "SECONDARY POST-HOC ROBUSTNESS ANALYSIS -- experimental partitions, not proposed taxonomies; production EDGE_CATEGORIES unchanged",
+  "source": "17_ROBUSTNESS_PREREGISTRATION.md v1 section 5.1, as clarified by 17C section 4 (label acl_residual_unsourced; acl_cred_object withdrawn)",
+  "authorised_tier1": ["P0", "P1"],
+  "partitions": {
+    "P0": {
+      "class": "control",
+      "rule": "production",
+      "expected_category_count": 10,
+      "overrides": {}
+    },
+    "P1": {
+      "class": "partition",
+      "rule": "production, with acl_abuse split three ways; every other type unchanged",
+      "expected_category_count": 12,
+      "split_of": "acl_abuse",
+      "overrides": {
+        "GenericAll": "acl_sacl_write",
+        "GenericWrite": "acl_sacl_write",
+        "Owns": "acl_sacl_write",
+        "WriteDacl": "acl_sacl_write",
+        "WriteOwner": "acl_sacl_write",
+        "AddMember": "acl_membership_write",
+        "AddSelf": "acl_membership_write",
+        "AddKeyCredentialLink": "acl_residual_unsourced",
+        "WriteAccountRestrictions": "acl_residual_unsourced",
+        "WriteSPN": "acl_residual_unsourced",
+        "WriteGPLink": "acl_residual_unsourced"
+      }
+    }
+  }
+}

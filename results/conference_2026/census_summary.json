@@ -1,0 +1,492 @@
+{
+ "base_graph_sha256": "3c1bef97f75df7d224a1e35767cdb3bdf0cb3348b8dd8bbff0d777f924a65ba2",
+ "by_stratum_genuine_switch": {
+  "across": {
+   "cluster_bootstrap_95": [
+    8.400537634408603e-05,
+    0.0002485356547906927
+   ],
+   "k": 47,
+   "n": 297600,
+   "rate": 0.0001579301075268817,
+   "wilson_95_ignores_clustering": [
+    0.00011877593551825157,
+    0.0002099886377949714
+   ]
+  },
+  "within": {
+   "cluster_bootstrap_95": [
+    7.777985190716196e-05,
+    0.0005580357142857143
+   ],
+   "k": 37,
+   "n": 128784,
+   "rate": 0.0002873027705305007,
+   "wilson_95_ignores_clustering": [
+    0.00020845552117203865,
+    0.0003959617827670003
+   ]
+  }
+ },
+ "certificate_accuracy": {
+  "false_invariant_certifications": 0,
+  "feasible_pairs": 426384,
+  "grid_checked_pairs": 2084,
+  "grid_unsound_cases": 0,
+  "grid_unsound_detail": [],
+  "reference_checked_cases": 84,
+  "reference_disagreement_detail": [],
+  "reference_disagreements": 0
+ },
+ "certified_pairs": 426300,
+ "completed_configurations": 17766,
+ "compute": {
+  "max_ms_per_configuration": 554.045,
+  "mean_ms_per_configuration": 395.97,
+  "wall_seconds_total": 7168.02
+ },
+ "environment": {
+  "machine": "AMD64",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10"
+ },
+ "experiment": "E2b exhaustive single-edge boundary census",
+ "exploratory_breakdowns": {
+  "by_baseline_repeat_mass": {
+   "R0": {
+    "k": 0,
+    "n": 301518,
+    "rate": 0.0
+   },
+   "Rpos": {
+    "k": 84,
+    "n": 124866,
+    "rate": 0.0006727211570803902
+   }
+  },
+  "by_edge_on_baseline_route": {
+   "off": {
+    "k": 0,
+    "n": 423932
+   },
+   "on": {
+    "k": 84,
+    "n": 2452
+   }
+  },
+  "by_entry": {
+   "ADMINISTRATOR@ESSOS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "ADMINISTRATOR@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+    "k": 8,
+    "n": 17766,
+    "rate": 0.00045029832263874815
+   },
+   "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "DAENERYS.TARGARYEN@ESSOS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "DROGON@ESSOS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "LORD.VARYS@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "PETYER.BAELISH@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL": {
+    "k": 8,
+    "n": 17766,
+    "rate": 0.00045029832263874815
+   },
+   "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL": {
+    "k": 46,
+    "n": 17766,
+    "rate": 0.002589215355172802
+   },
+   "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "VAGRANT@ESSOS.LOCAL": {
+    "k": 14,
+    "n": 17766,
+    "rate": 0.0007880220646178094
+   },
+   "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL": {
+    "k": 0,
+    "n": 17766,
+    "rate": 0.0
+   },
+   "VAGRANT@SEVENKINGDOMS.LOCAL": {
+    "k": 8,
+    "n": 17766,
+    "rate": 0.00045029832263874815
+   }
+  },
+  "by_new_category": {
+   "acl_abuse": {
+    "k": 60,
+    "n": 143832,
+    "rate": 0.00041715334556983145
+   },
+   "credential_access": {
+    "k": 0,
+    "n": 94728,
+    "rate": 0.0
+   },
+   "delegation": {
+    "k": 0,
+    "n": 47376,
+    "rate": 0.0
+   },
+   "domain_replication": {
+    "k": 0,
+    "n": 15648,
+    "rate": 0.0
+   },
+   "group_membership": {
+    "k": 0,
+    "n": 14856,
+    "rate": 0.0
+   },
+   "local_admin": {
+    "k": 0,
+    "n": 15336,
+    "rate": 0.0
+   },
+   "remote_execution": {
+    "k": 21,
+    "n": 63144,
+    "rate": 0.0003325731660965412
+   },
+   "session": {
+    "k": 0,
+    "n": 15720,
+    "rate": 0.0
+   },
+   "trust": {
+    "k": 3,
+    "n": 15744,
+    "rate": 0.00019054878048780488
+   }
+  },
+  "by_old_category": {
+   "acl_abuse": {
+    "k": 21,
+    "n": 380376,
+    "rate": 5.520853050665657e-05
+   },
+   "credential_access": {
+    "k": 0,
+    "n": 648,
+    "rate": 0.0
+   },
+   "domain_replication": {
+    "k": 1,
+    "n": 3888,
+    "rate": 0.000257201646090535
+   },
+   "group_membership": {
+    "k": 42,
+    "n": 25272,
+    "rate": 0.0016619183285849952
+   },
+   "local_admin": {
+    "k": 0,
+    "n": 12312,
+    "rate": 0.0
+   },
+   "remote_execution": {
+    "k": 10,
+    "n": 648,
+    "rate": 0.015432098765432098
+   },
+   "session": {
+    "k": 10,
+    "n": 1944,
+    "rate": 0.0051440329218107
+   },
+   "trust": {
+    "k": 0,
+    "n": 1296,
+    "rate": 0.0
+   }
+  }
+ },
+ "frame": {
+  "across_modal_types": [
+   "AddAllowedToAct",
+   "AddKeyCredentialLink",
+   "AddMember",
+   "AddSelf",
+   "AdminTo",
+   "AllowedToAct",
+   "CanRDP",
+   "DCSync",
+   "ExecuteDCOM",
+   "HasSIDHistory",
+   "HasSession",
+   "MemberOf",
+   "ReadGMSAPassword",
+   "ReadLAPSPassword",
+   "SQLAdmin",
+   "SpoofSIDHistory",
+   "SyncLAPSPassword",
+   "WriteAccountRestrictions",
+   "WriteSPN"
+  ],
+  "cone_edges": 658,
+  "configurations": 17766,
+  "costable_types": 28,
+  "entries": 24,
+  "entry_names": [
+   "DROGON@ESSOS.LOCAL",
+   "DAENERYS.TARGARYEN@ESSOS.LOCAL",
+   "VAGRANT@ESSOS.LOCAL",
+   "ADMINISTRATOR@ESSOS.LOCAL",
+   "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL",
+   "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+   "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL",
+   "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+   "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL",
+   "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL",
+   "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL",
+   "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+   "VAGRANT@SEVENKINGDOMS.LOCAL",
+   "ADMINISTRATOR@SEVENKINGDOMS.LOCAL",
+   "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL",
+   "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL",
+   "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL",
+   "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL",
+   "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL",
+   "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL",
+   "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL",
+   "LORD.VARYS@SEVENKINGDOMS.LOCAL",
+   "PETYER.BAELISH@SEVENKINGDOMS.LOCAL",
+   "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL"
+  ],
+  "pairs": 426384,
+  "within_modal_types": [
+   "AllowedToDelegate",
+   "CanPSRemote",
+   "DumpSMSAPassword",
+   "ForceChangePassword",
+   "GenericAll",
+   "GenericWrite",
+   "Owns",
+   "WriteDacl",
+   "WriteOwner"
+  ]
+ },
+ "infeasible_pairs": 0,
+ "is_full_census": true,
+ "k_lo": 1.0,
+ "k_primary": 2.0,
+ "k_sensitivity_grid": [
+  1.2,
+  1.5,
+  2.0,
+  3.0,
+  5.0
+ ],
+ "k_sensitivity_pair_level": {
+  "1.2": {
+   "k": 31,
+   "n": 426384,
+   "rate": 7.270441667604789e-05
+  },
+  "1.5": {
+   "k": 58,
+   "n": 426384,
+   "rate": 0.00013602761829712185
+  },
+  "2.0": {
+   "k": 84,
+   "n": 426384,
+   "rate": 0.00019700551615445234
+  },
+  "3.0": {
+   "k": 90,
+   "n": 426384,
+   "rate": 0.0002110773387369132
+  },
+  "5.0": {
+   "k": 94,
+   "n": 426384,
+   "rate": 0.0002204585537918871
+  }
+ },
+ "mechanism": {
+  "dB_range": [
+   0.0,
+   2.5
+  ],
+  "dR_values": [
+   -4.0,
+   -3.6,
+   -3.5,
+   -0.3
+  ],
+  "k_star_inside_interval": 83,
+  "k_star_values": [
+   1.0,
+   1.111111,
+   1.114286,
+   1.125,
+   1.142857,
+   1.25,
+   1.428571,
+   1.625,
+   1.666667
+  ],
+  "n_genuine_switches": 84,
+  "switches_with_negative_dR": 84,
+  "switches_with_nonnegative_dR": 0
+ },
+ "primary_outcome_genuine_switch": {
+  "cluster_bootstrap_95": [
+   8.443093549476529e-05,
+   0.00033772374197906115
+  ],
+  "k": 84,
+  "n": 426384,
+  "rate": 0.00019700551615445234,
+  "wilson_95_ignores_clustering": [
+   0.00015914258236783844,
+   0.00024387453780888287
+  ]
+ },
+ "primary_test_H_B2": {
+  "H0": "within-modal and across-modal switch rates equal within edge",
+  "bootstrap_resamples": 10000,
+  "cluster_bootstrap_95": [
+   -2.814364516492176e-05,
+   0.0002638003845310676
+  ],
+  "edges_across_gt_within": 17,
+  "edges_compared": 658,
+  "edges_equal": 634,
+  "edges_within_gt_across": 7,
+  "exact_sign_test_p_two_sided": 0.06391465663909913,
+  "mean_paired_difference": 9.956740254892551e-05,
+  "sign_test_n_non_ties": 24,
+  "statistic": "mean over cone edges of (within rate - across rate)"
+ },
+ "protocol": "docs/conference_2026/03_BOUNDARY_PREREGISTRATION.md",
+ "protocol_matches_frozen": true,
+ "protocol_sha256_frozen": "d6b78678bd25a11a91c6458b8222a12d19b63d27ac714565dac8ff46a94d72c9",
+ "protocol_sha256_runtime": "d6b78678bd25a11a91c6458b8222a12d19b63d27ac714565dac8ff46a94d72c9",
+ "route_change": {
+  "cluster_bootstrap_95": [
+   8.443093549476529e-05,
+   0.00033772374197906115
+  ],
+  "k": 84,
+  "n": 426384,
+  "rate": 0.00019700551615445234,
+  "wilson_95_ignores_clustering": [
+   0.00015914258236783844,
+   0.00024387453780888287
+  ]
+ },
+ "secondary_O1_static_change": {
+  "cluster_bootstrap_95": [
+   0.004270798153776877,
+   0.00846420128335022
+  ],
+  "k": 2637,
+  "n": 426384,
+  "rate": 0.006184566024991557,
+  "wilson_95_ignores_clustering": [
+   0.005953651817315628,
+   0.006424378429032749
+  ]
+ },
+ "seed_for_resampling_only": 20261129,
+ "tie": {
+  "cluster_bootstrap_95": [
+   0.0,
+   0.0
+  ],
+  "k": 0,
+  "n": 426384,
+  "rate": 0.0,
+  "wilson_95_ignores_clustering": [
+   0.0,
+   9.009637764492955e-06
+  ]
+ }
+}

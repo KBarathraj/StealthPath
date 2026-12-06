@@ -1,0 +1,558 @@
+% StealthPath -- conference manuscript, revision r4.
+% PROVISIONAL FORMAT: generic IEEEtran two-column conference layout. No venue has
+% been selected; this file does not claim compliance with any venue's template.
+% Built from r3 (docs/conference_2026/paper_revision/stealthpath_conference_r3.md)
+% and the Tier 1 robustness results (docs/conference_2026/robustness_execution/TIER1_RESULTS.md).
+% Every number is traced in VERIFICATION_MATRIX.md.
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Ck}{C_k}
+\newcommand{\ttt}[1]{\texttt{\small #1}}
+
+\begin{document}
+
+\title{When Does History-Dependent Detection Cost Change the Optimal Attack Route?\\
+\large An Exhaustive Perturbation Census, with a Weight and Partition Sensitivity Study, on an Active Directory Identity Graph}
+
+\author{\IEEEauthorblockN{TODO(author): names}
+\IEEEauthorblockA{TODO(author): affiliation, email}}
+
+\maketitle
+
+\begin{abstract}
+Attack-path tools for Active Directory rank routes by hop count or by a static
+per-relationship weight. We propose a history-dependent alternative. Each step has a
+proposed detection cost, and every repeated use of a technique category is charged a
+multiplier $k>1$. This makes route cost affine in $k$: $C_k(P)=B(P)+(k-1)R(P)$, where
+$R$ is the route's repeat mass. We do not know of prior work that proposes this
+model, so we test whether it changes the answer. We ran a preregistered, exhaustive
+census of every single-edge relationship retype in one frozen GOADv2 collection,
+against every principal that has a route: $17{,}766\times24=426{,}384$ cases, none
+infeasible. Over $k\in(1,2]$, the history-aware optimum differs from the static one in
+\textbf{84} cases. On the same perturbations the static optimum moves in 2,637 cases,
+and every one of the 84 switches lies among them. Every switch lowers repeat mass
+($\Delta R<0$), and none occurs where the static optimum chosen by the search has
+$R=0$. On 8 cases, equally optimal static routes differ in $R$, so the count lies
+in $[83,91]$ depending on which of those routes is taken. That last fact
+follows from a proved $O(|P|)$ screen, which fires on 70.7\% of cases. We then varied
+the weight table and the category partition across eight preregistered scenarios.
+The switch count is \emph{not} invariant: it ranges from 38 to 84, and splitting the
+lumped ACL category alone removes 25 of the 84. The mechanism, however, held in all
+eight scenarios, for all 498 switch instances. The certificate made no
+false-invariant certification in any of the nine scenarios (8 non-stress and 1
+flat-weight stress), whose combined total is 3,837,456 pair predictions. Under the
+stress scenario, with every weight set to 4.0, 17,756 switches appear, and 44 of
+them fall on pairs whose static route the perturbation moved. The weights are
+proposed costs, not measured detection probabilities. All results describe one
+collection.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Active Directory, attack graphs, detection-aware planning, parametric shortest path, robustness, preregistration
+\end{IEEEkeywords}
+
+\section{Introduction}
+Tools such as BloodHound~\cite{bloodhound} enumerate privilege-escalation routes in
+Active Directory (AD) and usually rank them by length. Length is a poor proxy for what
+an attacker cares about, which is being caught. Weighting each relationship by how
+loudly it registers is the obvious fix, but a \emph{static} weight misses something
+operators know: the first Kerberoast in a quiet log is one event; the fifth is a
+pattern. Detection cost is plausibly \emph{history-dependent}.
+
+This model is our own proposal. We searched the literature we could verify and found
+no prior work in which an attacker's detection cost on an identity graph depends on
+the attacker's own route. History-dependence has a real price. It turns shortest path
+over $|V|$ nodes into a search over $|V|\cdot2^{C}$ augmented states for $C$ technique
+categories, here $801{,}792$. Before anyone pays that price, someone should establish
+\emph{when it changes the answer}. This paper does that, and then asks how much of
+the answer is an artifact of the weight table and the category partition.
+
+\textbf{Research question.} Under what path-cost conditions does history-dependent
+detection cost change the optimal route relative to static weighted planning? Can
+those conditions be identified in advance? And are they an artifact of the weight
+values or of the category partition?
+
+\textbf{Contributions.}
+\begin{itemize}
+\item[\textbf{C1}] \textbf{An exhaustive, preregistered census.} We enumerate the full
+single-edge retype space of one frozen collection, against all 24 principals that
+have a route. The protocol was frozen by SHA-256 before execution. The result is 84
+switches out of 426,384 over $k\in(1,2]$. Their mechanism is measured, and a matched
+control shows the graph itself is responsive: the static optimum moves in 2,637 cases.
+\item[\textbf{C2}] \textbf{A preregistered robustness study of that answer.} Eight
+weight and partition scenarios are each run over all 426,384 cases, plus one
+flat-weight stress scenario. They separate what is fragile (the count, 38--84) from
+what held in every scenario (the mechanism, in 498 of 498 switch instances).
+\item[\textbf{C3}] \textbf{A validated certificate and a correct exact search.}
+Because cost is affine in $k$, two solves certify optimality over an interval of
+$k$. We validate this exhaustively at the interval endpoints with an independent
+search, and it makes zero false-invariant certifications over 3,837,456 predictions.
+We also give a counterexample showing that cost-only dominance is unsound under a hop
+bound.
+\end{itemize}
+\textbf{What we do not claim:} a new parametric-shortest-path theorem; a calibrated
+detection model; anything about AD in general; or that the count is ``robust''.
+
+\section{Related Work}
+\emph{Parametric shortest path.} Karp and Orlin~\cite{karp1981}, and later Young,
+Tarjan and Orlin~\cite{young1991}, study edge weights that are functions of a
+parameter. Our certificate instantiates the preprocessing/instantiation split of
+Chakraborty et al.~\cite{chakraborty2010}; we claim no algorithmic novelty for it.
+\emph{Resource-constrained shortest path.} With a resource, dominance between labels
+must be Pareto~\cite{feillet2004}; Section~\ref{sec:search} shows what goes wrong
+without it.
+\emph{AD attack graphs.} The verifiable literature is mostly about the defender's
+problem: shortest-path edge interdiction with hardness and fixed-parameter
+results~\cite{guo2022}, and removing cross-tier misconfigurations~\cite{ngo2025}.
+Both solve the dual of ours: they remove edges, and we route over them. Guo et
+al.\ report that practical AD attack paths are short~\cite{guo2022}. Our census
+independently finds a maximum of 9 hops.
+\emph{Attacker planning.} POMDP approaches model uncertainty about the network's
+state~\cite{sarraute2013}, not a deterministic cost that depends on the route.
+Stealth-aware path prediction~\cite{youssef2026} and technique
+prioritisation~\cite{aboalian2025} address which route is \emph{likely}, not exact
+minimisation of a history-dependent cost. We cite~\cite{youssef2026} only to note
+that this research direction exists. We could not read it at the publisher, so we
+describe nothing of its method.
+
+\section{Model}
+\subsection{Graph, weights and categories}
+The identity graph $G=(V,E)$ is a directed \emph{multigraph}. Two objects can be
+joined by several relationships with different detection profiles, so edges are
+never merged by endpoint pair.
+
+A path is a sequence of walkable edges from a source principal to a tier-0 target
+set $T$, with at most $H=20$ hops. Two kinds of edge are not walkable:
+\begin{itemize}
+\item \textbf{Structural edges} (\ttt{Contains}, \ttt{GPLink}). One scoped
+\emph{expansion view} re-admits them, but only for the GPO$\to$OU$\to$object chain.
+Every reported result uses this view.
+\item \textbf{Partial rights}, such as \ttt{GetChanges}. These are never sufficient
+on their own, and walking one would price a capability the attacker lacks at less
+than the real thing.
+\end{itemize}
+Unknown relationship types raise an error rather than defaulting to some cost.
+
+Each walkable type $\tau$ has a static weight $w(\tau)\in[0.1,10]$. A weight counts as
+\emph{sourced} only if it carries an ATT\&CK technique ID~\cite{attack}, a named Sigma
+rule~\cite{sigma} or a named published detection write-up. It must also record what
+was found in each of two telemetry halves: native directory auditing and
+endpoint/EDR. Of 35 weights, 23 are sourced. Of those 23, 14 carry an ATT\&CK ID and
+18 have at least one half checked and found empty. These are \emph{proposed} costs.
+Nothing here converts them into detection probabilities.
+
+Each type maps to a technique category; the expansion view has 10. An edge costs
+$w$ on its category's first appearance on a path and $k\,w$ on every later
+appearance, with $k\ge1$.
+
+\subsection{Affine form, screen and certificate}
+Let $B(P)$ be the sum of $w$ along $P$ and $R(P)\ge0$ the sum of $w$ over its repeat
+edges. Then
+\begin{equation}
+\Ck(P)=B(P)+(k-1)\,R(P).
+\end{equation}
+This form holds only because the history is a set of categories and the cost is not
+clamped. A per-technique count, or a saturating penalty, would break it.
+
+\begin{theorem}[Screen]
+Suppose the feasible set does not depend on $k$, and let $P^*$ minimise $B$. If
+$R(P^*)=0$, then $P^*$ minimises $\Ck$ for every $k\ge1$.
+\end{theorem}
+\begin{proof}
+For any feasible $Q$, $\Ck(P^*)=B(P^*)\le B(Q)\le B(Q)+(k-1)R(Q)$.
+\end{proof}
+Feasibility depends only on the hop bound, and hop count does not depend on $k$. A
+cost-dependent budget would break the proof. The screen is sufficient for
+invariance, but not necessary.
+
+\emph{Certificate.} Let $P_1^*$ and $P_K^*$ be the exact optima at $k=1$ and $k=K$.
+If $C_K(P_K^*)=C_K(P_1^*)$, then $P_1^*$ is cost-optimal on all of $[1,K]$. The reason
+is that every route's cost is a straight line in $k$. Two routes swap rank at
+$k^*=1-\Delta B/\Delta R$ when $\Delta R\neq0$. The certificate guarantees optimal
+\emph{cost}, not that the same route is returned. It says nothing beyond $K$.
+
+\subsection{Exact search and the dominance rule}\label{sec:search}
+The planner is a label-setting search over states of the form (node,
+category-set). Ties are broken by an insertion counter that does not depend on $k$,
+so the search's tie-break order cannot by itself produce a change between two
+values of $k$. Which of several equally optimal $k{=}1$ routes is taken as the
+anchor is a separate question, measured in Section~\ref{sec:anchor}.
+
+Keeping only the cheapest label per state is unsound when the hop bound binds. Here
+is a counterexample built from our own weight table, with $k=1.2$ and $H=3$:
+\begin{itemize}
+\item Route $s\to u\to m$ uses \ttt{AddKeyCredentialLink} (5.5) then
+\ttt{HasSIDHistory} (0.3): cost 5.80 in 2 hops.
+\item Route $s\to v\to w\to m$ uses \ttt{HasSIDHistory}, \ttt{GenericAll} (4.0) and a
+repeated \ttt{HasSIDHistory}: cost 4.66 in 3 hops.
+\end{itemize}
+Both reach the same state (node $m$ with the same two categories). Cost-only
+dominance keeps the 4.66 label. That label has no hops left for the final
+\ttt{DCSync}, so the search returns no route, although the true capped optimum costs
+12.30. Pareto dominance on (cost, hops) keeps both labels and finds it. This is
+exact, because the cost of any continuation depends only on the category set. The
+bound never bound in the census (maximum 9 hops), so the fix changes no reported
+number; it is pinned by regression tests.
+
+\section{Method}
+\subsection{Collection and perturbation}
+We use one sanitized GOADv2~\cite{goad} collection, frozen to JSON and cited by
+SHA-256 (\ttt{3c1bef97}\dots). It has 783 nodes and 5,825 relationships. The
+expansion view has 5,608 walkable edges, of which 4,687 (83.6\%) share the modal
+weight 4.0. There are 8 tier-0 targets, identified by well-known RID; DC computer
+objects are excluded. There are 24 \ttt{User} principals with a route, resolved by
+node index: resolving by name would give 22 instead of 24.
+
+Each perturbation retypes one edge to another costable type and leaves the topology
+unchanged. The frame is the 658 edges that lie on some source-to-target path, each
+retyped to the 27 other costable types, giving 17,766 configurations. Each
+configuration is run for all 24 principals: 426,384 cases.
+
+\subsection{Outcomes and preregistration}
+\begin{itemize}
+\item A \emph{genuine switch} is a case where the $K$-optimal route differs from the
+$k=1$ optimum \emph{on the same perturbed graph}, and $C_K(P_K^*)<C_K(P_1^*)$. The
+primary value is $K=2$; we also report $k\in\{1.2,1.5,2,3,5\}$.
+\item A \emph{tie} is reserved for a route change at equal cost, so that a
+tie-break cannot be counted as a switch.
+\item A \emph{static change} compares two \emph{graphs} at $k=1$: the perturbed
+graph's static optimum against the unperturbed baseline route.
+\end{itemize}
+The census protocol was frozen and SHA-256-hashed before execution
+(\ttt{d6b78678}\dots), and the hash was re-verified at run time. The robustness
+protocol, with its v1.1 amendment and v1.2 clarification, was hashed the same way.
+None of these documents is edited here. Section~\ref{sec:dev} reports every
+deviation.
+
+\subsection{Robustness scenarios (Tier 1)}
+The robustness study has two parts:
+\begin{itemize}
+\item \textbf{Study A} varies the weight table under the production partition
+(P0), using the production search.
+\item \textbf{Study B} varies the partition. P1 splits \ttt{acl\_abuse} into three
+groups: SACL-audited writes, membership writes and residual unsourced types. Study B
+uses a transcription of the production search with the partition injected.
+\end{itemize}
+The scenarios, all preregistered:
+\begin{itemize}
+\item \textbf{A1a}: a rank ladder with equal spacing on $[0.1,10]$; it preserves the
+order of the weights.
+\item \textbf{A2a / A2b}: each unsourced type moved to its category's sourced
+floor (A2a) or ceiling (A2b). This is a \emph{category-peer sourced-weight
+substitution}, not an uncertainty bracket.
+\item \textbf{A3}: sourced types that have a half recorded as empty, moved toward
+their category floor.
+\item \textbf{A4a}: every weight set to 4.0, as a stress test.
+\item \textbf{P1}: the production weights under partition P1.
+\item \textbf{J1, J2a, J2b}: A1a, A2a and A2b under P1.
+\end{itemize}
+The protocol set the classes before execution: \emph{identical} (the same 84
+cases), \emph{same count, different set}, and \emph{changed}. It also fixed in
+advance which statements each outcome permits. For example, ``robust'' may be used
+only if every scenario is identical. It also pre-committed one prediction that could
+fail: under P1 the count should be $\le84$.
+
+Every scenario ran through these gates:
+\begin{itemize}
+\item reconciliation of all 426,384 rows;
+\item affine re-pricing, with residual $\le10^{-9}$;
+\item for Study B, agreement with the census at $k=1$;
+\item a structurally different FIFO label-correcting reference on every case at
+$k\in\{1,2\}$, and on the full $k$ grid for every case whose classification
+differs from the census;
+\item a positive control, in which the reference must detect every switch;
+\item interior $k$ checks on a stratified sample;
+\item a byte-identical re-run of 100 configurations under a different worker
+layout.
+\end{itemize}
+A probe over 6,768 solves under P1, using a hop-layered reference with no dominance
+at all, found no route lost to Pareto pruning.
+
+\section{Results}
+\subsection{Census (A0, P0)}
+On the unperturbed graph, no principal changes route between $k=1$ and $k=2$.
+Seventeen of the 24 have $R(P^*)=0$, so their invariance follows from the theorem.
+The census completed all 17,766 configurations with 0 infeasible and 0 excluded
+cases, in 1.99\,h.
+
+\textbf{Finding 1.} Over $k\in(1,2]$ the history-aware optimum differs from the
+static one in \textbf{84 of 426,384} cases (0.0197\%). This is an exact count. It
+rises to 94 at $k=5$, and the switch sets are nested (Fig.~\ref{fig:k}). No route change occurs at equal cost: every switch is a strict cost improvement for
+the anchor the search returns.
+
+\textbf{The anchor is a tie-break choice on 8 cases.}\label{sec:anchor} Before the
+robustness runs, an independent exact enumeration of every $k{=}1$ optimum was made,
+with weights scaled to integers so that ties are exact. It reproduced all 426,384
+stored optima. It found:
+\begin{itemize}
+\item 123,577 cases (29.0\%) with more than one optimal relationship-type sequence;
+\item 8 of those cases, all \ttt{SQL\_SVC}, where the co-optimal sequences differ
+in $R$.
+\end{itemize}
+Only those 8 can change \emph{whether} a case is a switch. One of them, configuration
+7000, is the census's only $k^*{=}1$ switch. It exists only because the search
+anchored on the $R{=}4$ co-optimum; anchored on the equally cheap $R{=}0$ route, it
+is not a switch. The other seven would become switches under their $R{>}0$
+co-optimum. So over all choices of anchor, the count lies in $[83,91]$, and we
+report 84 as the count \emph{for the production anchor}.
+
+\textbf{Finding 2 (the control).} Over the same perturbations, the static optimum
+moves in \textbf{2,637} cases, so the graph does respond to the perturbations. The
+history term rarely does. All 84 switches fall among those 2,637 cases; of the
+423,747 cases with an unmoved static optimum, none switches. The ratio 2,637/84 is
+\emph{not} a robustness ratio between the two planners, because it divides two
+different contrasts. Matched on the same question (``did this perturbation move this
+planner's route?''), the two planners are equally sensitive to within 3.2\%.
+
+\textbf{Finding 3 (mechanism).} In all 84 switches, $\Delta R<0$ and
+$\Delta B\in[0,2.5]$: each switch moves to a route that is no cheaper statically but
+repeats less. Every crossover satisfies $k^*\le1.667$, which is why the count
+saturates by $k=2$. Switching is concentrated:
+\begin{itemize}
+\item 5 of 24 principals and 24 of 658 edges account for every switch;
+\item \ttt{SQL\_SVC} alone accounts for 46.
+\end{itemize}
+The typical pattern is a \ttt{MemberOf} edge into a privileged group followed by an
+ACL write. Retyping the membership edge into an ACL type puts both steps in one
+category, so the route now carries repeat mass.
+
+\textbf{The screen.} The screen fires on 301,518 of 426,384 cases (70.7\%), and where the anchor the search returns has $R{=}0$; none of those switches, as the
+theorem requires. The census is a correctness check of that
+consequence at scale, not a discovery of it.
+
+\textbf{A companion claim that fails.} A natural second screen would be: a
+perturbation off the static optimum cannot cause a switch. Under the definition we
+\emph{implemented}, edges on the perturbed graph's static optimum, it holds exactly
+(0 of 423,932). Under the definition we \emph{preregistered}, edges on the
+unperturbed baseline route, \textbf{20} of 424,440 off-route cases switch. We also
+construct a six-node instance in which the claim fails under the implemented
+definition. It is not a theorem, and we report both numbers.
+
+\textbf{Finding 4 (certificate).} The certificate made 426,384 predictions with 0
+false-invariant certifications. The positive control passed first: the reference
+detected 84 of the 84 known switches. (An earlier version of the reference, with a
+parent-pointer defect, detected 0 of 84 while agreeing on every cost.) The reference
+then re-solved all 426,300 certified cases at $k=1$ and $k=2$, 852,600 solves in
+total, with 0 disagreements. Ten certified cases do switch above the interval, at
+$k^*=2.5$ and $k^*=4.0$, so the certificate's scope ends exactly where it says it
+does.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_switches_vs_k.pdf}
+\caption{Genuine switches out of 426,384 cases against the top of the penalty
+interval, for the census and the eight non-stress Tier~1 scenarios. In every scenario
+the switch sets at successive $k$ are nested. A2a and A2b coincide for $k\ge1.5$;
+J2a and J2b coincide at every $k$. A4a (17,756 at every $k$) is off the scale and is
+omitted.}
+\label{fig:k}
+\end{figure}
+
+\subsection{Robustness to weights and partition (Tier 1)}
+All nine scenarios passed every gate (Table~\ref{tab:t1}).
+
+\begin{table}[t]
+\centering
+\caption{Tier 1 outcomes at $K{=}2$ over 426,384 cases. ``pers.''\ means switches
+that persisted from the census; ``mech.''\ means switches where $\Delta R<0$, $R_1>0$
+and the static route was moved.}
+\label{tab:t1}
+\setlength{\tabcolsep}{3pt}
+\small
+\begin{tabular}{@{}llrrrrc@{}}
+\toprule
+id & class & $N$ & pers. & new & mech. & false-inv.\\
+\midrule
+census & -- & 84 & -- & -- & 84/84 & 0\\
+A1a & changed & 79 & 78 & 1 & 79/79 & 0\\
+A2a & changed & 73 & 63 & 10 & 73/73 & 0\\
+A2b & changed & 73 & 63 & 10 & 73/73 & 0\\
+A3 & identical & 84 & 84 & 0 & 84/84 & 0\\
+P1 & changed & 59 & 59 & 0 & 59/59 & 0\\
+J1 & changed & 54 & 53 & 1 & 54/54 & 0\\
+J2a & changed & 38 & 38 & 0 & 38/38 & 0\\
+J2b & changed & 38 & 38 & 0 & 38/38 & 0\\
+\midrule
+A4a (stress) & changed & 17,756 & 0 & 17,756 & 44/17,756 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Finding 5 (the count is not invariant).} Eight scenarios are \emph{changed}
+and one, A3, is \emph{identical}. The protocol therefore does not permit calling the
+count robust. Across the eight non-stress scenarios it ranges from 38 to 84, always
+at or below $1.97\times10^{-4}$. Every switch set is nested in $k$.
+
+The preregistered P1 prediction held: 59 is at most 84, and the excess number of
+anchor-sensitive switches was 0. The pre-committed reading of that result applies:
+\emph{the count is partly a property of the \ttt{acl\_abuse} grouping}, since
+splitting it removes 25 of the 84.
+
+Of the 32 census switches whose new type is unsourced, 21 sit on a degenerate band
+(\ttt{CanRDP}, \ttt{CanPSRemote}) where A2a and A2b assign the same value. None of
+those 21 survives A2, and 11 of the 32 persist.
+
+\textbf{Finding 6 (the mechanism held in every non-stress scenario).} The census
+mechanism has three parts: $\Delta R<0$; $R_1>0$; and the switch falls on a case whose
+static route the perturbation moved. All three held for \textbf{every one of the 498
+switch instances} across the eight non-stress scenarios. The count changes, but these
+three properties do not, \emph{under these scenarios and partitions}.
+
+The variation is also structured (Fig.~\ref{fig:strata}). Within-modal switches stay
+between 35 and 37 in every scenario. Across-modal switches range from 47 (census) down to 3 (J2a and J2b). Thirty-five
+census switches persist in all eight scenarios.
+
+\textbf{Finding 7 (stress).} Under A4a, with all weights equal to 4.0, 17,756 switches
+appear. The first two parts of the mechanism still hold, but only 44 of the switches
+fall on pairs whose static route the perturbation moved. This is the pre-committed
+reading: with no static signal, the history term selects the route by itself. It is a mechanism observation, not a model of any
+defender. With every weight equal, many routes tie at $k{=}1$. Of A4a's 17,840
+classifications that differ from the census, 17,826 depend on which of those equally
+priced routes is taken as the anchor, and the protocol counts them as not
+substantive. Most of A4a's switches are therefore choices among routes that tie
+statically.
+
+\textbf{Finding 8 (certificate across scenarios).} In all nine scenarios, the number
+of certified cases equals 426,384 minus the number of switches exactly. That makes
+\textbf{0 false-invariant certifications over 3,837,456 predictions}, including
+A4a's.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_strata.pdf}
+\caption{Switches at $K{=}2$ by preregistered stratum. Within-modal switches (the
+category changes but the weight stays at 4.0) are stable; across-modal switches carry
+almost all of the variation.}
+\label{fig:strata}
+\end{figure}
+
+\subsection{Hypotheses and deviations}\label{sec:dev}
+\begin{itemize}
+\item \textbf{H-B1} (rate below 5\%) is supported, but it could not have failed, so
+we do not count it.
+\item \textbf{H-B2} (primary; within-modal rate $\ge$ across-modal) is \textbf{not
+supported}. The exact sign test gives $p=0.064$ over 24 discordant edges: on 7, the within-modal rate is higher; on 17, the
+across-modal rate is. The paired bootstrap interval $[-2.8,+26.4]\times10^{-5}$ includes 0. With 84
+events and no preregistered power calculation, the design could not have resolved
+this effect.
+\item \textbf{H-B3} ($\Delta R<0$ and $k^*\in(1,K]$) holds for $\Delta R<0$ in 84 of
+84. For $k^*$ it holds literally in 83 of 84; the remaining case has $k^*=1$ exactly, which the open interval excludes. It is
+the tie at $k{=}1$ described above (configuration 7000).
+\item \textbf{H-B4} (zero false-invariant certifications) is supported.
+\end{itemize}
+The rate interval we preregistered, clustered by edge, is $[0.0084,0.0338]\%$.
+Resampling both edges and principals, a post-hoc choice, widens it to
+$[0.0009,0.0558]\%$. Both describe this graph's composition only.
+
+Deviations from the census protocol:
+\begin{itemize}
+\item \textbf{D1:} the definition behind the companion claim; both readings are
+reported above.
+\item \textbf{D2:} the interpretation table had no branch for the observed H-B2
+outcome.
+\item \textbf{D3:} the crossed bootstrap.
+\item \textbf{D4:} a pooled risk difference.
+\item \textbf{D5:} H-B3 reported literally.
+\end{itemize}
+One deviation from the robustness protocol: the independent reference ran on every
+case at $k\in\{1,2\}$, not at all six $k$. On every case whose classification
+differs from the census it ran the full grid, and the interior checks were
+unchanged.
+
+\section{Discussion}
+In this collection, history-dependent cost changed the route only when three things held together.
+These are necessary conditions, observed here; they are not sufficient:
+\begin{itemize}
+\item the route already repeats a category;
+\item the perturbation has moved the static optimum;
+\item an alternative route trades base cost for repeat mass.
+\end{itemize}
+The first condition can be checked for free on the static solution. Tier 1 changes
+what the paper may claim. The \emph{count} depends on the grouping and on the unsourced
+weights, and it should be quoted only with its scenario. The \emph{mechanism}, by
+contrast, held in every non-stress scenario we ran. The stress scenario shows where
+it stops. On this graph, under A4a, switches occur off the statically moved cases. So
+the ``only where the static route moved'' regularity did not survive the removal of
+all static weight differences.
+
+Short routes give the history term few repeats to work with; the longest route here
+is 9 hops over 10 categories. This is a structural reason to expect the result to
+recur on other directories with short paths, but it is a hypothesis, not a result.
+The practical recommendation is conditional. Compute the static optimum and check
+$R$. If $R=0$, the static route is provably optimal for every $k\ge1$. Otherwise,
+run the history-aware search for the $k$ you care about.
+
+\section{Limitations}
+\begin{enumerate}
+\item \textbf{One collection.} We have one lab graph with 783 nodes, and no second
+organisation. This is the largest limitation.
+\item \textbf{The weights are modelled, not calibrated.} No calibration against
+observed SOC detection exists.
+\item \textbf{Weight and partition robustness is now tested, but only partly.} Tier 1
+covers eight scenarios and one partition refinement. The convex and concave ladders,
+the inverted stress scenario and a second partition (Tier 2) were not run. The count
+changed in eight of nine scenarios.
+\item \textbf{The weight table is incomplete and unevenly evidenced.} 12 of 35
+types are unsourced, and two of those have edges in this graph. Only 14 of the 23
+sourced weights carry an ATT\&CK ID, and 18 of the 23 rest on one-sided telemetry evidence. In the census, 73 of the 84
+switches involve a type whose weight has no ATT\&CK ID, and 66 involve a type with an
+empty telemetry half. A3 moves only the second group, and nothing tests the
+first.
+\item \textbf{Single-edge retypes are not how directories change}, which is by
+adding and removing principals, memberships and ACLs.
+\item \textbf{The results are specific to this history model.} A set-of-categories
+history with a proportional multiplier; a count-based or saturating penalty breaks
+the affine form.
+\item \textbf{The count depends on the anchor.} Over all equally optimal static
+anchors, the census count lies in $[83,91]$ rather than at exactly 84.
+\item \textbf{Cases are dependent.} 426,384 is not a sample size.
+\item \textbf{Outcomes are concentrated.} One principal accounts for 54.8\% of
+switches, and one edge for 21.4\%.
+\item \textbf{There is no defender in the model}: no alert threshold, no analyst,
+no time. Nothing here says whether a real attacker would evade detection.
+\item \textbf{Failed predictions stay disclosed}: H-B2, the literal reading of H-B3,
+D1 and the trivially supported H-B1.
+\item \textbf{The reference shares the objective with the search it checks.} Both
+use the same graph parsing, categories and cost form, so a shared modelling error
+would pass every check. Interior values of $k$ are sampled, not exhausted.
+\item \textbf{$k$ is a free parameter}, so every claim is stated over an interval.
+\item \textbf{The tier-0 set is a choice.} Including DC computer objects would add 3
+targets.
+\end{enumerate}
+
+\section{Reproducibility}
+The following are cited by SHA-256 and listed with their paths and digests in the
+project README and verification matrix:
+\begin{itemize}
+\item the frozen collection;
+\item the census and robustness protocols;
+\item the census and per-scenario outputs;
+\item the runner code.
+\end{itemize}
+Every scenario records its input digests, the code digests and the environment
+(the census ran on Python 3.12.10, and Tier 1 on 3.13.11, both on Windows
+11). Every run re-verifies that the frozen inputs and the
+production weight table are unchanged. The figures are regenerated from those outputs
+by a script; their plotted values are pinned in the matrix, not their bytes.
+
+\section{Conclusion}
+History-dependent detection cost is a well-posed objective, and it is cheap to
+characterise. In the one collection we can freeze, it changes the optimal route in
+84 of 426,384 single-edge cases over $k\in(1,2]$. That count is \emph{not} invariant
+to the weight table or the partition; across eight scenarios it ranges from 38 to 84.
+What did hold in every non-stress scenario is the mechanism: each switch trades base
+cost for repeat mass, occurs only where the static optimum already repeats a
+category, and only where the perturbation moved it. The certificate never wrongly
+certified invariance in 3,837,456 predictions. Whether any of this holds for a
+second, real directory is the open question that would settle generality.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

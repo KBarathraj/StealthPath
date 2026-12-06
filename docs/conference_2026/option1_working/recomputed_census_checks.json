@@ -1,0 +1,30 @@
+{
+ "switches": 84,
+ "static_changes": 2637,
+ "unmoved": 423747,
+ "unmoved_switch": 0,
+ "R0": 301518,
+ "R0_switch": 0,
+ "max_hops": 9,
+ "principals": 5,
+ "top_entry": [
+  [
+   "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+   46
+  ]
+ ],
+ "top_entry_share": 0.5476190476190477,
+ "edges": 24,
+ "top_edge": [
+  [
+   "2426",
+   18
+  ]
+ ],
+ "top_edge_share": 0.21428571428571427,
+ "dB": [
+  0.0,
+  2.5
+ ],
+ "kstar_max": 1.666667
+}

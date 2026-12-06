@@ -1,0 +1,10 @@
+2026-12-04 22:15 IST  At the user's request (machine unusable), the running c2 process (pid 5888) and its
+parent bash chain were set to BelowNormal priority and CPU affinity 0x0FFF (12 of 24 logical cores).
+Later steps inherit both from the parent shell. c2 was mid-run; its rep order is shuffled per case, so the
+change applies to all entrants alike, but timings after 22:15 were taken under this setting. Disclose in report.
+2026-12-05 00:12 IST  Paused at the user's request (powering off). Steps c2, c2counts, memory COMPLETED with manifests.
+c34 was interrupted mid-run (no manifest). Its partial files were moved, unmodified, to interrupted_c34_20261205/
+so a rerun of c34 starts fresh; they are kept as the record of the interruption and are not used in any result.
+Resume: python -m tools.benchmark.run_benchmark c34, then summarize (both at BelowNormal priority).
+2026-12-05 18:13 IST  c34 restarted from scratch (log logs/c34_run2.log), BelowNormal priority, affinity 0x0FFF (12 cores); summarize chained after it.
+2026-12-05 19:16 IST  summarize crashed writing comparison_tables.md (UnicodeEncodeError: cp1252 default cannot encode U+2265). Fix: encoding="utf-8" on the two write_text calls in tools/benchmark/summarize.py L197-198; no computation changed. summarize.py sha256 6e43f8a9e20566c4aeb803eb157a0805d7a6b8406f0c3208579d5e37372da6e0 -> b983e5aa8d64d7783082c48767434821cd7c34508f93ea79f898b0dfe2cd3dcb. First-attempt summary.json kept as logs/summary.first_attempt.json. summarize rerun.

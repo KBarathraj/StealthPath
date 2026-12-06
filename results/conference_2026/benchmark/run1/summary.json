@@ -1,0 +1,1321 @@
+{
+ "C0": {
+  "passed": true,
+  "cases": 48,
+  "B1_zero_regret": 34,
+  "B2_zero_regret": 48,
+  "B1_regret": {
+   "n": 48,
+   "mean": 1.4875,
+   "median": 0.0,
+   "p95": 4.9,
+   "max": 7.9,
+   "min": 0.0
+  },
+  "B2_regret": {
+   "n": 48,
+   "mean": 0.0,
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 0.0,
+   "min": 0.0
+  }
+ },
+ "C1": {
+  "passed": true,
+  "rows": 852768,
+  "feasible": 852768,
+  "cap_binds": 0,
+  "same_witness_as_S1": {
+   "S2": 817560,
+   "S3": 817560,
+   "S4": 817510
+  },
+  "counters": {
+   "S1": {
+    "expanded": {
+     "n": 852768,
+     "mean": 28.2024231678487,
+     "median": 35,
+     "p95": 57,
+     "max": 99,
+     "min": 1
+    },
+    "generated": {
+     "n": 852768,
+     "mean": 70.30878269353447,
+     "median": 57,
+     "p95": 145,
+     "max": 268,
+     "min": 6
+    },
+    "popped": {
+     "n": 852768,
+     "mean": 29.2024231678487,
+     "median": 36,
+     "p95": 58,
+     "max": 100,
+     "min": 2
+    },
+    "kept": {
+     "n": 852768,
+     "mean": 69.85048453975759,
+     "median": 57,
+     "p95": 145,
+     "max": 268,
+     "min": 6
+    },
+    "max_queue": {
+     "n": 852768,
+     "mean": 50.95295086119554,
+     "median": 12,
+     "p95": 117,
+     "max": 225,
+     "min": 4
+    }
+   },
+   "S2": {
+    "expanded": {
+     "n": 852768,
+     "mean": 3.1677114994934144,
+     "median": 2,
+     "p95": 8,
+     "max": 9,
+     "min": 1
+    },
+    "generated": {
+     "n": 852768,
+     "mean": 11.393295714660963,
+     "median": 8,
+     "p95": 23,
+     "max": 55,
+     "min": 3
+    },
+    "popped": {
+     "n": 852768,
+     "mean": 4.167711499493414,
+     "median": 3,
+     "p95": 9,
+     "max": 10,
+     "min": 2
+    },
+    "kept": {
+     "n": 852768,
+     "mean": 11.392005797590905,
+     "median": 8,
+     "p95": 23,
+     "max": 55,
+     "min": 3
+    },
+    "max_queue": {
+     "n": 852768,
+     "mean": 8.266800583511577,
+     "median": 4,
+     "p95": 19,
+     "max": 51,
+     "min": 1
+    }
+   },
+   "S3": {
+    "expanded": {
+     "n": 852768,
+     "mean": 991.7644271361027,
+     "median": 1022,
+     "p95": 2702,
+     "max": 5863,
+     "min": 9
+    },
+    "generated": {
+     "n": 852768,
+     "mean": 1019.0021107733874,
+     "median": 1035,
+     "p95": 2771,
+     "max": 6154,
+     "min": 9
+    },
+    "popped": {
+     "n": 852768,
+     "mean": 1019.0021107733874,
+     "median": 1035,
+     "p95": 2771,
+     "max": 6154,
+     "min": 9
+    },
+    "kept": {
+     "n": 852768,
+     "mean": 991.7644271361027,
+     "median": 1022,
+     "p95": 2702,
+     "max": 5863,
+     "min": 9
+    },
+    "max_queue": {
+     "n": 852768,
+     "mean": 291.7509510206762,
+     "median": 245,
+     "p95": 836,
+     "max": 1667,
+     "min": 3
+    }
+   }
+  },
+  "S2_expanded_le_S1_fraction": 1.0,
+  "S2_over_S1_expanded_ratio": {
+   "n": 852768,
+   "mean": 0.22376057439266261,
+   "median": 0.15384615384615385,
+   "p95": 1.0,
+   "max": 1.0,
+   "min": 0.020833333333333332
+  },
+  "S2_pre_ms": {
+   "n": 17766,
+   "mean": 0.67149062816616,
+   "median": 0.341,
+   "p95": 3.876,
+   "max": 36.9816,
+   "min": 0.1304
+  }
+ },
+ "C2_timing_ms": {
+  "S1": {
+   "n": 10000,
+   "mean": 1.33177688,
+   "median": 1.2463,
+   "p95": 2.2191,
+   "max": 5.8725,
+   "min": 0.4061
+  },
+  "S2_query": {
+   "n": 10000,
+   "mean": 0.08477768999999999,
+   "median": 0.0624,
+   "p95": 0.2134,
+   "max": 0.4989,
+   "min": 0.0104
+  },
+  "S2_amortised": {
+   "n": 10000,
+   "mean": 0.09101576791666667,
+   "median": 0.06913749999999999,
+   "p95": 0.22182291666666668,
+   "max": 0.5114020833333334,
+   "min": 0.013304166666666667
+  },
+  "S2_cold": {
+   "n": 10000,
+   "mean": 0.38420542999999996,
+   "median": 0.3779,
+   "p95": 0.6243000000000001,
+   "max": 1.3266,
+   "min": 0.1132
+  },
+  "S3": {
+   "n": 10000,
+   "mean": 7.55203122,
+   "median": 6.8279,
+   "p95": 23.3431,
+   "max": 74.6483,
+   "min": 0.0112
+  },
+  "S4": {
+   "n": 10000,
+   "mean": 77.75879249,
+   "median": 68.4395,
+   "p95": 258.1882,
+   "max": 837.2947,
+   "min": 0.0089
+  },
+  "S2_pre": {
+   "n": 5000,
+   "mean": 0.29942774,
+   "median": 0.3154,
+   "p95": 0.4459,
+   "max": 0.9998,
+   "min": 0.101
+  }
+ },
+ "C2_timing_ms_by_k": {
+  "1.2": {
+   "S1": {
+    "n": 5000,
+    "mean": 1.33444428,
+    "median": 1.2567,
+    "p95": 2.2278,
+    "max": 4.1028,
+    "min": 0.4061
+   },
+   "S2_query": {
+    "n": 5000,
+    "mean": 0.08483534,
+    "median": 0.0627,
+    "p95": 0.2132,
+    "max": 0.4897,
+    "min": 0.0104
+   },
+   "S2_amortised": {
+    "n": 5000,
+    "mean": 0.09107341791666666,
+    "median": 0.06935416666666668,
+    "p95": 0.22174166666666667,
+    "max": 0.5008729166666667,
+    "min": 0.013304166666666667
+   },
+   "S2_cold": {
+    "n": 5000,
+    "mean": 0.38426308,
+    "median": 0.3772,
+    "p95": 0.6255,
+    "max": 1.3266,
+    "min": 0.11320000000000001
+   },
+   "S3": {
+    "n": 5000,
+    "mean": 7.55465526,
+    "median": 6.8221,
+    "p95": 23.3812,
+    "max": 74.6483,
+    "min": 0.0127
+   },
+   "S4": {
+    "n": 5000,
+    "mean": 77.88843616,
+    "median": 68.3887,
+    "p95": 258.5194,
+    "max": 837.2947,
+    "min": 0.0089
+   }
+  },
+  "2.0": {
+   "S1": {
+    "n": 5000,
+    "mean": 1.32910948,
+    "median": 1.2373,
+    "p95": 2.2095,
+    "max": 5.8725,
+    "min": 0.4065
+   },
+   "S2_query": {
+    "n": 5000,
+    "mean": 0.08472004,
+    "median": 0.0621,
+    "p95": 0.2135,
+    "max": 0.4989,
+    "min": 0.011
+   },
+   "S2_amortised": {
+    "n": 5000,
+    "mean": 0.09095811791666666,
+    "median": 0.06887499999999999,
+    "p95": 0.22216458333333333,
+    "max": 0.5114020833333334,
+    "min": 0.01403125
+   },
+   "S2_cold": {
+    "n": 5000,
+    "mean": 0.38414778,
+    "median": 0.3782,
+    "p95": 0.6221,
+    "max": 1.2917,
+    "min": 0.1132
+   },
+   "S3": {
+    "n": 5000,
+    "mean": 7.54940718,
+    "median": 6.8334,
+    "p95": 23.2665,
+    "max": 73.7407,
+    "min": 0.0112
+   },
+   "S4": {
+    "n": 5000,
+    "mean": 77.62914882,
+    "median": 68.5815,
+    "p95": 257.9783,
+    "max": 835.4071,
+    "min": 0.0097
+   }
+  }
+ },
+ "C2_pairwise_beats": {
+  "S1": {
+   "S2_query": false,
+   "S2_amortised": false,
+   "S2_cold": false,
+   "S3": true,
+   "S4": true
+  },
+  "S2_query": {
+   "S1": true,
+   "S2_amortised": false,
+   "S2_cold": true,
+   "S3": true,
+   "S4": true
+  },
+  "S2_amortised": {
+   "S1": true,
+   "S2_query": false,
+   "S2_cold": true,
+   "S3": true,
+   "S4": true
+  },
+  "S2_cold": {
+   "S1": true,
+   "S2_query": false,
+   "S2_amortised": false,
+   "S3": true,
+   "S4": true
+  },
+  "S3": {
+   "S1": false,
+   "S2_query": false,
+   "S2_amortised": false,
+   "S2_cold": false,
+   "S4": true
+  },
+  "S4": {
+   "S1": false,
+   "S2_query": false,
+   "S2_amortised": false,
+   "S2_cold": false,
+   "S3": false
+  }
+ },
+ "C2_fastest_exact_amortised": [
+  "S2_amortised"
+ ],
+ "C2_fastest_exact_cold": [
+  "S2_cold"
+ ],
+ "C2_lowest_p95": "S2_amortised",
+ "C2_S4_counters": {
+  "generated": {
+   "n": 10000,
+   "mean": 96626.1378,
+   "median": 91659,
+   "p95": 298368,
+   "max": 584729,
+   "min": 11
+  },
+  "popped": {
+   "n": 10000,
+   "mean": 0.0,
+   "median": 0,
+   "p95": 0,
+   "max": 0,
+   "min": 0
+  },
+  "stale": {
+   "n": 10000,
+   "mean": 0.0,
+   "median": 0,
+   "p95": 0,
+   "max": 0,
+   "min": 0
+  },
+  "expanded": {
+   "n": 10000,
+   "mean": 14237.8196,
+   "median": 14248,
+   "p95": 41734,
+   "max": 81920,
+   "min": 10
+  },
+  "kept": {
+   "n": 10000,
+   "mean": 15198.5158,
+   "median": 15233,
+   "p95": 44410,
+   "max": 87274,
+   "min": 10
+  },
+  "max_queue": {
+   "n": 10000,
+   "mean": 963.7616,
+   "median": 964,
+   "p95": 2679,
+   "max": 5354,
+   "min": 3
+  }
+ },
+ "C2_baselines_regret": {
+  "B1@1.2": {
+   "n": 5000,
+   "mean": 1.448284,
+   "median": 0.0,
+   "p95": 4.9,
+   "max": 8.9,
+   "min": 0.0,
+   "zero_regret_fraction": 0.6992
+  },
+  "B1@2.0": {
+   "n": 5000,
+   "mean": 1.5762000000000003,
+   "median": 0.0,
+   "p95": 4.9,
+   "max": 10.9,
+   "min": 0.0,
+   "zero_regret_fraction": 0.7018
+  },
+  "B2@1.2": {
+   "n": 5000,
+   "mean": 0.0006439999999999999,
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 0.32,
+   "min": 0.0,
+   "zero_regret_fraction": 0.9978
+  },
+  "B2@2.0": {
+   "n": 5000,
+   "mean": 0.016640000000000002,
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 3.5,
+   "min": 0.0,
+   "zero_regret_fraction": 0.9942
+  }
+ },
+ "memory_kib": {
+  "S2_pre": {
+   "n": 1000,
+   "mean": 11.05157421875,
+   "median": 11.05078125,
+   "p95": 11.05078125,
+   "max": 11.10546875,
+   "min": 11.05078125
+  },
+  "S1@1.2": {
+   "n": 1000,
+   "mean": 59.94886328125,
+   "median": 46.98828125,
+   "p95": 121.38671875,
+   "max": 164.51171875,
+   "min": 9.16796875
+  },
+  "S1@2.0": {
+   "n": 1000,
+   "mean": 59.59910546875,
+   "median": 45.58203125,
+   "p95": 121.38671875,
+   "max": 164.51171875,
+   "min": 9.16796875
+  },
+  "S2q@1.2": {
+   "n": 1000,
+   "mean": 14.2346484375,
+   "median": 10.59375,
+   "p95": 25.2109375,
+   "max": 36.625,
+   "min": 6.9140625
+  },
+  "S2q@2.0": {
+   "n": 1000,
+   "mean": 14.234625,
+   "median": 10.59375,
+   "p95": 25.2109375,
+   "max": 36.625,
+   "min": 6.9140625
+  },
+  "S3@1.2": {
+   "n": 1000,
+   "mean": 649.605,
+   "median": 682.4765625,
+   "p95": 1720.75,
+   "max": 3225.8359375,
+   "min": 9.0
+  },
+  "S3@2.0": {
+   "n": 1000,
+   "mean": 649.60253125,
+   "median": 682.4765625,
+   "p95": 1720.75,
+   "max": 3225.8359375,
+   "min": 9.0
+  },
+  "S4@1.2": {
+   "n": 1000,
+   "mean": 7481.9733046875,
+   "median": 8013.12890625,
+   "p95": 19612.19921875,
+   "max": 39100.69921875,
+   "min": 7.8046875
+  },
+  "S4@2.0": {
+   "n": 1000,
+   "mean": 7481.9724296875,
+   "median": 8013.12890625,
+   "p95": 19612.19921875,
+   "max": 39100.63671875,
+   "min": 7.8046875
+  }
+ },
+ "C3": {
+  "runs": 240,
+  "success": 240,
+  "optimal": 240,
+  "converged": 240,
+  "train_s": {
+   "n": 240,
+   "mean": 1.1027248299999999,
+   "median": 0.6732106,
+   "p95": 3.6016077,
+   "max": 3.9076957,
+   "min": 0.2322806
+  },
+  "q_size": {
+   "n": 240,
+   "mean": 789.1458333333334,
+   "median": 1000,
+   "p95": 1699,
+   "max": 1759,
+   "min": 9
+  },
+  "per_case": {
+   "DROGON@ESSOS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "DROGON@ESSOS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "DAENERYS.TARGARYEN@ESSOS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "DAENERYS.TARGARYEN@ESSOS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "VAGRANT@ESSOS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "VAGRANT@ESSOS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ADMINISTRATOR@ESSOS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ADMINISTRATOR@ESSOS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "VAGRANT@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "VAGRANT@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ADMINISTRATOR@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ADMINISTRATOR@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "LORD.VARYS@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "LORD.VARYS@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "PETYER.BAELISH@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "PETYER.BAELISH@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   },
+   "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+    "success": 5,
+    "optimal": 5,
+    "gap_mean": 0.0,
+    "gap_sd": 0.0,
+    "gap_max": 0.0
+   }
+  },
+  "memory": {
+   "DROGON@ESSOS.LOCAL@1.2": {
+    "peak_bytes": 266716,
+    "q_size": 9
+   },
+   "DROGON@ESSOS.LOCAL@2.0": {
+    "peak_bytes": 266744,
+    "q_size": 9
+   },
+   "DAENERYS.TARGARYEN@ESSOS.LOCAL@1.2": {
+    "peak_bytes": 580652,
+    "q_size": 876
+   },
+   "DAENERYS.TARGARYEN@ESSOS.LOCAL@2.0": {
+    "peak_bytes": 583204,
+    "q_size": 859
+   },
+   "VAGRANT@ESSOS.LOCAL@1.2": {
+    "peak_bytes": 876532,
+    "q_size": 1025
+   },
+   "VAGRANT@ESSOS.LOCAL@2.0": {
+    "peak_bytes": 873596,
+    "q_size": 1023
+   },
+   "ADMINISTRATOR@ESSOS.LOCAL@1.2": {
+    "peak_bytes": 580588,
+    "q_size": 876
+   },
+   "ADMINISTRATOR@ESSOS.LOCAL@2.0": {
+    "peak_bytes": 583892,
+    "q_size": 849
+   },
+   "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 385308,
+    "q_size": 68
+   },
+   "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 385308,
+    "q_size": 68
+   },
+   "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 865884,
+    "q_size": 1697
+   },
+   "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 860772,
+    "q_size": 1705
+   },
+   "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 754340,
+    "q_size": 1622
+   },
+   "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 753588,
+    "q_size": 1612
+   },
+   "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 864220,
+    "q_size": 1708
+   },
+   "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 858644,
+    "q_size": 1711
+   },
+   "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 686692,
+    "q_size": 1281
+   },
+   "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 683996,
+    "q_size": 1241
+   },
+   "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 694252,
+    "q_size": 1271
+   },
+   "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 690204,
+    "q_size": 1268
+   },
+   "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 266964,
+    "q_size": 11
+   },
+   "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 266964,
+    "q_size": 11
+   },
+   "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 865844,
+    "q_size": 1080
+   },
+   "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 860060,
+    "q_size": 1067
+   },
+   "VAGRANT@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 607452,
+    "q_size": 1252
+   },
+   "VAGRANT@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 606676,
+    "q_size": 1248
+   },
+   "ADMINISTRATOR@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 524068,
+    "q_size": 1025
+   },
+   "ADMINISTRATOR@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 520860,
+    "q_size": 988
+   },
+   "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 526428,
+    "q_size": 1005
+   },
+   "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 525932,
+    "q_size": 1017
+   },
+   "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 523556,
+    "q_size": 1015
+   },
+   "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 521524,
+    "q_size": 1001
+   },
+   "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 754948,
+    "q_size": 1122
+   },
+   "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 751900,
+    "q_size": 1104
+   },
+   "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 514332,
+    "q_size": 84
+   },
+   "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 514068,
+    "q_size": 84
+   },
+   "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 385492,
+    "q_size": 75
+   },
+   "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 385492,
+    "q_size": 75
+   },
+   "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 385548,
+    "q_size": 73
+   },
+   "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 385548,
+    "q_size": 73
+   },
+   "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 384220,
+    "q_size": 53
+   },
+   "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 384196,
+    "q_size": 53
+   },
+   "LORD.VARYS@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 628604,
+    "q_size": 1577
+   },
+   "LORD.VARYS@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 648380,
+    "q_size": 1727
+   },
+   "PETYER.BAELISH@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 384220,
+    "q_size": 53
+   },
+   "PETYER.BAELISH@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 384196,
+    "q_size": 53
+   },
+   "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+    "peak_bytes": 384500,
+    "q_size": 64
+   },
+   "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+    "peak_bytes": 384500,
+    "q_size": 64
+   }
+  }
+ },
+ "C4_replay": {
+  "cases": 48000,
+  "success": 47960,
+  "gap_le_1pct": 47900,
+  "gap_le_1pct_fraction": 0.9979166666666667,
+  "optimal": 47900,
+  "gap_among_successes": {
+   "n": 47960,
+   "mean": 0.0019782784593144853,
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 6.884615384615385,
+   "min": 0.0
+  },
+  "by_k": {
+   "1.2": {
+    "cases": 24000,
+    "success": 23980,
+    "gap_le_1pct": 23950,
+    "gap_le_1pct_fraction": 0.9979166666666667,
+    "optimal": 23950,
+    "gap_among_successes": {
+     "n": 23980,
+     "mean": 0.001998518158453267,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 6.884615384615385,
+     "min": 0.0
+    }
+   },
+   "2.0": {
+    "cases": 24000,
+    "success": 23980,
+    "gap_le_1pct": 23950,
+    "gap_le_1pct_fraction": 0.9979166666666667,
+    "optimal": 23950,
+    "gap_among_successes": {
+     "n": 23980,
+     "mean": 0.0019580387601757037,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 5.833333333333333,
+     "min": 0.0
+    }
+   }
+  },
+  "by_seed": {
+   "0": {
+    "cases": 9600,
+    "success": 9592,
+    "gap_le_1pct": 9580,
+    "gap_le_1pct_fraction": 0.9979166666666667,
+    "optimal": 9580,
+    "gap_among_successes": {
+     "n": 9592,
+     "mean": 0.0019782784593144853,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 6.884615384615385,
+     "min": 0.0
+    }
+   },
+   "1": {
+    "cases": 9600,
+    "success": 9592,
+    "gap_le_1pct": 9580,
+    "gap_le_1pct_fraction": 0.9979166666666667,
+    "optimal": 9580,
+    "gap_among_successes": {
+     "n": 9592,
+     "mean": 0.0019782784593144853,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 6.884615384615385,
+     "min": 0.0
+    }
+   },
+   "2": {
+    "cases": 9600,
+    "success": 9592,
+    "gap_le_1pct": 9580,
+    "gap_le_1pct_fraction": 0.9979166666666667,
+    "optimal": 9580,
+    "gap_among_successes": {
+     "n": 9592,
+     "mean": 0.0019782784593144853,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 6.884615384615385,
+     "min": 0.0
+    }
+   },
+   "3": {
+    "cases": 9600,
+    "success": 9592,
+    "gap_le_1pct": 9580,
+    "gap_le_1pct_fraction": 0.9979166666666667,
+    "optimal": 9580,
+    "gap_among_successes": {
+     "n": 9592,
+     "mean": 0.0019782784593144853,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 6.884615384615385,
+     "min": 0.0
+    }
+   },
+   "4": {
+    "cases": 9600,
+    "success": 9592,
+    "gap_le_1pct": 9580,
+    "gap_le_1pct_fraction": 0.9979166666666667,
+    "optimal": 9580,
+    "gap_among_successes": {
+     "n": 9592,
+     "mean": 0.0019782784593144853,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 6.884615384615385,
+     "min": 0.0
+    }
+   }
+  },
+  "cap_binds_cases": null,
+  "amortised_query_ms": {
+   "n": 48000,
+   "mean": 5.6299083833333325,
+   "median": 3.49602525,
+   "p95": 18.225153916666667,
+   "max": 21.597207416666667,
+   "min": 1.2135925833333332
+  },
+  "replay_only_ms": {
+   "n": 48000,
+   "mean": 0.033844493749999996,
+   "median": 0.0222,
+   "p95": 0.1044,
+   "max": 2.1296,
+   "min": 0.0047
+  },
+  "S1_query_ms_same_cases": {
+   "n": 48000,
+   "mean": 1.45814209375,
+   "median": 1.2877,
+   "p95": 2.1399,
+   "max": 3.6819,
+   "min": 0.4313
+  }
+ },
+ "rule3_competitive": false,
+ "C4_warmstart": {
+  "warm": {
+   "cases": 12000,
+   "success": 12000,
+   "gap_le_1pct": 11998,
+   "gap_le_1pct_fraction": 0.9998333333333334,
+   "optimal": 11998,
+   "gap_among_successes": {
+    "n": 12000,
+    "mean": 0.0010598290598290599,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 6.884615384615385,
+    "min": 0.0
+   },
+   "train_ms": {
+    "n": 12000,
+    "mean": 145.41501145833334,
+    "median": 82.5463,
+    "p95": 531.9209,
+    "max": 652.4641,
+    "min": 18.989
+   },
+   "S1_query_ms_same_cases": {
+    "n": 12000,
+    "mean": 1.4587318333333332,
+    "median": 1.2837,
+    "p95": 2.1391,
+    "max": 3.3779,
+    "min": 0.5128
+   }
+  },
+  "cold": {
+   "cases": 12000,
+   "success": 12000,
+   "gap_le_1pct": 12000,
+   "gap_le_1pct_fraction": 1.0,
+   "optimal": 12000,
+   "gap_among_successes": {
+    "n": 12000,
+    "mean": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0,
+    "min": 0.0
+   },
+   "train_ms": {
+    "n": 12000,
+    "mean": 129.21055296666665,
+    "median": 70.1049,
+    "p95": 449.5755,
+    "max": 529.7564,
+    "min": 23.2023
+   },
+   "S1_query_ms_same_cases": {
+    "n": 12000,
+    "mean": 1.4587318333333332,
+    "median": 1.2837,
+    "p95": 2.1391,
+    "max": 3.3779,
+    "min": 0.5128
+   }
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "status": "POST-HOC, not preregistered; written after C4 results were seen",
+ "cases": 9600,
+ "base_route_reuse_gap_le_1pct": 9588,
+ "replay_gap_le_1pct": 9580,
+ "both_ok": 9580,
+ "replay_only": 0,
+ "reuse_only": 8,
+ "neither": 12,
+ "disagreements": [
+  {
+   "config_id": 1524,
+   "entry": "DROGON@ESSOS.LOCAL",
+   "k": 1.2,
+   "replay_ok": false,
+   "reuse_ok": true,
+   "reuse_invalid": null
+  },
+  {
+   "config_id": 1524,
+   "entry": "DROGON@ESSOS.LOCAL",
+   "k": 2.0,
+   "replay_ok": false,
+   "reuse_ok": true,
+   "reuse_invalid": null
+  },
+  {
+   "config_id": 1531,
+   "entry": "DROGON@ESSOS.LOCAL",
+   "k": 1.2,
+   "replay_ok": false,
+   "reuse_ok": true,
+   "reuse_invalid": null
+  },
+  {
+   "config_id": 1531,
+   "entry": "DROGON@ESSOS.LOCAL",
+   "k": 2.0,
+   "replay_ok": false,
+   "reuse_ok": true,
+   "reuse_invalid": null
+  },
+  {
+   "config_id": 5146,
+   "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+   "k": 1.2,
+   "replay_ok": false,
+   "reuse_ok": true,
+   "reuse_invalid": null
+  },
+  {
+   "config_id": 5146,
+   "entry": "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL",
+   "k": 2.0,
+   "replay_ok": false,
+   "reuse_ok": true,
+   "reuse_invalid": null
+  },
+  {
+   "config_id": 16940,
+   "entry": "PETYER.BAELISH@SEVENKINGDOMS.LOCAL",
+   "k": 1.2,
+   "replay_ok": false,
+   "reuse_ok": true,
+   "reuse_invalid": null
+  },
+  {
+   "config_id": 16940,
+   "entry": "PETYER.BAELISH@SEVENKINGDOMS.LOCAL",
+   "k": 2.0,
+   "replay_ok": false,
+   "reuse_ok": true,
+   "reuse_invalid": null
+  }
+ ]
+}

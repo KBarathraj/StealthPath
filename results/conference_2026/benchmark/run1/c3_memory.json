@@ -1,0 +1,194 @@
+{
+ "DROGON@ESSOS.LOCAL@1.2": {
+  "peak_bytes": 266716,
+  "q_size": 9
+ },
+ "DROGON@ESSOS.LOCAL@2.0": {
+  "peak_bytes": 266744,
+  "q_size": 9
+ },
+ "DAENERYS.TARGARYEN@ESSOS.LOCAL@1.2": {
+  "peak_bytes": 580652,
+  "q_size": 876
+ },
+ "DAENERYS.TARGARYEN@ESSOS.LOCAL@2.0": {
+  "peak_bytes": 583204,
+  "q_size": 859
+ },
+ "VAGRANT@ESSOS.LOCAL@1.2": {
+  "peak_bytes": 876532,
+  "q_size": 1025
+ },
+ "VAGRANT@ESSOS.LOCAL@2.0": {
+  "peak_bytes": 873596,
+  "q_size": 1023
+ },
+ "ADMINISTRATOR@ESSOS.LOCAL@1.2": {
+  "peak_bytes": 580588,
+  "q_size": 876
+ },
+ "ADMINISTRATOR@ESSOS.LOCAL@2.0": {
+  "peak_bytes": 583892,
+  "q_size": 849
+ },
+ "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 385308,
+  "q_size": 68
+ },
+ "TYRON.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 385308,
+  "q_size": 68
+ },
+ "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 865884,
+  "q_size": 1697
+ },
+ "ROBB.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 860772,
+  "q_size": 1705
+ },
+ "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 754340,
+  "q_size": 1622
+ },
+ "VAGRANT@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 753588,
+  "q_size": 1612
+ },
+ "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 864220,
+  "q_size": 1708
+ },
+ "CATELYN.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 858644,
+  "q_size": 1711
+ },
+ "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 686692,
+  "q_size": 1281
+ },
+ "EDDARD.STARK@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 683996,
+  "q_size": 1241
+ },
+ "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 694252,
+  "q_size": 1271
+ },
+ "ADMINISTRATOR@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 690204,
+  "q_size": 1268
+ },
+ "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 266964,
+  "q_size": 11
+ },
+ "SAMWELL.TARLY@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 266964,
+  "q_size": 11
+ },
+ "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 865844,
+  "q_size": 1080
+ },
+ "SQL_SVC@NORTH.SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 860060,
+  "q_size": 1067
+ },
+ "VAGRANT@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 607452,
+  "q_size": 1252
+ },
+ "VAGRANT@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 606676,
+  "q_size": 1248
+ },
+ "ADMINISTRATOR@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 524068,
+  "q_size": 1025
+ },
+ "ADMINISTRATOR@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 520860,
+  "q_size": 988
+ },
+ "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 526428,
+  "q_size": 1005
+ },
+ "CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 525932,
+  "q_size": 1017
+ },
+ "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 523556,
+  "q_size": 1015
+ },
+ "ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 521524,
+  "q_size": 1001
+ },
+ "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 754948,
+  "q_size": 1122
+ },
+ "RENLY.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 751900,
+  "q_size": 1104
+ },
+ "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 514332,
+  "q_size": 84
+ },
+ "TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 514068,
+  "q_size": 84
+ },
+ "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 385492,
+  "q_size": 75
+ },
+ "JAIME.LANNISTER@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 385492,
+  "q_size": 75
+ },
+ "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 385548,
+  "q_size": 73
+ },
+ "JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 385548,
+  "q_size": 73
+ },
+ "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 384220,
+  "q_size": 53
+ },
+ "MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 384196,
+  "q_size": 53
+ },
+ "LORD.VARYS@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 628604,
+  "q_size": 1577
+ },
+ "LORD.VARYS@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 648380,
+  "q_size": 1727
+ },
+ "PETYER.BAELISH@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 384220,
+  "q_size": 53
+ },
+ "PETYER.BAELISH@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 384196,
+  "q_size": 53
+ },
+ "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL@1.2": {
+  "peak_bytes": 384500,
+  "q_size": 64
+ },
+ "STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL@2.0": {
+  "peak_bytes": 384500,
+  "q_size": 64
+ }
+}
